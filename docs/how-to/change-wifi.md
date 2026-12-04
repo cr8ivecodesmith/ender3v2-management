@@ -1,6 +1,8 @@
 # Connect the print server to a new Wi-Fi network
 
-Use this procedure for the [OctoPi 0.18.0 installation on this printer](../reference/print-server.md). It uses a different configuration file from current Raspberry Pi OS versions. The file location was verified offline; the procedure still needs a live test on this Pi.
+Use this procedure to connect the [OctoPi 0.18.0 print server](../reference/print-server.md) to another Wi-Fi network, such as when moving it to another household or changing routers. Newer Raspberry Pi OS or OctoPi installations may use a different configuration mechanism.
+
+See the [verification status](../reference/print-server.md#verification-status) for the scope of validation of this procedure.
 
 ## Before you start
 
@@ -32,9 +34,9 @@ Use this procedure for the [OctoPi 0.18.0 installation on this printer](../refer
 4. Save as plain text with Unix (LF) line endings. Reopen **the file on the card** and check for one uncommented network block, matching braces, straight quotes, and the intended credentials. Don't share the file or screenshots of it. The Wi-Fi password is stored on the card, so protect access to the card and its backup.
 5. Close the editor and eject the card in the file manager. On Linux, if ejecting manually, unmount **each mounted partition** with `udisksctl unmount -b /dev/DEVICE_PARTITION`, substituting verified device paths. Check `lsblk` again: neither card partition should have a mount point. If a volume is busy, close any files and terminals using it, then retry before removing the card.
 
-## Verify in the new household
+## Verify connectivity
 
 1. Reinsert the card with Pi power disconnected, then power the Pi. Allow a few minutes for boot and Wi-Fi association.
 2. On a computer or phone on the same LAN, open `http://octopi.local/`. In the router's client or DHCP lease list, confirm the Pi has a current lease. If the name does not work, open `http://<Pi-address>/` using the address from that list.
-3. Sign into OctoPrint and check that the camera delivers a live preview. No heating, movement, or print is needed to verify network access.
+3. Sign into OctoPrint to verify application access. If a camera is connected, check its live preview separately. No heating, movement, or print is needed to verify network access.
 4. If you cannot connect or need to restore the old profile, follow the [recovery runbook](../runbooks/recover-print-server-network.md).

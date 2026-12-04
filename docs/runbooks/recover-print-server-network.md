@@ -1,6 +1,8 @@
 # Recover an unreachable print server
 
-Use this runbook for the [existing OctoPi installation](../reference/print-server.md). These steps distinguish a failed Wi-Fi connection from a name-lookup or web-service problem. They have not yet been exercised on the recommissioned Pi.
+Use this runbook when the [OctoPi 0.18.0 print server](../reference/print-server.md) is unreachable. The steps distinguish a failed Wi-Fi connection from a name-lookup or web-service problem and provide a recovery path without reinstalling the system.
+
+See the [verification status](../reference/print-server.md#verification-status) for the scope of validation of this procedure.
 
 ## 1. Check power and the local network
 
@@ -17,9 +19,9 @@ Run these commands **on the Pi** over SSH or at a local console (mini-HDMI displ
 | Command | Expected result or next step |
 | --- | --- |
 | `ip -br address show wlan0` | A LAN address on `wlan0`. If missing, `sudo wpa_cli -i wlan0 status` should show `wpa_state=COMPLETED` if Wi-Fi association succeeded. With association but no usable address, check the router's DHCP service and `dhcpcd`. |
-| `ip route show default` | The new network's default gateway, normally via `wlan0` when using Wi-Fi alone. Its absence does not necessarily prevent local access. |
+| `ip route show default` | The network's default gateway, normally via `wlan0` when using Wi-Fi alone. Its absence does not necessarily prevent local access. |
 | `getent ahosts octoprint.org` | On an internet-connected LAN, address results indicate ordinary DNS resolution. If this fails despite a lease, inspect `/etc/resolv.conf` locally and compare it with the DNS settings supplied by the new network. This check does not test mDNS. |
-| `systemctl is-active dhcpcd avahi-daemon haproxy octoprint webcamd` | Expect `active` for each service, in order. For a service that is not active, inspect the current boot with `sudo journalctl -b -u UNIT --no-pager -n 50`, replacing `UNIT` with its name. |
+| `systemctl is-active dhcpcd avahi-daemon haproxy octoprint` | Expect `active` for each service, in order. For a service that is not active, inspect the current boot with `sudo journalctl -b -u UNIT --no-pager -n 50`, replacing `UNIT` with its name. If a connected camera is unavailable, check `systemctl is-active webcamd` separately. |
 | `curl -I http://localhost/` | An HTTP response shows the local proxy is answering. A `503` points to an unavailable backend; check `octoprint` first. If local HTTP works but the leased address doesn't, investigate LAN reachability or isolation. |
 
 ## 3. Inspect or roll back offline
@@ -36,4 +38,4 @@ Run these commands **on the Pi** over SSH or at a local console (mini-HDMI displ
    ```
 
    `cmp -s` exits successfully without printing credentials if the files match. The old profile is useful only where that network is still available.
-4. Safely unmount the card, boot the Pi, and repeat the lease, browser, and camera checks in the [Wi-Fi guide](../how-to/change-wifi.md). If the Pi cannot boot or the card reports read errors, stop before running repairs or reformatting; preserve the card and arrange a separate recovery of the installation.
+4. Safely unmount the card, boot the Pi, and repeat the lease and browser checks (and the camera check if a camera is connected) in the [Wi-Fi guide](../how-to/change-wifi.md). If the Pi cannot boot or the card reports read errors, stop before running repairs or reformatting; preserve the card and arrange a separate recovery of the installation.
