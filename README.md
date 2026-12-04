@@ -49,6 +49,10 @@ It will be organized around different practical needs:
 | Explanation | Understand how components work together and why particular decisions were made. |
 | Runbooks | Perform maintenance, troubleshooting, and recovery procedures. |
 
+- [Print server configuration](docs/reference/print-server.md)
+- [Connect the print server to a new Wi-Fi network](docs/how-to/change-wifi.md)
+- [Recover an unreachable print server](docs/runbooks/recover-print-server-network.md)
+
 ## Working with AI assistants
 
 The repository is intended to be useful both independently and with the assistance of AI tools.

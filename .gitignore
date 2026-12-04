@@ -1,2 +1,5 @@
 # Optional deployment-specific agent instructions
 AGENTS.local.md
+
+# Local OpenCode configuration
+/opencode.json
