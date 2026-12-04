@@ -50,6 +50,7 @@ It will be organized around different practical needs:
 | Runbooks | Perform maintenance, troubleshooting, and recovery procedures. |
 
 - [Print server configuration](docs/reference/print-server.md)
+- [Operate OctoPrint on the Ender 3 V2](docs/how-to/operate-octoprint.md)
 - [Connect the print server to a new Wi-Fi network](docs/how-to/change-wifi.md)
 - [Recover an unreachable print server](docs/runbooks/recover-print-server-network.md)
 
