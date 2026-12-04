@@ -63,6 +63,29 @@ Organize documentation according to its intended use:
 - Explanations help owners understand how the system works and why decisions were made.
 - Operational runbooks provide repeatable maintenance, troubleshooting, and recovery procedures.
 
+### Writing for future owners
+
+Write durable documentation for the person who will use it, not for the assistant or operator who just completed a task.
+
+- Reference pages describe the actual system, including relevant versions, configuration, responsibilities, and constraints. Keep them current as the implementation changes.
+- Guides and runbooks address the reader directly and explain what to do, why a step matters, how to verify it, and how to recover when necessary.
+- Avoid activity-report prose, incidental operator actions, conversational references, temporary circumstances, and commentary about the act of investigating or writing documentation.
+- Preserve decision rationale, diagnostic evidence, and historical context when they have lasting value. Keep detailed investigation logs and deployment-specific operational records separate from reusable public guidance.
+- Retain concise, scoped verification status where it matters. Distinguish configuration inspection, owner-reported live checks, end-to-end validation, and procedures not yet tested. Do not turn an unverified procedure into a claim of success.
+
+### Maintaining documentation during operational work
+
+Treat documentation maintenance as part of operational work, not a separate follow-up activity.
+
+- Before making a change, identify the relevant existing documentation and configuration. Afterward, reconcile affected references, guides, and runbooks with the resulting state.
+- Document new findings and reproducible solutions in the appropriate existing page where possible. Create a new page only when it serves a distinct reader need.
+- Keep current configuration in its reference page and link to it from procedures rather than duplicating facts that may become stale.
+- When versions or configuration mechanisms change, review the applicability of existing procedures and mark or archive superseded guidance rather than silently treating it as current.
+- Before completing work, review affected documentation for accuracy, relevance, portability, consistency, working links, and unintended disclosure. Do not record temporary access arrangements or secrets in public instructions.
+- Report any remaining documentation or verification gaps in the operational handoff rather than implying that they are resolved.
+
+### Practical writing standards
+
 Keep documentation approachable without sacrificing technical accuracy.
 
 - Explain unfamiliar terminology when it is relevant to the task.
@@ -70,8 +93,6 @@ Keep documentation approachable without sacrificing technical accuracy.
 - Include expected results and relevant verification steps.
 - Prefer instructions that owners can follow without relying on an AI assistant.
 - Keep current configuration and operational procedures in their appropriate documents rather than accumulating them in this file.
-- Update existing documentation when possible instead of creating overlapping references.
-- Clearly identify untested procedures, historical configurations, and unresolved investigations.
 
 ## Local context and privacy
 

@@ -1,27 +1,45 @@
 # Print server configuration
 
-## Observed on the microSD card
+This reference describes the Raspberry Pi Zero 2 W print server running OctoPi 0.18.0. It is specific to this installation; newer OctoPi images may use different networking and camera services.
 
-The server is a Raspberry Pi Zero 2 W. It previously ran with a camera, which the owner removed for the initial network test. The card was inspected offline during recommissioning without changing its files.
+## Hardware and software
 
-| Component | Observed configuration |
+| Component | Configuration |
 | --- | --- |
-| Storage | The removable card has a 256 MiB FAT partition labeled `boot` and an approximately 29.5 GiB ext4 partition labeled `rootfs`. On the Pi they mount at `/boot` and `/`, respectively. |
-| Operating system | Raspbian GNU/Linux 10 (Buster), 32-bit ARM (`armhf` packages). The boot image marker identifies the Raspberry Pi OS base dated 2020-12-02. |
-| OctoPi | `0.18.0`, from `/etc/octopi_version`. |
-| OctoPrint | `1.10.3`, from installed package metadata. The enabled `octoprint.service` starts OctoPrint from its Python 3.7 virtual environment. The OctoPi release notes describe the original image, not the currently installed OctoPrint version. |
-| Wi-Fi | `wpa_supplicant` uses `/etc/wpa_supplicant/wpa_supplicant.conf`, a symlink to `/boot/octopi-wpa-supplicant.txt`. The boot file contains one active saved network and a country setting. The older `octopi-network.txt` file has no active assignments. |
-| Address, gateway, DNS | `dhcpcd` is enabled and its Wi-Fi and resolver hooks are installed. No active static address, gateway, or DNS override was found in `/etc/dhcpcd.conf`. `/etc/resolv.conf` contains a public resolver entry at rest; it is writable on a normally mounted system and `resolvconf` is configured to regenerate it from network settings. Verify that this happens on boot rather than editing the file preemptively. NetworkManager was not found; `systemd-networkd` is disabled. |
-| Hostname and discovery | `/etc/hostname` sets `octopi`, and `/etc/hosts` maps it locally. Avahi is enabled for multicast DNS (mDNS), the local-network mechanism behind `octopi.local`. This should work on the same LAN where clients support mDNS and multicast traffic can pass. If the name fails, use the router's DHCP lease list to find the address. A second device named `octopi` can cause a name conflict. |
-| Web interface and camera | HAProxy is enabled and configured to listen on ports 80 and 443, forwarding to services on the Pi itself. The configured camera stream uses a relative `/webcam/` path, and the snapshot URL points back to the Pi. The `webcamd` service is enabled. No fixed LAN address is required by these endpoints. |
-| Recovery access | SSH is enabled in the installed system. It is useful only after the Pi joins the LAN and if you have the existing Pi login. This is separate from the OctoPrint login. |
+| Hardware | Raspberry Pi Zero 2 W, with support for an attached camera. |
+| Storage | microSD card with a 256 MiB FAT partition labeled `boot` and an approximately 29.5 GiB ext4 partition labeled `rootfs`. On the Pi, these mount at `/boot` and `/`, respectively. |
+| Operating system | Raspbian GNU/Linux 10 (Buster), 32-bit ARM (`armhf` packages); Raspberry Pi OS base image dated 2020-12-02. |
+| OctoPi | `0.18.0` (`/etc/octopi_version`). |
+| OctoPrint | `1.10.3` (installed package metadata). The enabled `octoprint.service` starts OctoPrint from its Python 3.7 virtual environment. The OctoPi image version and the installed OctoPrint version are independent. |
 
-No network mounts or enabled VPN/tunnel services were found in the configuration examined. Router-side reservations, client isolation, and runtime behavior cannot be determined from the card. Keep the legacy installation on a trusted LAN; do not forward its ports to the internet.
+## Network configuration
 
-## Recommissioning decision
+| Component | Configuration |
+| --- | --- |
+| Wi-Fi | `wpa_supplicant` uses `/etc/wpa_supplicant/wpa_supplicant.conf`, a symlink to `/boot/octopi-wpa-supplicant.txt`. The boot file defines one active saved network and a country setting. The older `octopi-network.txt` file has no active assignments. |
+| Address and gateway | `dhcpcd` is enabled with its Wi-Fi and resolver hooks. There are no active static address, gateway, or DNS overrides in `/etc/dhcpcd.conf`. NetworkManager is not installed in the inspected configuration; `systemd-networkd` is disabled. |
+| DNS | `resolvconf` is configured to regenerate `/etc/resolv.conf` from network settings. The offline file contains a public resolver entry; the effective resolver after boot has not been verified. |
+| Hostname and discovery | `/etc/hostname` sets `octopi`, and `/etc/hosts` maps it locally. Avahi is enabled for multicast DNS (mDNS), which supports discovery through `octopi.local` on a compatible local network. |
+| Web interface | HAProxy is enabled and listens on ports 80 and 443, forwarding to services on the Pi itself. |
+| Camera | `webcamd` is enabled. The configured stream uses a relative `/webcam/` path and the snapshot URL points back to the Pi. Neither endpoint requires a fixed LAN address. |
+| Administrative access | SSH is enabled. A Pi login is separate from an OctoPrint login. |
 
-Keep DHCP and Avahi. The saved profile appeared to match the current network, so no Wi-Fi edit was needed for the initial test. If the profile does not match the next household's network, back up and edit only `octopi-wpa-supplicant.txt` on the `boot` partition.
+DHCP allows the router to assign network settings automatically. Avahi provides a consistent local name without requiring a private DNS server. The hostname can fail if a client does not support mDNS, multicast traffic is blocked, or another device uses the same name. Use the router's current DHCP lease list to find the Pi's address in those cases.
 
-- [Change Wi-Fi](../how-to/change-wifi.md)
-- [Recover network access](../runbooks/recover-print-server-network.md)
+No network mounts or enabled VPN/tunnel services were identified in the inspected configuration. Router-side reservations and client isolation depend on the network to which the Pi is connected. Keep this legacy installation on a trusted LAN; do not forward its control interfaces to the internet.
+
+To move the print server to another network, retain DHCP and Avahi and update the saved Wi-Fi profile as necessary using the guide below.
+
+## Verification status
+
+Baseline as of 2026-12-04:
+
+- Hardware and installed configuration: inspected from the microSD card; software versions are from installed metadata.
+- Live access: the owner confirmed SSH and the OctoPrint web interface were accessible. This does not establish that hostname resolution, DHCP leases, or resolver settings were independently checked.
+- Wi-Fi profile replacement, recovery/rollback, and camera preview: not yet verified end to end.
+
+## Related documentation
+
+- [Connect the print server to a new Wi-Fi network](../how-to/change-wifi.md)
+- [Recover an unreachable print server](../runbooks/recover-print-server-network.md)
 - Upstream: [OctoPi 0.18.0 release notes](https://github.com/guysoft/OctoPi/releases/tag/0.18.0), [OctoPrint Wi-Fi setup FAQ](https://faq.octoprint.org/wifi-setup), [Raspberry Pi Zero 2 W specifications](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/)
