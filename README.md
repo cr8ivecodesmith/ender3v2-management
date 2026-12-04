@@ -6,6 +6,20 @@ Owning a 3D printer involves more than knowing how to print something. Over time
 
 This repository is intended to make that knowledge accessible and maintainable, particularly for owners who are technically curious but may not necessarily have a background in software engineering or electronics.
 
+## Start here
+
+**[Getting started with the Ender 3 V2](docs/tutorials/getting-started.md)** introduces the printer, slicer and two operating paths. You can use the printer directly from its microSD card, or use the optional Raspberry Pi with OctoPrint on your local network.
+
+| What you want to do | Guide |
+| --- | --- |
+| Prepare and print using the printer screen, without Wi-Fi | [Operate the printer directly](docs/how-to/operate-printer.md) |
+| Print and monitor from a browser | [Operate OctoPrint](docs/how-to/operate-octoprint.md) |
+| Connect the Pi to another Wi-Fi network | [Change Wi-Fi](docs/how-to/change-wifi.md) |
+| Recover an unreachable Pi | [Network recovery](docs/runbooks/recover-print-server-network.md) |
+| Understand the installed hardware, versions and capabilities | [Printer firmware](docs/reference/printer-firmware.md) and [print server](docs/reference/print-server.md) |
+
+The references capture the configuration at handover in December 2026. Basic probing and mesh creation, SSH access and the web interface were confirmed; a complete print was not tested during recommissioning. The Pi uses legacy software and is optional for printing; see the print server reference for support and migration considerations.
+
 ## Purpose
 
 The repository aims to help printer owners:
@@ -49,11 +63,6 @@ It will be organized around different practical needs:
 | Explanation | Understand how components work together and why particular decisions were made. |
 | Runbooks | Perform maintenance, troubleshooting, and recovery procedures. |
 
-- [Print server configuration](docs/reference/print-server.md)
-- [Operate OctoPrint on the Ender 3 V2](docs/how-to/operate-octoprint.md)
-- [Connect the print server to a new Wi-Fi network](docs/how-to/change-wifi.md)
-- [Recover an unreachable print server](docs/runbooks/recover-print-server-network.md)
-
 ## Working with AI assistants
 
 The repository is intended to be useful both independently and with the assistance of AI tools.
@@ -82,4 +91,4 @@ Deployment-specific credentials, private network configurations, personal files,
 
 ## Project status
 
-This repository is in its initial development stage. Documentation and supporting resources will be added as the printer's configuration, operational procedures, and maintenance practices are investigated and verified.
+The initial documentation describes the handover configuration and available operating procedures. Future owners can update the references and guides as they verify functionality or change the system.
