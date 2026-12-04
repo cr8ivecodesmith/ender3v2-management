@@ -44,6 +44,7 @@ Original card running OctoPrint `1.10.3`, checked on 2026-12-04 (UTC). OctoPrint
 | Marlin EEPROM Editor | `eeprom_marlin` | `3.3.0` | Reads and edits supported Marlin firmware settings; maintenance only. |
 | Resource Monitor | `resource_monitor` | `0.3.16` | Displays Pi resource usage. |
 | Slicer Thumbnails | `prusaslicerthumbnails` | `1.0.8` | Displays previews embedded in G-code by a compatible slicer. |
+
 Use **Settings → Plugin Manager** to check installed versions and enabled state after a restore. Verify compatibility before reinstalling plugins on a new image. Backup & Restore, Classic Webcam, and Plugin Manager are bundled and are not part of the third-party list.
 
 ## Verification status
