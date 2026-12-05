@@ -47,13 +47,21 @@ Original card running OctoPrint `1.10.3`, checked on 2026-12-04 (UTC). OctoPrint
 
 Use **Settings → Plugin Manager** to check installed versions and enabled state after a restore. Verify compatibility before reinstalling plugins on a new image. Backup & Restore, Classic Webcam, and Plugin Manager are bundled and are not part of the third-party list.
 
+## Version-specific resources and support
+
+- [OctoPi 0.18.0 release notes](https://github.com/guysoft/OctoPi/releases/tag/0.18.0) describe the original operating system image.
+- [OctoPrint 1.10.3 documentation](https://docs.octoprint.org/en/1.10.3/) and [release notes](https://octoprint.org/blog/2024/11/05/new-release-1.10.3/) describe the installed application version.
+- [OctoPrint plugin directory](https://plugins.octoprint.org/) provides upstream plugin links. Current plugin versions and documentation may differ from the installed versions.
+
+The Buster base is legacy software ([Debian 10 standard LTS ended June 30, 2024](https://www.debian.org/News/2024/20240615)). Python 3.7 is also past its supported lifetime. Routine package updates do not establish a supported software stack. If you want to continue using browser-based printing long term, plan a migration to a supported OctoPi image using the [official download and setup guide](https://octoprint.org/download/) when practical. Prefer a separate card and retain the original for rollback. Do not expose the old installation to the internet. Printing directly does not require the Pi or any software upgrade.
+
 ## Verification status
 
 Baseline as of 2026-12-04:
 
 - Hardware and installed configuration: inspected from the microSD card; software versions are from installed metadata.
 - Live access: the owner confirmed SSH and the OctoPrint web interface were accessible. This does not establish that hostname resolution, DHCP leases, or resolver settings were independently checked.
-- Wi-Fi profile replacement, recovery/rollback, and camera preview: not yet verified end to end.
+- Wi-Fi profile replacement, recovery/rollback, camera preview, USB-streamed printing and individual plugin behavior: not yet verified end to end. See the [printer firmware reference](printer-firmware.md#verification-status) for printer-side checks.
 
 ## Related documentation
 
