@@ -4,6 +4,8 @@ This is a hands-on preparation for the first print, especially after moving the 
 
 ## Meet the printer
 
+![Illustration of the Ender 3 V2 with its top-mounted eBOX Lite, filament guide, extruder, Bowden tube, hotend, probe, PEI plate, spacers and control screen.](../images/ender3v2-overview.svg)
+
 | Part | What it does |
 | --- | --- |
 | eSUN eBOX Lite | The enclosed spool holder on top of the printer also warms and dries filament. |
@@ -38,6 +40,8 @@ PLA and PLA+ are good starting materials for this Bowden machine. PLA is general
 When pausing preparation, switch off the heaters and allow the hotend to cool with the fans operating. See [filament handling](../how-to/operate-printer.md#load-or-unload-filament) for unloading.
 
 ## Run automatic bed leveling
+
+![Close-up illustration of the leveling probe, nozzle, magnetic PEI sheet, heated bed, silicone spacer and adjustment knob.](../images/bed-and-probe.svg)
 
 Your printer already has silicone spacers to help keep the bed aligned. Leave the bed adjustment knobs alone unless there is a problem. For your first print, make and save a fresh bed mesh (a map of small height differences).
 

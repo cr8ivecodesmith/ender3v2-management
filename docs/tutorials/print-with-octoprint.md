@@ -4,6 +4,8 @@ Now that you can print directly, you can skip transferring the microSD card each
 
 ## Connect to the print server
 
+The USB cable connects the Pi to the printer's front USB port. See the [front connections illustration](make-your-first-print.md#print) if you need help finding it.
+
 OctoPrint is already installed on the Pi. You don't need to install or update anything to use it. Its system card is separate from the printer's print-file card.
 
 Keep this older software on your trusted home network only, never expose it to the internet, and dismiss update prompts. If you ever need to replace it, [keep a backup and use a separate Pi card](../how-to/operate-octoprint.md#before-maintenance-or-an-upgrade) with experienced help. Direct microSD printing is always an alternative.

@@ -4,6 +4,8 @@ Your eSUN eBOX Lite sits on top of the Ender 3 V2. It is both a dryer and an enc
 
 ## Load a spool and print
 
+See the [printer illustration](../tutorials/prepare-your-printer.md#meet-the-printer) to recognize the top-mounted box and the filament path.
+
 1. Check that the existing top mount is secure, horizontal and stable with a loaded spool. Keep ventilation openings clear and the power cord away from moving parts. If the mounting is loose or damaged after transport, stop and use a stable separate surface until it is repaired.
 2. With the box cool, open the lid. Put suitable dry desiccant in its designated rear compartment if available, and place the spool on the rollers.
 3. Guide the filament through the outlet toward the Ender's extruder using the existing feed arrangement. Close the lid. Pull gently to check that the spool unwinds without catching and the filament does not rub or bend sharply.
