@@ -6,7 +6,8 @@ This is a hands-on preparation for the first print, especially after moving the 
 
 | Part | What it does |
 | --- | --- |
-| Spool and extruder | Supply and push filament. |
+| eSUN eBOX Lite | The enclosed spool holder on top of the printer also warms and dries filament. |
+| Extruder | Pulls filament from the box and pushes it through the Bowden tube. |
 | Bowden tube | The original tube guides filament from the extruder to the hotend. |
 | Hotend and nozzle | The original hotend melts plastic; the 0.4 mm brass nozzle deposits it. |
 | Magnetic PEI plate | A removable print surface that helps PLA stick and makes removing cooled prints easier. |
@@ -24,9 +25,9 @@ The printer's software (firmware) is MRiscoC Professional Firmware 2.1.3, May 20
 
 ## Load PLA
 
-PLA and PLA+ are good starting materials for this Bowden machine. PLA is generally easy to print but can soften in a hot environment and deform under sustained load. Save flexible or higher-temperature materials for later exploration. Your setup includes a filament dryer. If a spool has been open for a long time or its storage history is unknown, consider drying it before printing. Follow the short [filament care guide](../how-to/care-for-filament.md) for temperature, drying and storage. You do not need to run the dryer before every print if the filament is already dry.
+PLA and PLA+ are good starting materials for this Bowden machine. PLA is generally easy to print but can soften in a hot environment and deform under sustained load. Save flexible or higher-temperature materials for later exploration. The eSUN eBOX Lite on top of the printer is your usual spool holder. It can also warm PLA/PLA+ using heating level 1 when needed. You can print directly from it with heating off if the filament is already dry. See [filament care](../how-to/care-for-filament.md) for its controls and storage guidance.
 
-1. Power on and place the spool so filament can unwind freely.
+1. Check that the dryer is securely supported on top of the printer, its cord is clear of moving parts and its vents are unobstructed. Place the spool inside, thread the filament through the outlet toward the extruder and close the lid. Check that the spool turns freely. Power on the printer.
 2. Use **Prepare → Auto Home** if needed to establish the printer position; watch the probe and movement. Raise the nozzle clear of the bed using the movement controls.
 3. Choose the preheat option in **Prepare** (or set the appropriate temperature for your spool). Wait until the nozzle is hot enough for loading. Preheating means bringing the machine to temperature.
 4. Trim the filament end. Press the extruder release lever and gently feed the filament through the extruder and Bowden tube toward the nozzle. Alternatively use the firmware's load/extrude option if present.

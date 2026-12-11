@@ -14,7 +14,8 @@ Choose resources as you need them. None is required viewing before your first pr
 - [Thomas Sanladerer / Made with Layers: 3D Printing Basics (2020)](https://toms3d.org/2020/06/12/3d-printing-basics/) — general concepts and practical foundations.
 - [Prusa: PLA](https://help.prusa3d.com/article/pla_2062) — material properties and limitations.
 - [Prusa: Drying filament](https://help.prusa3d.com/article/drying-filament_332086) — moisture symptoms, drying and storage.
-- [eSUN PLA+](https://www.esun3d.com/pla-pro-product) — product-specific material and drying recommendations for the baseline filament.
+- [eSUN eBOX Lite](https://www.esun3d.com/ebox-lite) and [eBOX Lite user guide](https://manuals.plus/esun/ebox-lite-filament-storage-box-manual) — the supplied dryer and enclosed spool holder; level selection, timer and filament outlet.
+- [eSUN PLA+](https://www.esun3d.com/pla-pro-product) — product-specific material guidance for the baseline filament.
 
 ## The Ender 3 V2
 

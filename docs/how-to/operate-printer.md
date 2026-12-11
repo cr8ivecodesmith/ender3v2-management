@@ -58,6 +58,8 @@ The exact plate brand and PEI finish are not recorded. Other materials can adher
 
 ## Load or unload filament
 
+The top-mounted [eSUN eBOX Lite](care-for-filament.md#load-a-spool-and-print) serves as the usual enclosed spool holder. Check its stability and make sure the spool rotates freely and the outlet-to-extruder path is clear before feeding filament.
+
 1. With the printer idle, raise the nozzle clear of the bed using the movement controls after homing, if needed.
 2. Preheat to the temperature appropriate to the actual filament and hotend. Do not force cold filament through the nozzle.
 3. For loading, trim the filament end, guide it into the extruder, and feed it through the filament path. Use the extruder's release lever where applicable or the firmware's load/extrude function if available. Continue gently until material flows from the nozzle. Stop if the extruder clicks repeatedly, material does not feed, or the path is obstructed.

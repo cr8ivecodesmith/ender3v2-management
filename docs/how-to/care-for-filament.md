@@ -1,41 +1,44 @@
-# Dry and store your filament
+# Use the eSUN eBOX Lite and care for filament
 
-Your setup includes a separate filament dryer. Filament can absorb moisture from the air, particularly in humid conditions. Drying removes absorbed moisture; sealed storage helps prevent it from returning.
+Your eSUN eBOX Lite sits on top of the Ender 3 V2. It is both a dryer and an enclosed spool holder. You can leave the spool inside and feed the printer directly from the box, with or without heating.
 
-## When to dry
+## Load a spool and print
 
-- A spool that has been stored open for a long time, or whose storage history is unknown, may benefit from drying before use.
-- Popping or hissing at the nozzle, bubbles, rough surfaces or unusual stringing can suggest moisture. Other causes include incorrect temperature, slicer settings or extrusion problems.
-- A dry, properly stored spool that prints normally does not need to be dried before every job. Even a new sealed spool is not a guarantee of dryness.
+1. Check that the existing top mount is secure, horizontal and stable with a loaded spool. Keep ventilation openings clear and the power cord away from moving parts. If the mounting is loose or damaged after transport, stop and use a stable separate surface until it is repaired.
+2. With the box cool, open the lid. Put suitable dry desiccant in its designated rear compartment if available, and place the spool on the rollers.
+3. Guide the filament through the outlet toward the Ender's extruder using the existing feed arrangement. Close the lid. Pull gently to check that the spool unwinds without catching and the filament does not rub or bend sharply.
+4. Follow [Load PLA](../tutorials/prepare-your-printer.md#load-pla) to heat the printer nozzle and feed the filament through the extruder and original Bowden tube.
+
+There is no need to transfer the spool to an open holder before printing. If the filament is dry, leave the heater off.
 
 ## Dry a spool
 
-1. Read the filament label and find the manufacturer's drying temperature and time. Check the dryer model and its manual, including the spool's temperature limit.
-2. Put the spool into the dryer as directed by its manual. Use the PLA setting or compatible manual temperature and duration.
-3. Let the dryer complete the cycle on a stable, nonflammable surface with the required airflow and clearances. Follow the manufacturer's supervision instructions and do not cover vents or exceed the unit's rated temperature.
-4. When finished, allow the spool to cool as instructed, then load it for printing or place it in sealed storage. Keep the spool end secured so it cannot tangle.
+Moisture can cause popping at the nozzle, bubbles, excessive stringing or rough extrusion. These symptoms can also have other causes. Consider drying a spool that has been exposed to humid air for a long time or has an unknown storage history. Even a sealed new spool is not guaranteed dry.
 
-Examples of published settings, not universal presets:
+The eBOX Lite uses **heating levels**, not a selectable temperature in degrees. Its manual recommends:
 
-| Material | Drying temperature | Duration |
-| --- | --- | --- |
-| PLA/rPLA (Prusa recommendation) | 45 °C | 6 hours |
-| eSUN PLA+ | 50 °C | 8–12 hours |
+| Control | Setting for PLA/PLA+ |
+| --- | --- |
+| TEMP | Level 1 (roughly 40 °C air temperature under the manual's test conditions) |
+| TIME | Remaining heating time in hours; adjustable in half-hour increments |
+| TEMP level 0 | No heating |
 
-Sources: [Prusa drying guide](https://help.prusa3d.com/article/drying-filament_332086) and [eSUN PLA+ specifications](https://www.esun3d.com/pla-pro-product).
+1. Check the box, original power adapter, cord and mount before applying power. Use the supplied adapter or a manufacturer-approved equivalent.
+2. Load the spool and close the cover. Turn on the dryer.
+3. Use the mode button to reach **TEMP** and the up/down buttons to select level 1. If the display has gone dark, wake it with a button press first.
+4. Switch to **TIME** and choose a heating duration suitable for the material and spool. For PLA, a supervised six-hour trial is a reasonable starting point if drying is needed; it is not an eBOX Lite manufacturer-specified drying duration or a guarantee of dryness. Reassess the result before repeating.
+5. Let the timer count down. Keep the box closed during drying, do not touch the heating plate, and do not cover ventilation openings. You can feed filament during heating if the mounted setup is secure and you supervise it. Turn the dryer off when not in use.
 
-Use settings suitable for the actual material, spool and dryer. Too much heat can soften PLA or deform the spool. These temperatures are for drying, not the hotend or print bed. Do not improvise with a household oven. The supplied dryer's exact model and controls have not been verified; look for its label and manual before use.
+See the [eBOX Lite user guide](https://manuals.plus/esun/ebox-lite-filament-storage-box-manual) for illustrations and controls. The measured air temperature varies with room conditions; the number on the TEMP display is a level, not degrees Celsius.
+
+The manufacturer's [product page](https://www.esun3d.com/ebox-lite) cautions that this unit is intended primarily to maintain filament condition while printing, and is not suited to severely moisture-saturated filament or high-temperature drying. Do not compensate by setting higher heating levels for PLA. General filament drying recommendations (for example, [Prusa's PLA recommendation](https://help.prusa3d.com/article/drying-filament_332086)) may specify temperatures higher than this unit delivers at level 1; they are not interchangeable eBOX Lite presets. Avoid household ovens.
 
 ## Store between prints
 
-Once the spool has cooled, keep unused filament in a sealed bag or airtight container with suitable dry desiccant. Desiccant helps keep dry filament dry; ordinary storage is not a substitute for active drying of a wet spool. Replace or regenerate desiccant according to its instructions. Secure the loose filament end without crossing it under other turns.
-
-## Printing from the dryer is optional
-
-The simplest method is to dry the spool and then put it on the printer's usual spool holder. Some dryers can feed filament directly during printing, but not all can. Only try this if the manufacturer's instructions support it and the spool can turn freely, with a smooth feed path to the Ender's Bowden extruder. Do not assume that a dryer is suitable for continuous heated operation during printing.
+The closed box protects the loaded spool from dust and reduces exposure to room air, especially with dry desiccant, but it is not an airtight long-term storage container. Leave the spool in the box for convenient routine use; for longer storage, unload it and place the cooled spool in a sealed bag or container with dry desiccant. Secure the loose end to prevent tangles. Replace or regenerate desiccant according to its instructions.
 
 ## Need help?
 
-Use the [AI context prompt](../getting-help.md) and add: "My filament is [material and brand]. My dryer is [model from the label, or a photo of its controls]. It has been stored [how and for how long]. Help me find the manufacturer's drying instructions, choose a compatible setting and recognize possible moisture problems. Do not guess the controls or temperature limits."
+Use the [AI context prompt](../getting-help.md) and add: "I have an eSUN eBOX Lite mounted above my Ender 3 V2, feeding directly to the Bowden extruder. I'm using [filament brand/material]. My question is [describe the issue]. Refer to the eBOX Lite manual, help me identify the TEMP and TIME controls or check the filament feed path, and avoid assuming the displayed heating level is a temperature."
 
 Return to [Get the printer ready](../tutorials/prepare-your-printer.md#load-pla) or [Solve problems and keep learning](../tutorials/keep-learning.md).
