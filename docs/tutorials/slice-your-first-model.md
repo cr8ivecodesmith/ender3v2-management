@@ -38,4 +38,8 @@ If you're uncertain about any of these checks, get help from an experienced oper
 
 With the [AI context prompt](../getting-help.md), add: "Walk me through importing the supplied bundle and slicing this model in PrusaSlicer. Ask for a screenshot of my selected presets and preview if needed. Explain any warning before I export."
 
-Next: [Get the printer ready](prepare-your-printer.md).
+## Next step
+
+[**3. Get the printer ready →**](prepare-your-printer.md)
+
+[Back to the learning guide](../../README.md#start-here)

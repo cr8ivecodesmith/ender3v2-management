@@ -48,4 +48,8 @@ Watch [Thomas Sanladerer's 3D Printing Basics](https://toms3d.org/2020/06/12/3d-
 
 If you're unsure about a model, use the [optional AI context prompt](../getting-help.md) and add: "Here is the model link. Is it a suitable first PLA print on my Ender? Help me identify the downloadable model file, not a ready-to-print G-code file."
 
-Next: [Prepare your model](slice-your-first-model.md).
+## Next step
+
+[**2. Prepare your model in PrusaSlicer →**](slice-your-first-model.md)
+
+[Back to the learning guide](../../README.md#start-here)
