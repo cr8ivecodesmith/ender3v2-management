@@ -4,7 +4,7 @@ This is a hands-on preparation for the first print, especially after moving the 
 
 ## Meet the printer
 
-![Illustration of the Ender 3 V2 with its top-mounted eBOX Lite, filament guide, extruder, Bowden tube, hotend, probe, PEI plate, spacers and control screen.](../images/ender3v2-overview.svg)
+![Illustration of the Ender 3 V2 with its top-mounted eBOX Lite, filament guide, extruder, Bowden tube, hotend, probe, PEI plate, spacers, control screen and Raspberry Pi enclosure.](../images/ender3v2-overview.svg)
 
 | Part | What it does |
 | --- | --- |
@@ -16,6 +16,7 @@ This is a hands-on preparation for the first print, especially after moving the 
 | Silicone bed spacers | Replace the original springs and help keep bed alignment stable. |
 | Automatic leveling probe | Measures the bed so the printer can compensate for small height differences. |
 | Screen and knob | Let you prepare, move and control the printer. |
+| Raspberry Pi (optional) | Runs OctoPrint from inside the honeycomb enclosure next to the screen. |
 
 The printer's software (firmware) is MRiscoC Professional Firmware 2.1.3, May 2023, with probe-assisted Unified Bed Leveling (UBL). Generic Ender videos can show different menus. If a menu looks different, check the linked firmware guide or ask for help before choosing an unfamiliar option.
 

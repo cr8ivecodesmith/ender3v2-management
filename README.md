@@ -1,5 +1,7 @@
 # Start making things with your Ender 3 V2
 
+![Cartoon illustration of the Ender 3 V2 with its top-mounted filament dryer, honeycomb enclosure and a small orange printed cat.](docs/images/ender3v2-welcome.webp)
+
 What would you like to make? A cable organizer, a plant label, a toy, or perhaps a replacement part for something at home?
 
 You can start with models other people have shared online. Learn how to prepare a model, use your printer and take care of it. Start with PLA or PLA+ and try one small print at a time.
