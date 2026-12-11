@@ -4,6 +4,8 @@ A 3D printer lets you turn a model on your computer into a real object. Try maki
 
 This guide is for the Creality Ender 3 V2 with three useful upgrades: an automatic bed-leveling probe, silicone bed spacers and a removable Creality magnetic PEI build plate. It retains the original Bowden tube and hotend with a 0.4 mm brass nozzle, and runs MRiscoC firmware. These upgrades make bed preparation and print removal easier without changing the basic printing workflow. Start with PLA or PLA+. The top-mounted eSUN eBOX Lite doubles as a filament dryer and enclosed spool holder, so you can feed filament directly from it. Use the supplied vacuum bags and USB pump to keep unused filament dry. Power the printer through the supplied voltage regulator after checking its rating and connections. You don't need to learn programming, Linux, GitHub or 3D design to get started. Read these pages in your browser.
 
+> **Keep the supplied software versions.** Do not update the printer firmware or accept OctoPrint, plugin or system upgrade prompts during ordinary use. The supplied versions already provide the printing features taught here. If an upgrade becomes necessary, get experienced help and preserve a recoverable copy first. Keep the legacy OctoPrint server on a trusted local network only, or print directly from microSD instead. See [software preservation and backups](docs/how-to/operate-octoprint.md#before-maintenance-or-an-upgrade).
+
 ## Start here
 
 | Learn at your own pace | What you'll do |

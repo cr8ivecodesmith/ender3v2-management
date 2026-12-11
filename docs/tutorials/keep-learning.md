@@ -16,7 +16,7 @@ If movement, heating or electrical behavior seems unsafe, stop and seek experien
 | Printer restarts or loses power during printing | Stop and check the power source, regulator rating and connections when safe. See [power setup](../how-to/operate-printer.md#connect-the-voltage-regulator). An AVR cannot keep a print running through a complete outage. |
 | OctoPrint opens but cannot connect | Check printer power and USB data cable, then [OctoPrint controls](../how-to/operate-octoprint.md#open-and-explore-the-interface). |
 
-Take a picture of the failed print or screen. Use [getting help](../getting-help.md) to search or ask a chatbot with your actual configuration. Avoid arbitrary calibration commands, changing many settings or flashing firmware just to see if it helps.
+Take a picture of the failed print or screen. Use [getting help](../getting-help.md) to search or ask a chatbot with your actual configuration. Avoid arbitrary calibration commands, changing many settings or flashing firmware just to see if it helps. Keep the installed firmware and OctoPrint versions; dismiss routine update prompts. If a necessary server migration arises, [back up the Pi card and use a separate card](../how-to/operate-octoprint.md#before-maintenance-or-an-upgrade) with experienced help.
 
 ## Keep the printer useful
 

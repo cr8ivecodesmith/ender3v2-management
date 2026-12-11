@@ -112,4 +112,4 @@ For internal nozzle residue, see [cleaning filament](#use-cleaning-filament-when
 
 ## Save settings and maintain the baseline
 
-Store only deliberate changes that you have verified. Keep a record of changed settings; do not reset to defaults to troubleshoot an unrelated problem. UBL meshes have their own save/load operations. Temperature autotuning, motion tuning and firmware flashing are separate maintenance activities, not first-print prerequisites.
+Store only deliberate changes that you have verified. Keep a record of changed settings; do not reset to defaults to troubleshoot an unrelated problem. UBL meshes have their own save/load operations. Temperature autotuning and motion tuning are separate maintenance activities, not first-print prerequisites. Keep the installed printer firmware unchanged. Do not flash a newer build or reset the printer to defaults; a reliable rollback has not been established. See the [firmware reference](../reference/printer-firmware.md) for the limits of recovery.
