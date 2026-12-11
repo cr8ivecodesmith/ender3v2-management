@@ -2,7 +2,7 @@
 
 A 3D printer lets you turn a model on your computer into a real object. Try making a cable clip, a drawer organizer, a plant label, a small gift, or something you have always wanted to have.
 
-This guide is for the Creality Ender 3 V2 with three useful upgrades: an automatic bed-leveling probe, silicone bed spacers and a removable magnetic PEI build plate. It retains the original Bowden tube and hotend with a 0.4 mm brass nozzle, and runs MRiscoC firmware. These upgrades make bed preparation and print removal easier without changing the basic printing workflow. Start with PLA or PLA+. You don't need to learn programming, Linux, GitHub or 3D design to get started. Read these pages in your browser.
+This guide is for the Creality Ender 3 V2 with three useful upgrades: an automatic bed-leveling probe, silicone bed spacers and a removable magnetic PEI build plate. It retains the original Bowden tube and hotend with a 0.4 mm brass nozzle, and runs MRiscoC firmware. These upgrades make bed preparation and print removal easier without changing the basic printing workflow. Start with PLA or PLA+. A separate filament dryer is also provided to help keep your printing material in good condition. You don't need to learn programming, Linux, GitHub or 3D design to get started. Read these pages in your browser.
 
 ## Start here
 
@@ -25,6 +25,7 @@ Need help along the way? Each tutorial includes optional resources or a question
 | Task | Guide |
 | --- | --- |
 | Install or recreate slicer settings | [PrusaSlicer setup](docs/how-to/set-up-prusaslicer.md) |
+| Dry and store filament | [Filament care](docs/how-to/care-for-filament.md) |
 | Use the printer screen, calibrate or change filament | [Direct printer operation](docs/how-to/operate-printer.md) |
 | Use OctoPrint controls or manage plugins | [OctoPrint operation](docs/how-to/operate-octoprint.md) |
 | Connect the Pi to another Wi-Fi network | [Change Wi-Fi](docs/how-to/change-wifi.md) |

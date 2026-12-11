@@ -24,6 +24,10 @@ This is the printer-side configuration at handover, as distinct from the [Raspbe
 
 The version, build, machine name, dimensions and Z-offset were read from the printer's Info Screen. The controller name identifies the firmware target, not proof of the exact installed MCU, display model, probe model, or thermistor. The mechanical configuration above is separately reported by the previous owner (December 11, 2026), not established by the firmware screen. Check the physical hardware if a change depends on its exact details.
 
+## Supporting equipment
+
+A separate filament dryer was included at handover, as reported by the previous owner. Its manufacturer, model, temperature range, controls and feed-through capability have not been recorded or verified. See [filament care](../how-to/care-for-filament.md) for the model-independent procedure. The dryer is optional for ordinary printing when the filament is already dry.
+
 ## What the upgrades mean in practice
 
 - The probe measures the bed; the firmware uses the saved UBL mesh to compensate for small variations. It does not physically turn the leveling knobs or set the correct nozzle height by itself.

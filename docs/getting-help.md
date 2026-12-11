@@ -6,7 +6,7 @@ You can use this guide independently. If you want more explanation or run into a
 
 Copy the following text, then add your question and any relevant observations. The tutorial you're reading may suggest a question to add.
 
-> I'm a beginner learning on a Creality Ender 3 V2 with its original Bowden extruder, tube and hotend, a 0.4 mm brass nozzle, silicone bed spacers, a removable magnetic PEI plate, MRiscoC Professional Firmware 2.1.3 (build 20230522, Ender3V2-422-BLTUBL-MPC) and probe-assisted UBL bed leveling. The supplied PrusaSlicer presets were exported with version 2.9.2, for the 0.4 mm nozzle and eSUN PLA+. The exact probe model and PEI finish are not recorded. The start G-code loads and activates mesh slot 0 after homing. A full print with the portable configuration has not yet been verified. I may print directly from microSD, or use the optional Raspberry Pi Zero 2 W with OctoPi 0.18.0 and OctoPrint 1.10.3.
+> I'm a beginner learning on a Creality Ender 3 V2 with its original Bowden extruder, tube and hotend, a 0.4 mm brass nozzle, silicone bed spacers, a removable magnetic PEI plate, MRiscoC Professional Firmware 2.1.3 (build 20230522, Ender3V2-422-BLTUBL-MPC) and probe-assisted UBL bed leveling. The supplied PrusaSlicer presets were exported with version 2.9.2, for the 0.4 mm nozzle and eSUN PLA+. I also have a separate filament dryer; its make and model are not recorded. The exact probe model and PEI finish are not recorded. The start G-code loads and activates mesh slot 0 after homing. A full print with the portable configuration has not yet been verified. I may print directly from microSD, or use the optional Raspberry Pi Zero 2 W with OctoPi 0.18.0 and OctoPrint 1.10.3.
 >
 > My guide is https://github.com/cr8ivecodesmith/ender3v2-management. Read the relevant guide and version-specific upstream documentation if you can. If you cannot access them, ask me to paste the relevant page. Ask what I see on my printer screen instead of assuming menu names match. Help me one step at a time, in plain language, and explain what a successful result looks like. Distinguish observations from guesses. Start with safe, non-destructive checks. Guide me through building and saving mesh slot 0 before my first print; do not recommend adjusting the bed knobs unless there is evidence of mechanical misalignment. Avoid unnecessary upgrades. If heating, movement or electrical safety is uncertain, tell me to stop and get experienced help. Do not ask for passwords or API keys.
 >
@@ -16,7 +16,7 @@ Use the actual firmware, slicer version, nozzle and filament if they differ from
 
 ## Describe a problem
 
-Tell the person or chatbot what you expected, what actually happened, when it happened (before printing, first layer, later in the job), which material and presets you used, and what you already tried. A photo or screenshot of the symptom helps; remove private information first. For OctoPrint, say whether the browser opens and whether the printer reports a connection.
+If filament moisture might be involved, include the spool's material and brand, storage history, dryer model (if known), and any drying temperature and duration you used. Tell the person or chatbot what you expected, what actually happened, when it happened (before printing, first layer, later in the job), which material and presets you used, and what you already tried. A photo or screenshot of the symptom helps; remove private information first. For OctoPrint, say whether the browser opens and whether the printer reports a connection.
 
 Ask for one check at a time and record the result. Don't execute unfamiliar G-code or let a chatbot assume a physical test succeeded. Keep control of the printer yourself. Never share credentials, private configuration backups, account details or unredacted logs containing secrets.
 
@@ -25,6 +25,7 @@ Ask for one check at a time and record the result. Don't execute unfamiliar G-co
 Try combining the hardware or software name with the symptom or task, for example:
 
 - `Ender 3 V2 Bowden filament loading`
+- `PLA filament drying popping stringing manufacturer drying settings`
 - `magnetic PEI build plate PLA cleaning and print removal`
 - `MRiscoC 20230522 UBL Z offset calibration`
 - `PrusaSlicer 2.9 PLA first layer adhesion`

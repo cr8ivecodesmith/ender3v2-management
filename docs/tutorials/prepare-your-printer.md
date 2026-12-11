@@ -24,7 +24,7 @@ The printer's software (firmware) is MRiscoC Professional Firmware 2.1.3, May 20
 
 ## Load PLA
 
-PLA and PLA+ are good starting materials for this Bowden machine. PLA is generally easy to print but can soften in a hot environment and deform under sustained load. Save flexible or higher-temperature materials for later exploration. Store unused filament dry in a sealed bag with desiccant, and secure the loose end to the spool.
+PLA and PLA+ are good starting materials for this Bowden machine. PLA is generally easy to print but can soften in a hot environment and deform under sustained load. Save flexible or higher-temperature materials for later exploration. Your setup includes a filament dryer. If a spool has been open for a long time or its storage history is unknown, consider drying it before printing. Follow the short [filament care guide](../how-to/care-for-filament.md) for temperature, drying and storage. You do not need to run the dryer before every print if the filament is already dry.
 
 1. Power on and place the spool so filament can unwind freely.
 2. Use **Prepare → Auto Home** if needed to establish the printer position; watch the probe and movement. Raise the nozzle clear of the bed using the movement controls.
