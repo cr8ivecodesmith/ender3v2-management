@@ -4,7 +4,7 @@ Now that you can print directly, you can skip transferring the microSD card each
 
 ## Connect to the print server
 
-The Pi already has OctoPi 0.18.0 and OctoPrint 1.10.3 installed. Its system card is separate from the printer's print-file card. This is legacy software: use only on a trusted local network, never expose it to the internet. For long-term use see the [migration guidance](../reference/print-server.md#version-specific-resources-and-support).
+The Pi already has OctoPi 0.18.0 and OctoPrint 1.10.3 installed. Its system card is separate from the printer's print-file card. **Keep these versions.** Ignore routine OctoPrint, plugin and operating-system update prompts. This is legacy software: use only on a trusted local network, never expose it to the internet. If a change is necessary, get help and [preserve the original Pi card](../how-to/operate-octoprint.md#before-maintenance-or-an-upgrade) before experimenting. You can always use direct microSD printing without the Pi.
 
 1. If the Pi needs to join a new household Wi-Fi network, follow [Change Wi-Fi](../how-to/change-wifi.md). This is a one-time network task, not part of every print. Keep the original system card intact except for deliberate, backed-up changes.
 2. With the Pi powered on, open `http://octopi.local/` in a browser on the same local network. If it doesn't open, find its current address in your router's client list or use the [network recovery guide](../runbooks/recover-print-server-network.md). You can still print directly while resolving network problems.

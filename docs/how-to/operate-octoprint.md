@@ -4,6 +4,8 @@ OctoPrint 1.10.3 provides a browser interface to the printer through the Raspber
 
 You can also [operate the printer directly](operate-printer.md) without OctoPrint. The legacy server should only be used on a trusted LAN, with no internet-facing access.
 
+> **Do not accept routine update prompts.** Preserve the installed OctoPi, OctoPrint and plugin versions. They already provide the features described here. If a change is necessary, follow the [backup and migration guidance](#before-maintenance-or-an-upgrade) first.
+
 For a guided first browser-based print, use [Print from your browser](../tutorials/print-with-octoprint.md) after completing a direct print. This page is the detailed operational guide.
 
 ## Open and explore the interface
@@ -47,7 +49,7 @@ The [inventory](../reference/print-server.md#octoprint-plugins) records exact in
 | Arc-Welder | Optional conversion of compatible G-code segments into arc moves; confirm firmware arc support first. Leave conversion off for an initial troubleshooting baseline if not known to work. |
 | Creality-2x-temperature-reporting-fix | Background compatibility workaround for certain Creality firmware temperature reports. Its necessity with the installed MRiscoC build is not established. |
 | Marlin EEPROM Editor | Inspect supported firmware parameters. Editing or storing values is advanced maintenance, not part of normal printing. |
-| Firmware Updater | Advanced firmware flashing on supported hardware; do not use without board-specific verification and a recovery path. Its presence does not establish that the installed controller can be flashed this way. |
+| Firmware Updater | Leave unused. Firmware flashing is not part of normal operation; its presence does not establish that the installed controller can be safely flashed or restored. |
 
 These capabilities are described from installed plugin metadata and upstream descriptions, not individual physical tests. Use **Settings → Plugin Manager** to inspect current versions and find plugin project links. The [official plugin directory](https://plugins.octoprint.org/) and [1.10.3 bundled plugin documentation](https://docs.octoprint.org/en/1.10.3/bundledplugins/index.html) explain additional features. Current plugin releases may not work with the old Python/OctoPrint environment.
 
@@ -59,9 +61,23 @@ If a camera is attached, check the live view in Control. Timelapse depends on wo
 
 ## Before maintenance or an upgrade
 
-- Use **Settings → Access Control** to manage web users. The Pi's SSH login is separate. Keep administrator credentials private; review old accounts and API keys at ownership transfer.
-- Use **Settings → Backup & Restore** to create and download an application backup; keep it outside this public repository. It does not replace a complete system backup or a record of printer firmware settings.
-- Refresh the [plugin inventory](../reference/print-server.md#octoprint-plugins) before reinstalling. Check plugin compatibility on a new image rather than blindly restoring everything.
-- Keep the original card intact if testing a supported OctoPi image on a separate card. Compare against a successful supervised print once you have established one.
+Keep the supplied versions as a snapshot in time. Dismiss ordinary update notifications for OctoPrint, installed plugins and the Pi operating system. Do not use Firmware Updater to flash the printer. Network configuration and account management are normal owner tasks, not software upgrades.
 
-See [OctoPrint's 1.10.3 release notes](https://octoprint.org/blog/2024/11/05/new-release-1.10.3/) for the release-specific context.
+### Preserve a fallback
+
+Even if no upgrade is planned, arrange a complete backup of the Pi's system microSD card when practical. This is different from the printer's card for G-code.
+
+1. In OctoPrint, **Settings → Backup & Restore** can create an application backup. Download it and store it privately; it is useful for settings but is not a full system image.
+2. When the printer is idle, shut down the Pi cleanly. Wait for shutdown, disconnect power and remove the Pi's card.
+3. On a computer with a card reader, use a trusted disk-imaging tool to **read** the entire card (all partitions) into an image file. Check the selected source device carefully. Do not format, erase or write to the original card. Keep the image and original card private because they may contain account credentials and Wi-Fi details.
+4. Verify the image and, if possible, restore it to a separate compatible card of sufficient capacity and check that it boots, the web interface opens and the printer connection works. Never claim that a backup is restorable merely because an image file exists. Ask an experienced person for help if unfamiliar with disk imaging.
+
+### If a new server installation becomes necessary
+
+The old software is no longer a supported security baseline. Use it only on a trusted local network, with no internet-facing access. If it becomes unsafe or incompatible, disconnect the Pi and use direct microSD printing. Do not accept a routine update notification to try to fix it.
+
+If you need browser-based printing again, get experienced help to install a supported OctoPi image on a **different** microSD card. Retain the untouched original card as the simplest fallback. Check plugin compatibility, restore only appropriate settings, verify connectivity and perform a supervised test print before relying on the replacement. To return to the original setup, shut down the Pi, disconnect power and swap the original card back in, provided it remains suitable for safe local use.
+
+The Pi backup does not preserve the printer controller firmware or its settings. See the [firmware reference](../reference/printer-firmware.md) for why firmware updates should be avoided.
+
+See [OctoPrint's 1.10.3 release notes](https://octoprint.org/blog/2024/11/05/new-release-1.10.3/) for the release-specific context and the [print server reference](../reference/print-server.md#version-specific-resources-and-support) for the legacy software limitations.

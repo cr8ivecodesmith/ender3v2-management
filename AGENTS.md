@@ -9,7 +9,7 @@ It serves both as a technical management repository and as a practical knowledge
 - Prioritize reliability, safety, maintainability, and recoverability.
 - Prefer the simplest solution that adequately addresses the owner's needs.
 - Preserve working configurations unless there is a clear reason to change them.
-- Treat upgrades and modifications as deliberate decisions rather than routine improvements.
+- Treat the installed printer firmware and OctoPi/OctoPrint/plugin stack as a version-frozen handover baseline, not a system to upgrade routinely. Advise owners to dismiss ordinary update prompts; do not recommend or perform in-place updates, firmware flashing, or factory resets as first-line troubleshooting. A necessary security or compatibility migration requires experienced assistance, explicit owner approval, and a verified rollback path. Keep the legacy server off the public internet; prefer direct microSD printing if its security cannot be maintained.
 - Help owners develop enough understanding to operate and maintain their equipment independently.
 - Keep the repository usable with any AI assistant, coding agent, or without one.
 
