@@ -1,0 +1,40 @@
+# Learning resources
+
+Choose resources as you need them. None is required viewing before your first print.
+
+## Finding models
+
+- [Printables](https://www.printables.com/) — a good starting point, including integration with PrusaSlicer 2.9.
+- [Thingiverse](https://www.thingiverse.com/) — many established designs and Ender accessories.
+- [MakerWorld](https://makerworld.com/) — models from a wide range of creators. Download the geometry rather than using Bambu printer settings.
+- [PrusaSlicer and Printables](https://help.prusa3d.com/article/printables-in-prusaslicer_822448) — explains the integrated model browser.
+
+## Understanding 3D printing
+
+- [Thomas Sanladerer / Made with Layers: 3D Printing Basics (2020)](https://toms3d.org/2020/06/12/3d-printing-basics/) — general concepts and practical foundations.
+- [Prusa: PLA](https://help.prusa3d.com/article/pla_2062) — material properties and limitations.
+
+## The Ender 3 V2
+
+- [Troy McMillan RC: Ultimate Beginner's Guide to 3D Printing with Ender 3 V2 (2021)](https://www.youtube.com/watch?v=b2Od4YHcLAQ) — physical setup, filament, leveling and basic workflow.
+- [CHEP / Filament Friday: How to Setup an Ender 3 V2 (2020)](https://www.youtube.com/watch?v=X6cqQZTc-4Q) — physical assembly and orientation.
+
+These older videos are useful for seeing a machine of the same generation. They may demonstrate stock firmware, manual leveling, Cura or different accessories. They are not exact instructions for this modified printer; follow the [printer preparation tutorial](tutorials/prepare-your-printer.md) and installed firmware guidance instead.
+
+## Slicing and experimentation
+
+- [First print with PrusaSlicer 2.9](https://help.prusa3d.com/article/first-print-with-prusaslicer-2-9_1753) — interface and slicing workflow; select the repository's Ender presets rather than Prusa printer defaults.
+- [Infill](https://help.prusa3d.com/article/infill_42) and [supports](https://help.prusa3d.com/article/support-material_1698) — when experimenting with a successful baseline.
+- [PrusaSlicer knowledge base](https://help.prusa3d.com/product/prusaslicer) — look up other controls.
+
+## Calibrating this printer and using OctoPrint
+
+- [MRiscoC May 2023 release](https://github.com/mriscoc/Ender3V2S1/releases/tag/20230522) — installed build generation.
+- [Calibration guides](https://github.com/mriscoc/Ender3V2S1/wiki/Calibration-Guides), [bed tramming](https://github.com/mriscoc/Ender3V2S1/wiki/Bed-tramming-menu) and [mesh leveling](https://github.com/mriscoc/Ender3V2S1/wiki/Mesh-Leveling-Menu) — illustrations and explanations. The wiki evolves; confirm menu availability and compatibility with the 2023 firmware.
+- [OctoPrint 1.10.3 documentation](https://docs.octoprint.org/en/1.10.3/) — version-specific reference. Newer tutorials may use different screens.
+
+## Create your own models
+
+- [Tinkercad](https://www.tinkercad.com/) — an approachable way to experiment with simple 3D designs.
+
+Return to the [tutorial sequence](../README.md#start-here) whenever you want a practical next step. For questions, see [getting help](getting-help.md).

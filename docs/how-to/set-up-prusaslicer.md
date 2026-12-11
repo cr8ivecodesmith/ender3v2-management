@@ -2,6 +2,8 @@
 
 PrusaSlicer turns a model into a `.gcode` file. You can print that file from the printer's own microSD card or upload it through OctoPrint. You don't need to connect PrusaSlicer to the printer or the network.
 
+For a first-time slicing walkthrough, start with [Prepare your model](../tutorials/slice-your-first-model.md). This page retains detailed setup, manual recreation and the one-time technical checks required before printing.
+
 ## Install PrusaSlicer
 
 Use a [current stable PrusaSlicer release](https://github.com/prusa3d/PrusaSlicer/releases/latest) that supports your computer. **PrusaSlicer 2.9.2** is the version that produced the original presets. If a newer version reports substitutions on import or slices differently, use the [official 2.9.2 release](https://github.com/prusa3d/PrusaSlicer/releases/tag/version_2.9.2) as the matching-version fallback, provided it runs on your OS. Older versions are not verified with these presets.

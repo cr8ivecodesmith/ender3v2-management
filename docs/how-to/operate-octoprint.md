@@ -4,6 +4,8 @@ OctoPrint 1.10.3 provides a browser interface to the printer through the Raspber
 
 You can also [operate the printer directly](operate-printer.md) without OctoPrint. The legacy server should only be used on a trusted LAN, with no internet-facing access.
 
+For a guided first browser-based print, use [Print from your browser](../tutorials/print-with-octoprint.md) after completing a direct print. This page is the detailed operational guide.
+
 ## Open and explore the interface
 
 On the same local network, open `http://octopi.local/` and sign in. If necessary, use the Pi's address from the router's DHCP lease list. See [change Wi-Fi](change-wifi.md) or [network recovery](../runbooks/recover-print-server-network.md) if access fails.
