@@ -7,10 +7,11 @@ This is a hands-on preparation for the first print, especially after moving the 
 | Part | What it does |
 | --- | --- |
 | Spool and extruder | Supply and push filament. |
-| Bowden tube | Guides filament from the extruder to the hotend. |
-| Hotend and nozzle | Heat the filament and deposit molten plastic. |
-| Bed / build surface | Supports the object while it is printed. |
-| Probe | Measures the bed to help the printer compensate for height differences. |
+| Bowden tube | The original tube guides filament from the extruder to the hotend. |
+| Hotend and nozzle | The original hotend melts plastic; the 0.4 mm brass nozzle deposits it. |
+| Magnetic PEI plate | A removable print surface that helps PLA stick and makes removing cooled prints easier. |
+| Silicone bed spacers | Replace the original springs and help keep bed alignment stable. |
+| Automatic leveling probe | Measures the bed so the printer can compensate for small height differences. |
 | Screen and knob | Let you prepare, move and control the printer. |
 
 The printer's software (firmware) is MRiscoC Professional Firmware 2.1.3, May 2023, with probe-assisted Unified Bed Leveling (UBL). Generic Ender videos can show different menus. Treat menu names here as navigation cues, not an exact tested transcript.
@@ -35,7 +36,9 @@ When pausing preparation, switch off the heaters and allow the hotend to cool wi
 
 ## Prepare the bed after transport
 
-Automatic probing helps, but it does not replace mechanical alignment or setting the nozzle height. Do this at the intended bed temperature with the surface clean and free of loose filament.
+Your silicone spacers help the bed stay aligned, and the probe handles small height differences. You shouldn't have to adjust the knobs or rebuild the mesh for every print. After moving the printer, however, check the alignment and nozzle height once.
+
+With the printer cool, make sure the magnetic PEI plate is seated flat and clean, with no debris underneath. Avoid touching the print surface. See [PEI plate care](../how-to/operate-printer.md#care-for-the-magnetic-pei-plate) if it needs cleaning. Then calibrate at the intended bed temperature.
 
 1. Home the printer with **Prepare → Auto Home**. Stop if the probe fails to deploy or the nozzle approaches the bed without stopping.
 2. Find **Bed Tramming** / the assisted tramming wizard. Follow its corner readings and turn the corresponding bed knobs only while the machine is stationary. This makes the bed roughly parallel to nozzle travel.
@@ -49,7 +52,7 @@ A mesh is a map of small bed-height differences. The supplied slicer profile loa
 
 The machine homes without abnormal motion, filament flows, and the bed has a valid saved mesh and checked nozzle height. Complete the [one-time profile checks](../how-to/set-up-prusaslicer.md#before-you-print) before starting a job. If unsure, ask an experienced operator to help verify the physical setup. Never test a suspected unsafe configuration by printing.
 
-For visual orientation, watch [CHEP's Ender 3 V2 setup](https://www.youtube.com/watch?v=X6cqQZTc-4Q). Its stock firmware instructions may differ. See [learning resources](../learning-resources.md) for more.
+For visual orientation, watch [CHEP's Ender 3 V2 setup](https://www.youtube.com/watch?v=X6cqQZTc-4Q). Its stock glass bed, springs and manual leveling may differ from your upgraded machine, as may its firmware menus. See [learning resources](../learning-resources.md) for more.
 
 With the [AI context prompt](../getting-help.md), add: "Guide me through loading PLA and calibrating this printer after transport, one step at a time. Ask what I see on the screen. Use the MRiscoC guidance, not a generic stock firmware menu."
 

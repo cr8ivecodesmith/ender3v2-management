@@ -21,9 +21,9 @@ Do not experiment with advanced motion limits, steps, probe offsets or heater se
 
 ## Prepare the bed and nozzle
 
-Tramming, the leveling mesh and Z-offset are three different things: tramming makes the bed and nozzle travel approximately parallel; the mesh compensates for remaining surface variation; Z-offset establishes the nozzle height. None replaces the others.
+This printer has silicone bed spacers instead of springs, a removable magnetic PEI plate and an automatic leveling probe. The spacers help preserve alignment; check rather than adjust the knobs unnecessarily. Tramming, the leveling mesh and Z-offset are three different things: tramming makes the bed and nozzle travel approximately parallel; the mesh compensates for remaining surface variation; Z-offset establishes the nozzle height. None replaces the others.
 
-1. With the machine idle, clear the bed, clean the surface appropriately for its material, and ensure the probe can deploy without hitting anything. Keep hands and tools away from moving parts.
+1. With the machine idle and cool, clear the bed, check that the PEI plate sits flat on its magnetic base, remove debris underneath and clean it as described below. Ensure the probe can deploy without hitting anything. Keep hands and tools away from moving parts.
 2. Use **Prepare → Auto Home**. Observe movement and probing. Stop immediately if the probe fails to deploy, a motor binds, or the nozzle approaches the bed without stopping.
 3. For calibration at printing conditions, use the appropriate preheat and wait for temperatures to stabilize. Treat the nozzle and bed as hot even if you are not yet printing. Keep the nozzle tip free of filament residue using safe tools.
 4. Use **Prepare → Bed Tramming** and the assisted wizard if available. Follow the displayed corner measurements and adjust the corresponding knobs only while movement is stopped. Repeat until the bed is reasonably aligned; do not force knobs against their limits.
@@ -32,6 +32,17 @@ Tramming, the leveling mesh and Z-offset are three different things: tramming ma
 7. Ensure a valid mesh will be loaded and activated for printing using the [UBL and slicer notes](../reference/printer-firmware.md#slicer-compatibility). Saving a mesh does not by itself guarantee it is active after homing.
 
 For more detailed instructions and illustrations, use the upstream [calibration guide](https://github.com/mriscoc/Ender3V2S1/wiki/Calibration-Guides), [tramming guide](https://github.com/mriscoc/Ender3V2S1/wiki/Bed-tramming-menu), and [mesh guide](https://github.com/mriscoc/Ender3V2S1/wiki/Mesh-Leveling-Menu). Their menus may reflect newer firmware. If a step differs, stop and check the installed version rather than guessing.
+
+## Care for the magnetic PEI plate
+
+For ordinary PLA prints, a clean PEI surface and correct nozzle height are a good starting point; additional adhesives are usually unnecessary.
+
+- Handle the cool plate by the edges. Check that both the plate and magnetic base are free of debris, and reinstall it flat.
+- When cleaning is needed, use the plate manufacturer's recommended cleaner. A gentle wash of the removable plate with mild dish soap and warm water, followed by a thorough rinse and drying, is useful for oily residue if compatible with its coating. Keep water off the printer and magnetic base. Avoid abrasive tools, harsh solvents and touching the cleaned surface.
+- After printing, allow the plate to cool to room temperature. Lift the plate from the magnetic base and gently flex it if it is designed to flex. Do not bend it sharply, pry against the bed or scrape the PEI coating. If a print stays stuck, stop and investigate rather than forcing it.
+- Recheck the nozzle gap and mesh after changing to a different build plate or if the plate or magnetic base has shifted or become damaged.
+
+The exact plate brand and PEI finish are not recorded. Other materials can adhere too strongly to some PEI finishes; check compatibility before branching beyond PLA. For general principles, see [Prusa's print surface preparation](https://help.prusa3d.com/article/print-surface-preparation_686951) and [first-layer guidance](https://help.prusa3d.com/article/first-layer-issues_1804). These describe Prusa sheets, not the exact installed plate.
 
 ## Load or unload filament
 
@@ -49,7 +60,7 @@ The exact feed path and available filament menus depend on the hardware. Do not 
 2. Save the resulting G-code to the printer's compatible FAT-formatted microSD card. Use a short, simple filename; safely eject the card from the computer. Do not use or format the Pi's system card.
 3. With no other job running, insert the card in the printer's accessible print-file slot. Select the file from **Print**, check the name, and confirm. If the Pi is connected, make sure OctoPrint is idle and is not sending commands.
 4. Stay at the printer while it homes, heats and begins the first layer. Look for smooth motion and adhesion without scraping or dragging filament. Use Pause only when intending to resume; use Stop/Cancel for a failed job. If unsafe heating or motion cannot be stopped with controls, use the physical power switch.
-5. After completion, verify heating has stopped, allow the printer and part to cool, and remove the part according to the build surface's instructions. Do not pry aggressively against the bed.
+5. After completion, verify heating has stopped, allow the PEI plate and part to cool, and follow [PEI plate care](#care-for-the-magnetic-pei-plate) to remove the part without prying against the bed.
 
 A successful print does not require the Raspberry Pi, a browser, or any plugin. For browser-based printing, see [Operate OctoPrint](operate-octoprint.md).
 

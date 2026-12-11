@@ -8,7 +8,7 @@ If movement, heating or electrical behavior seems unsafe, stop and seek experien
 
 | Symptom | Where to start |
 | --- | --- |
-| First layer lifts or scrapes | Clean the bed appropriately; check the nozzle gap and saved mesh with the [bed preparation guide](../how-to/operate-printer.md#prepare-the-bed-and-nozzle). |
+| First layer lifts or scrapes | Check that the PEI plate is clean and seated flat; check the nozzle gap and saved mesh with the [bed preparation guide](../how-to/operate-printer.md#prepare-the-bed-and-nozzle). |
 | Filament does not flow | Verify the spool, temperature and loading path; use [filament handling](../how-to/operate-printer.md#load-or-unload-filament). Do not force a blockage. |
 | File not visible | Confirm plain G-code, the correct printer-side card, and a short filename; see [direct printing](../how-to/operate-printer.md#print-from-the-printer-microsd-card). |
 | Browser can't reach OctoPrint | Check the Pi and network; use [Wi-Fi setup](../how-to/change-wifi.md) or [network recovery](../runbooks/recover-print-server-network.md). |
@@ -18,7 +18,7 @@ Take a picture of the failed print or screen. Use [getting help](../getting-help
 
 ## Keep the printer useful
 
-Keep the bed clean and filament dry. Periodically inspect cables, belts and the filament path while the machine is cool and powered off; don't adjust parts without a reason. Keep the original slicer bundle and record changes that work. Recheck the bed after transport or mechanical changes. For server backups and maintenance, see [OctoPrint operation](../how-to/operate-octoprint.md#before-maintenance-or-an-upgrade).
+Keep the [PEI plate clean](../how-to/operate-printer.md#care-for-the-magnetic-pei-plate) and filament dry. The silicone spacers help maintain alignment; adjust the bed knobs only when a check indicates a need. Periodically inspect cables, belts and the filament path while the machine is cool and powered off; don't adjust parts without a reason. Keep the original slicer bundle and record changes that work. Recheck the bed after transport or mechanical changes. For server backups and maintenance, see [OctoPrint operation](../how-to/operate-octoprint.md#before-maintenance-or-an-upgrade).
 
 ## Make something of your own
 

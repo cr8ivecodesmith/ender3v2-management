@@ -7,6 +7,12 @@ This is the printer-side configuration at handover, as distinct from the [Raspbe
 | Component | Configuration |
 | --- | --- |
 | Printer | Creality Ender 3 V2 |
+| Bed-leveling hardware | Added automatic bed-leveling probe; exact model unconfirmed |
+| Bed mounting | Silicone spacers in place of the original springs; adjustment knobs retained |
+| Build surface | Removable magnetic PEI build plate; brand and surface finish unconfirmed |
+| Extrusion system | Original Bowden extrusion system and original tube |
+| Hotend and nozzle | Original hotend; 0.4 mm brass nozzle |
+| Other hardware | Otherwise stock, as reported by the previous owner |
 | Firmware | MRiscoC Professional Firmware, version shown as `2.1.3 MRiscoC` |
 | Build | `20230522 - 20:57` (May 22, 2023) |
 | Machine name | `Ender3V2-422-BLTUBL-MPC` |
@@ -16,7 +22,16 @@ This is the printer-side configuration at handover, as distinct from the [Raspbe
 | Dimensions displayed | 235 × 235 × 250 mm; not a measurement of the usable print area |
 | Z-offset displayed | −2.91 mm, recorded before transfer; not a recommended value to copy |
 
-The version, build, machine name, dimensions and Z-offset were read from the printer's Info Screen. The controller name identifies the firmware target, not proof of the exact installed MCU, display model, probe model, or thermistor. Nozzle diameter and other mechanical modifications are not established by this screen. Check the physical hardware if a change depends on those details.
+The version, build, machine name, dimensions and Z-offset were read from the printer's Info Screen. The controller name identifies the firmware target, not proof of the exact installed MCU, display model, probe model, or thermistor. The mechanical configuration above is separately reported by the previous owner (December 11, 2026), not established by the firmware screen. Check the physical hardware if a change depends on its exact details.
+
+## What the upgrades mean in practice
+
+- The probe measures the bed; the firmware uses the saved UBL mesh to compensate for small variations. It does not physically turn the leveling knobs or set the correct nozzle height by itself.
+- Silicone spacers help the bed retain its mechanical alignment, so routine adjustment should be less frequent when the setup is stable. They do not eliminate tramming or the need to check calibration after transport.
+- The removable magnetic PEI surface is suitable for starting with PLA. Keep it clean, seated flat, and free of debris underneath. After a print, let it cool to room temperature, remove the sheet and gently flex it if designed to flex. Do not pry against the printer or scrape the coating.
+- The original Bowden tube, hotend and brass nozzle are a sensible PLA/PLA+ baseline. Do not assume an all-metal hotend, upgraded temperature capability or an abrasion-resistant nozzle. Check actual hotend and tube limits before investigating hotter materials, and avoid abrasive filled filaments on the brass nozzle.
+
+See [bed and nozzle preparation](../how-to/operate-printer.md#prepare-the-bed-and-nozzle) and [PEI care](../how-to/operate-printer.md#care-for-the-magnetic-pei-plate) for practical instructions.
 
 ## What the firmware does
 
@@ -43,12 +58,12 @@ This installation uses UBL, not ordinary bilinear ABL. A valid mesh must be avai
 
 ## Verification status
 
-Baseline as of 2026-12-04:
+Baseline checks on 2026-12-04, supplemented by owner-reported hardware details on 2026-12-11:
 
 - Info Screen: version and configuration identifiers observed.
 - Automatic bed leveling and mesh creation: confirmed by the previous owner.
 - Complete print, first-layer quality after transport, mesh reuse, and individual menu features: not verified during recommissioning.
-- Exact hardware details not shown in the firmware information remain unconfirmed.
+- The probe upgrade, silicone spacers, magnetic PEI plate, original Bowden tube and hotend, and 0.4 mm brass nozzle are owner-reported; exact probe model, plate finish, component condition and controller details remain unverified.
 
 ## Upstream references
 

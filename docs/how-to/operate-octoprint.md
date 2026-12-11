@@ -32,7 +32,7 @@ The printer must be powered on and connected over USB for printer controls. A fu
 3. Slice for the actual printer, including its UBL-compatible start G-code and correct material. In **Files**, upload the exported G-code, select it, verify the name, and choose Print. There is no need to transfer it onto the printer's microSD card for a normal USB-streamed job.
 4. Stay physically present while the printer homes and begins printing. Monitor the first layer and temperatures. Use Pause only for a temporary interruption, or Cancel to abandon the job. If unsafe movement or heating cannot be stopped with controls, switch the printer off physically. The camera does not replace supervision.
 5. Keep the Pi running and the USB connection intact throughout a USB-streamed job. Closing the browser does not stop OctoPrint's ongoing job; turning off the Pi can interrupt it. Do not start another print from the printer display.
-6. Confirm completion and that heater targets are off. Allow cooling before removing the part. If shutting down the Pi, use its configured shutdown action while idle, or `sudo poweroff` on the Pi, then wait for shutdown before disconnecting power.
+6. Confirm completion and that heater targets are off. Allow the PEI plate to cool and follow [PEI plate care](operate-printer.md#care-for-the-magnetic-pei-plate) to remove the part. If shutting down the Pi, use its configured shutdown action while idle, or `sudo poweroff` on the Pi, then wait for shutdown before disconnecting power.
 
 ## Understand the installed plugins
 
