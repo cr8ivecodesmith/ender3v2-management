@@ -2,7 +2,7 @@
 
 Use the printer's screen, knob and printer-side microSD card. OctoPi is optional. This guide is for the [May 2023 Professional Firmware UBL build](../reference/printer-firmware.md); menu names below are navigation cues from upstream documentation, not a tested transcript of every installed menu.
 
-Before your first use, follow the [getting-started checks](../tutorials/getting-started.md).
+New to 3D printing? Start with [Get the printer ready](../tutorials/prepare-your-printer.md) and [Make your first print](../tutorials/make-your-first-print.md). This page is the detailed task reference.
 
 ## Find your way around the screen
 
@@ -27,8 +27,8 @@ Tramming, the leveling mesh and Z-offset are three different things: tramming ma
 2. Use **Prepare → Auto Home**. Observe movement and probing. Stop immediately if the probe fails to deploy, a motor binds, or the nozzle approaches the bed without stopping.
 3. For calibration at printing conditions, use the appropriate preheat and wait for temperatures to stabilize. Treat the nozzle and bed as hot even if you are not yet printing. Keep the nozzle tip free of filament residue using safe tools.
 4. Use **Prepare → Bed Tramming** and the assisted wizard if available. Follow the displayed corner measurements and adjust the corresponding knobs only while movement is stopped. Repeat until the bed is reasonably aligned; do not force knobs against their limits.
-5. Use the probe auto-leveling or mesh-building option (the mesh menu may be under Advanced). Watch the probing process; do not interfere with the probe. Inspect the completed mesh for failed measurements or large unexpected variation. Save a valid mesh to a known UBL slot and note which slot you use. Preserve existing slots when possible.
-6. Use the Z Probe Wizard / Z-offset adjustment to check the nozzle gap using the upstream calibration procedure. Make small adjustments, never drive the nozzle into the surface, and store the setting when appropriate. The recorded offset is historical, not a universal target. Check the first layer to confirm the actual gap.
+5. Use the Z Probe Wizard / Z-offset adjustment to check the nozzle gap using the upstream calibration procedure. Make small adjustments, never drive the nozzle into the surface, and store the setting when appropriate. The recorded offset is historical, not a universal target. Check the first layer to confirm the actual gap.
+6. Use the probe auto-leveling or mesh-building option (the mesh menu may be under Advanced). Watch the probing process; do not interfere with the probe. Inspect the completed mesh for failed measurements or large unexpected variation. Save a valid mesh to slot 0 for the supplied slicer profile, preserving other slots when possible. Verify that slot 0 can be loaded.
 7. Ensure a valid mesh will be loaded and activated for printing using the [UBL and slicer notes](../reference/printer-firmware.md#slicer-compatibility). Saving a mesh does not by itself guarantee it is active after homing.
 
 For more detailed instructions and illustrations, use the upstream [calibration guide](https://github.com/mriscoc/Ender3V2S1/wiki/Calibration-Guides), [tramming guide](https://github.com/mriscoc/Ender3V2S1/wiki/Bed-tramming-menu), and [mesh guide](https://github.com/mriscoc/Ender3V2S1/wiki/Mesh-Leveling-Menu). Their menus may reflect newer firmware. If a step differs, stop and check the installed version rather than guessing.

@@ -1,0 +1,29 @@
+# 7. Solve problems and keep learning
+
+You now have two ways to print. You don't need to memorize all the causes of printing problems. Learn how to observe, investigate and make one change at a time.
+
+## Start with what you see
+
+If movement, heating or electrical behavior seems unsafe, stop and seek experienced help. For ordinary failed prints, record the symptom and when it occurred, let the printer cool as appropriate, then check the simplest likely causes first.
+
+| Symptom | Where to start |
+| --- | --- |
+| First layer lifts or scrapes | Clean the bed appropriately; check the nozzle gap and saved mesh with the [bed preparation guide](../how-to/operate-printer.md#prepare-the-bed-and-nozzle). |
+| Filament does not flow | Verify the spool, temperature and loading path; use [filament handling](../how-to/operate-printer.md#load-or-unload-filament). Do not force a blockage. |
+| File not visible | Confirm plain G-code, the correct printer-side card, and a short filename; see [direct printing](../how-to/operate-printer.md#print-from-the-printer-microsd-card). |
+| Browser can't reach OctoPrint | Check the Pi and network; use [Wi-Fi setup](../how-to/change-wifi.md) or [network recovery](../runbooks/recover-print-server-network.md). |
+| OctoPrint opens but cannot connect | Check printer power and USB data cable, then [OctoPrint controls](../how-to/operate-octoprint.md#open-and-explore-the-interface). |
+
+Take a picture of the failed print or screen. Use [getting help](../getting-help.md) to search or ask a chatbot with your actual configuration. Avoid arbitrary calibration commands, changing many settings or flashing firmware just to see if it helps.
+
+## Keep the printer useful
+
+Keep the bed clean and filament dry. Periodically inspect cables, belts and the filament path while the machine is cool and powered off; don't adjust parts without a reason. Keep the original slicer bundle and record changes that work. Recheck the bed after transport or mechanical changes. For server backups and maintenance, see [OctoPrint operation](../how-to/operate-octoprint.md#before-maintenance-or-an-upgrade).
+
+## Make something of your own
+
+Try measuring a simple object and designing an organizer or label with [Tinkercad](https://www.tinkercad.com/). Export an STL and use the same slicing and printing workflow. Explore tolerances by making small test pieces before committing to a long print.
+
+Later, investigate other filaments through [material guides](https://help.prusa3d.com/materials). This printer is set up primarily as a PLA/PLA+ learning machine; other materials may require different temperatures, ventilation, hardware or handling. Flexible filament can be harder to feed through a Bowden tube. Don't assume that a material supported by another printer is suitable here.
+
+Browse [learning resources](../learning-resources.md) for more ideas, explanations and demonstrations.

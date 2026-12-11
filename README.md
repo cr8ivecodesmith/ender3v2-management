@@ -1,95 +1,37 @@
-# Ender 3 V2 Management
+# Start making things with your Ender 3 V2
 
-A practical knowledge base and technical management repository for the Creality Ender 3 V2 3D printer and its supporting systems.
+A 3D printer lets you turn a model on your computer into a real object. Try making a cable clip, a drawer organizer, a plant label, a small gift, or something you have always wanted to have.
 
-Owning a 3D printer involves more than knowing how to print something. Over time, there is also a need to understand how to maintain it, diagnose problems, manage its configuration, and recover it when something stops working.
-
-This repository is intended to make that knowledge accessible and maintainable, particularly for owners who are technically curious but may not necessarily have a background in software engineering or electronics.
+This guide is for the Creality Ender 3 V2 with the installed MRiscoC firmware, automatic bed probing and Bowden filament feed. Start with PLA or PLA+. You don't need to learn programming, Linux, GitHub or 3D design to get started. Read these pages in your browser.
 
 ## Start here
 
-**[Getting started with the Ender 3 V2](docs/tutorials/getting-started.md)** introduces the printer, slicer and two operating paths. You can use the printer directly from its microSD card, or use the optional Raspberry Pi with OctoPrint on your local network.
-
-| What you want to do | Guide |
+| Learn at your own pace | What you'll do |
 | --- | --- |
-| Set up a slicer on Windows or Mac | [Set up PrusaSlicer](docs/how-to/set-up-prusaslicer.md) |
-| Prepare and print using the printer screen, without Wi-Fi | [Operate the printer directly](docs/how-to/operate-printer.md) |
-| Print and monitor from a browser | [Operate OctoPrint](docs/how-to/operate-octoprint.md) |
+| [1. Find something to make](docs/tutorials/getting-started.md) | Discover models and understand the printing process. |
+| [2. Prepare your model](docs/tutorials/slice-your-first-model.md) | Install PrusaSlicer, use the supplied presets and create a print file. |
+| [3. Get the printer ready](docs/tutorials/prepare-your-printer.md) | Meet the machine, load PLA and prepare the bed. |
+| [4. Make your first print](docs/tutorials/make-your-first-print.md) | Print from the microSD card, without Wi-Fi. |
+| [5. Experiment](docs/tutorials/experiment-with-print-settings.md) | Explore quality, strength and print time. |
+| [6. Print from your browser](docs/tutorials/print-with-octoprint.md) | Use the optional Raspberry Pi and OctoPrint. |
+| [7. Solve problems and keep learning](docs/tutorials/keep-learning.md) | Troubleshoot, maintain the printer and explore design. |
+
+For a first print after moving the printer, complete the preparation and one-time configuration checks before starting a job. The supplied settings are a handover baseline, not a newly verified print.
+
+Need help along the way? Each tutorial includes optional resources or a question you can take to an AI chatbot. See [learning resources](docs/learning-resources.md) and [getting help with AI](docs/getting-help.md). No AI tool is required.
+
+## Look up a task
+
+| Task | Guide |
+| --- | --- |
+| Install or recreate slicer settings | [PrusaSlicer setup](docs/how-to/set-up-prusaslicer.md) |
+| Use the printer screen, calibrate or change filament | [Direct printer operation](docs/how-to/operate-printer.md) |
+| Use OctoPrint controls or manage plugins | [OctoPrint operation](docs/how-to/operate-octoprint.md) |
 | Connect the Pi to another Wi-Fi network | [Change Wi-Fi](docs/how-to/change-wifi.md) |
 | Recover an unreachable Pi | [Network recovery](docs/runbooks/recover-print-server-network.md) |
-| Understand the installed hardware, versions and capabilities | [Printer firmware](docs/reference/printer-firmware.md) and [print server](docs/reference/print-server.md) |
 
-The references capture the configuration at handover in December 2026. Basic probing and mesh creation, SSH access and the web interface were confirmed; a complete print was not tested during recommissioning. The Pi uses legacy software and is optional for printing; see the print server reference for support and migration considerations.
+## Technical knowledge base
 
-## Purpose
+The [printer firmware](docs/reference/printer-firmware.md) and [print server](docs/reference/print-server.md) references record the installed configuration and verification status at handover in December 2026. Basic probing and mesh creation, SSH access and the web interface were confirmed; a complete print was not tested. The Pi runs legacy software and is optional.
 
-The repository aims to help printer owners:
-
-- Set up and operate the printer.
-- Understand its hardware and software components.
-- Perform routine maintenance and calibration.
-- Diagnose and resolve common problems.
-- Manage and preserve working configurations.
-- Recover the system after hardware or software failures.
-- Evaluate and implement modifications when they serve a practical purpose.
-
-The goal is not necessarily to build the most advanced configuration possible, but to maintain a reliable printer that its owners can understand and manage independently.
-
-## Scope
-
-The repository may contain documentation, configuration files, scripts, and other resources covering:
-
-- Printer hardware and mechanical components.
-- Firmware and printer configuration.
-- Print servers and supporting computers.
-- Network connectivity and remote management.
-- Slicer configuration and printing workflows.
-- Calibration and preventive maintenance.
-- Troubleshooting and system recovery.
-- Hardware and software modifications.
-
-Where practical, documented configurations should be reproducible and accompanied by relevant setup and verification instructions.
-
-## Documentation
-
-Documentation will develop alongside actual experience with the printer, rather than attempting to anticipate every possible problem or configuration from the outset.
-
-It will be organized around different practical needs:
-
-| Documentation | Purpose |
-| --- | --- |
-| Tutorials | Learn how to use and understand the printer. |
-| How-to guides | Accomplish specific tasks. |
-| Reference | Look up hardware, software, and configuration details. |
-| Explanation | Understand how components work together and why particular decisions were made. |
-| Runbooks | Perform maintenance, troubleshooting, and recovery procedures. |
-
-## Working with AI assistants
-
-The repository is intended to be useful both independently and with the assistance of AI tools.
-
-An AI assistant can help explain unfamiliar concepts, investigate problems, interpret configurations, suggest diagnostic procedures, and assist with maintaining the repository.
-
-The [AGENTS.md](AGENTS.md) file provides project-specific guidance for assistants working with this repository.
-
-You are free to use whichever assistant or tools you prefer. No particular AI service or development environment is required.
-
-An assistant cannot independently establish the physical condition of a printer. Its recommendations should be evaluated against actual observations, relevant documentation, and appropriate safety precautions.
-
-## Maintenance philosophy
-
-A working configuration is worth preserving.
-
-Changes should address an actual need, and improvements should be evaluated not only in terms of new capabilities but also in terms of the complexity they introduce, their reliability, and the owner's ability to maintain them.
-
-Where possible, changes should be documented, verifiable, and recoverable.
-
-## Public repository and private configuration
-
-This repository contains reusable knowledge and technical resources.
-
-Deployment-specific credentials, private network configurations, personal files, and sensitive backups should be maintained separately.
-
-## Project status
-
-The initial documentation describes the handover configuration and available operating procedures. Future owners can update the references and guides as they verify functionality or change the system.
+Preserve working configurations; make changes for a reason, verify them and keep a recovery path. Keep credentials, private network details and backups out of this public repository. See [AGENTS.md](AGENTS.md) for documentation and contribution guidance.

@@ -1,48 +1,51 @@
-# Getting started with the Ender 3 V2
+# 1. Find something to make
 
-You can use this printer without installing new firmware, setting up a server, or learning Linux. Start with a small supervised print. The goal is to understand the basic workflow before exploring additional features.
+You don't have to design your own model. People share designs for everyday objects, toys, tools and decorations online. Pick something small that you'd enjoy using.
 
-## Meet the system
+## From an idea to an object
 
-- **Ender 3 V2:** the machine that heats filament and moves the nozzle and bed to build a part. Its display and rotary knob run the printer's own firmware.
-- **Professional Firmware (MRiscoC):** the software on the printer controller. It handles motion, heating, probing, and printing from the printer's microSD card. See the [firmware reference](../reference/printer-firmware.md).
-- **Raspberry Pi Zero 2 W with OctoPi:** an optional separate computer connected to the printer by USB. OctoPrint provides a browser interface for sending jobs and monitoring the printer. See the [print server reference](../reference/print-server.md).
-- **Slicer:** software on your own computer that converts a 3D model (for example, STL or 3MF) into G-code, the instructions the printer executes. Neither the printer firmware nor OctoPrint replaces the normal slicer workflow.
+This printer melts a strand of plastic (filament) and builds the object one thin layer at a time. This is called FDM or FFF printing.
 
-The printer's microSD card carries print files; the Pi's microSD card contains its operating system. They are not interchangeable.
+**Find a model → prepare it in PrusaSlicer → save the print file → print on the Ender 3 V2.**
 
-## Choose how to operate
+You can send the print file to the printer in two ways:
 
-| If you want to… | Start here |
+- **Direct:** copy it to the printer's microSD card and use the screen and knob.
+- **Network:** upload it in the OctoPrint web interface on the optional Raspberry Pi.
+
+Start with the direct method. If Wi-Fi or the Pi stops working, the printer can still make things.
+
+## Find a model
+
+1. Open [Printables](https://www.printables.com/). Search for a cable clip, plant label, small tray or simple keychain.
+2. Pick a small, single-piece model with a flat base that the designer says prints without supports (temporary structures that hold up overhanging parts).
+3. Look at pictures of other people's prints and the designer's notes. Read the license before sharing, modifying or selling a design.
+4. Download an STL file if available. A 3MF model is also usable, but may contain settings for another printer.
+
+[Thingiverse](https://www.thingiverse.com/) and [MakerWorld](https://makerworld.com/) are good alternatives. On MakerWorld, download the model geometry rather than using a Bambu-specific print profile.
+
+| File | What it means |
 | --- | --- |
-| Print without Wi-Fi or the Raspberry Pi | [Operate the printer directly](../how-to/operate-printer.md) |
-| Upload files and monitor a print from a browser on the local network | [Operate OctoPrint](../how-to/operate-octoprint.md) |
-| Connect OctoPi to a new household network | [Change Wi-Fi](../how-to/change-wifi.md) |
-| Diagnose an unreachable OctoPi | [Network recovery](../runbooks/recover-print-server-network.md) |
+| STL | The shape of the object. |
+| 3MF | The model, sometimes with multiple parts, colors or slicer settings. |
+| G-code | Instructions telling a particular printer how to move, heat and extrude. |
 
-Either printing route uses the same printer, material, calibration, and slicer profile. Use one interface to start and control a job; do not start a second job from the other interface.
+**Always slice the model for your printer.** Do not run somebody else's downloaded G-code. If you open a 3MF project, import only its geometry or restore and check your own presets before slicing.
 
 ## Prepare for a first print
 
-1. Set the printer on a stable, level, nonflammable surface with clear space for bed travel and adequate ventilation. With power disconnected, check for loose connections, damaged cables, obstructions, or obvious transport damage. Check that the power supply's voltage selection matches the local mains before powering on. If anything looks damaged or uncertain, seek help rather than power it up.
-2. Inspect the build surface and probe. Transport can change alignment. Follow the [direct-operation guide](../how-to/operate-printer.md#prepare-the-bed-and-nozzle) to check tramming, nozzle height and the leveling mesh. Do not assume the saved calibration remains correct.
-3. Choose a known filament such as PLA and follow the spool's recommended temperatures. Load it using the [filament instructions](../how-to/operate-printer.md#load-or-unload-filament). Keep fingers away from the hot nozzle, heater block, and moving parts.
-4. [Set up PrusaSlicer on Windows or Mac](../how-to/set-up-prusaslicer.md). The guide includes manual settings and an importable shortcut. Verify the actual nozzle diameter, printable area, material temperatures and UBL-compatible start G-code before printing. Do not enlarge the printable area just because the firmware reports a larger bed size.
-5. Choose a small, simple model with a flat base. Import it, slice it, inspect the layer preview and export the G-code. Use freshly sliced files for your actual configuration rather than running unknown downloaded G-code.
-6. Follow the direct-print or OctoPrint guide above. Stay physically present, especially during homing and the first layer. Stop if the nozzle scrapes the bed, the part comes loose, or heating or motion looks abnormal.
+Before printing after transport, complete these tutorials in order. Do not skip the one-time hardware, calibration and profile checks:
 
-A successful first print is a part that adheres, completes normally, and can be removed after cooling. If it fails, observe where it failed before adjusting settings. Avoid changing multiple variables at once.
+1. [Prepare your model](slice-your-first-model.md).
+2. [Get the printer ready](prepare-your-printer.md).
+3. [Make your first print](make-your-first-print.md).
 
-## What to expect from the handover
+Use PLA or PLA+ to start. Stay with the printer for heating, movement and printing; a camera is not a substitute for supervision. The [handover references](../reference/printer-firmware.md#verification-status) describe what was and was not tested.
 
-The [firmware reference](../reference/printer-firmware.md#verification-status) and [print server reference](../reference/print-server.md#verification-status) record the known state as of December 2026. A full print was not verified during recommissioning. The legacy Pi software also needs eventual modernization; it is not required to print directly from the printer. Keep it on a trusted local network with no public access.
+## Curious to learn more?
 
-## Getting help
+Watch [Thomas Sanladerer's 3D Printing Basics](https://toms3d.org/2020/06/12/3d-printing-basics/) or browse the [learning resources](../learning-resources.md). No need to watch everything first.
 
-Use the repository with any AI assistant, or follow it independently. For example, give the assistant the relevant guide and ask:
+If you're unsure about a model, use the [optional AI context prompt](../getting-help.md) and add: "Here is the model link. Is it a suitable first PLA print on my Ender? Help me identify the downloadable model file, not a ready-to-print G-code file."
 
-> Help me prepare my first print using this repository. Explain each step in plain language, ask me what I observe on the machine, and help me diagnose problems one at a time. Use the documented versions and do not assume I have newer firmware. Do not suggest upgrades or configuration changes unless they address a real problem.
-
-Share symptoms, the current firmware version, material, slicer profile, and relevant observations. Do not share passwords, API keys, private backups or raw configuration containing credentials. An assistant cannot confirm a physical result that you have not observed. Keep heating and movement under your supervision.
-
-Once you have a working routine, the [firmware reference](../reference/printer-firmware.md) and [OctoPrint guide](../how-to/operate-octoprint.md) are useful starting points for exploring more capabilities.
+Next: [Prepare your model](slice-your-first-model.md).

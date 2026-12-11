@@ -94,6 +94,16 @@ Keep documentation approachable without sacrificing technical accuracy.
 - Prefer instructions that owners can follow without relying on an AI assistant.
 - Keep current configuration and operational procedures in their appropriate documents rather than accumulating them in this file.
 
+### Beginner learning experience
+
+- Start with an object the learner wants to make, then teach concepts as they become useful. Assume curiosity, not prior knowledge of printers, Linux, Git or programming.
+- Keep the main path readable in a browser: short activities, observable results, essential safety checks and a clear next step. Present direct microSD printing before optional OctoPrint.
+- Use the supplied machine-specific presets and teach the PLA/PLA+ baseline before alternatives. Preserve commissioning and validation requirements; do not present inherited configurations as newly verified.
+- Use progressive disclosure: keep routine instructions and immediate prerequisites in tutorials; link detailed settings, explanations, maintenance and recovery to the appropriate existing guides. Do not require a tour of advanced settings before first use.
+- Curate external resources with a reason to use each and note where stock Ender, newer firmware or different slicer settings diverge from this printer. Use visual references when helpful; do not invent device photos or exact menu labels.
+- Provide optional, copyable, tool-independent AI questions and a reusable system-context prompt. The documentation must stand on its own, and AI should help the learner observe, verify and investigate rather than guess, act unsafely or change configuration blindly.
+- Preserve the distinction between a reusable model and printer-specific G-code; teach safe file selection and profile verification.
+
 ## Local context and privacy
 
 This repository is public and should remain portable between different owners and environments.
