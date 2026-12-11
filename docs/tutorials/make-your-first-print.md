@@ -23,4 +23,10 @@ You have turned a model into a physical object without any print server. If it d
 
 Need help? Search for `PLA first layer adhesion 3D printing` or use the [AI context prompt](../getting-help.md) with a photo of the first layer and a description of what you saw.
 
-Next: [Experiment with print settings](experiment-with-print-settings.md), or repeat the process with another small model.
+## Next step
+
+[**5. Experiment with print settings →**](experiment-with-print-settings.md)
+
+Or repeat the process with another small model if you want more practice first.
+
+[Back to the learning guide](../../README.md#start-here)

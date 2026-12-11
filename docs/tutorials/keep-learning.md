@@ -43,3 +43,11 @@ Try measuring a simple object and designing an organizer or label with [Tinkerca
 Later, investigate other filaments through [material guides](https://help.prusa3d.com/materials). This printer is set up primarily as a PLA/PLA+ learning machine; other materials may require different temperatures, ventilation, hardware or handling. Flexible filament can be harder to feed through a Bowden tube. Don't assume that a material supported by another printer is suitable here.
 
 Browse [learning resources](../learning-resources.md) for more ideas, explanations and demonstrations.
+
+## What to do next
+
+[**Find another model and keep making things →**](getting-started.md)
+
+Revisit any tutorial as needed, or explore the [learning resources](../learning-resources.md) when you are ready to go further.
+
+[Back to the learning guide](../../README.md#start-here)

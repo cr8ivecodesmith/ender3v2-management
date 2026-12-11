@@ -61,4 +61,8 @@ For visual orientation, watch [CHEP's Ender 3 V2 setup](https://www.youtube.com/
 
 With the [AI context prompt](../getting-help.md), add: "Guide me through loading PLA and running automatic mesh leveling on this printer, one step at a time. Help me save and verify slot 0. Ask what I see on the screen. Don't tell me to adjust the bed knobs unless there is evidence that mechanical alignment needs attention. Use the MRiscoC guidance, not a generic stock firmware menu."
 
-Next: [Make your first print](make-your-first-print.md).
+## Next step
+
+[**4. Make your first print from microSD →**](make-your-first-print.md)
+
+[Back to the learning guide](../../README.md#start-here)

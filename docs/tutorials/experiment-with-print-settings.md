@@ -48,4 +48,10 @@ Explore [PrusaSlicer's knowledge base](https://help.prusa3d.com/product/prusasli
 
 With the [AI context prompt](../getting-help.md), add: "I've made a successful PLA print with the supplied presets. Help me compare one slicer setting at a time. Explain the tradeoff and suggest an observable result. Keep printer and start G-code settings unchanged."
 
-Next: [Print from your browser](print-with-octoprint.md) or [keep learning](keep-learning.md).
+## Next step
+
+[**6. Print from your browser with OctoPrint →**](print-with-octoprint.md)
+
+OctoPrint is optional. If you prefer to continue printing directly, skip to [7. Solve problems and keep learning](keep-learning.md).
+
+[Back to the learning guide](../../README.md#start-here)

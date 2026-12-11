@@ -23,4 +23,8 @@ The **State**, **Files**, **Temperature** and **Control** areas are enough to be
 
 With the [AI context prompt](../getting-help.md), add: "Help me access the already-installed OctoPi 0.18.0 / OctoPrint 1.10.3 from my local network. Ask whether the web page opens and whether the printer connects. Start with non-destructive checks; don't recommend reimaging or exposing ports."
 
-Next: [Solve problems and keep learning](keep-learning.md).
+## Next step
+
+[**7. Solve problems and keep learning →**](keep-learning.md)
+
+[Back to the learning guide](../../README.md#start-here)
