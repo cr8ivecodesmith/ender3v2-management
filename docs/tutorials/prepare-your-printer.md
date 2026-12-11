@@ -10,7 +10,7 @@ This is a hands-on preparation for the first print, especially after moving the 
 | Extruder | Pulls filament from the box and pushes it through the Bowden tube. |
 | Bowden tube | The original tube guides filament from the extruder to the hotend. |
 | Hotend and nozzle | The original hotend melts plastic; the 0.4 mm brass nozzle deposits it. |
-| Magnetic PEI plate | A removable print surface that helps PLA stick and makes removing cooled prints easier. |
+| Creality magnetic PEI plate | A removable print surface that helps PLA stick and makes removing cooled prints easier. |
 | Silicone bed spacers | Replace the original springs and help keep bed alignment stable. |
 | Automatic leveling probe | Measures the bed so the printer can compensate for small height differences. |
 | Screen and knob | Let you prepare, move and control the printer. |

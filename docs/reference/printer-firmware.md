@@ -9,7 +9,7 @@ This is the printer-side configuration at handover, as distinct from the [Raspbe
 | Printer | Creality Ender 3 V2 |
 | Bed-leveling hardware | Added automatic bed-leveling probe; exact model unconfirmed |
 | Bed mounting | Silicone spacers in place of the original springs; adjustment knobs retained |
-| Build surface | Removable magnetic PEI build plate; brand and surface finish unconfirmed |
+| Build surface | Creality removable magnetic PEI build plate; exact model and surface finish unconfirmed |
 | Extrusion system | Original Bowden extrusion system and original tube |
 | Hotend and nozzle | Original hotend; 0.4 mm brass nozzle |
 | Other hardware | Otherwise stock, as reported by the previous owner |
@@ -27,6 +27,8 @@ The version, build, machine name, dimensions and Z-offset were read from the pri
 ## Supporting equipment
 
 An eSUN eBOX Lite was included at handover, configured by the previous owner to sit on top of the Ender 3 V2 and serve as its enclosed spool holder. Filament feeds from its outlet to the original Bowden extruder. The manufacturer documents three heating levels and a countdown timer; PLA/PLA+ uses level 1. Heating is optional when printing already-dry filament. The precise mount design, feed orientation and physical condition after transport have not been independently verified. See [filament care](../how-to/care-for-filament.md) and the [manufacturer's product page](https://www.esun3d.com/ebox-lite) for operating guidance and limitations.
+
+A 100 g pack of eSUN cleaning filament was also supplied for occasional nozzle purging and maintenance. It is not a material for printing models. See [nozzle cleaning](../how-to/operate-printer.md#use-cleaning-filament-when-needed).
 
 ## What the upgrades mean in practice
 

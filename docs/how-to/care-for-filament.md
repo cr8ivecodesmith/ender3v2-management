@@ -31,7 +31,7 @@ The eBOX Lite uses **heating levels**, not a selectable temperature in degrees. 
 
 See the [eBOX Lite user guide](https://manuals.plus/esun/ebox-lite-filament-storage-box-manual) for illustrations and controls. The measured air temperature varies with room conditions; the number on the TEMP display is a level, not degrees Celsius.
 
-The manufacturer's [product page](https://www.esun3d.com/ebox-lite) cautions that this unit is intended primarily to maintain filament condition while printing, and is not suited to severely moisture-saturated filament or high-temperature drying. Do not compensate by setting higher heating levels for PLA. General filament drying recommendations (for example, [Prusa's PLA recommendation](https://help.prusa3d.com/article/drying-filament_332086)) may specify temperatures higher than this unit delivers at level 1; they are not interchangeable eBOX Lite presets. Avoid household ovens.
+Given the relatively low air temperatures in the eBOX Lite manual, treat it as a convenient enclosure for maintaining filament condition and gentle drying, not a guarantee of recovery for severely moisture-saturated filament or high-temperature drying. See the [manufacturer's product page](https://www.esun3d.com/ebox-lite). Do not compensate by setting higher heating levels for PLA. General filament drying recommendations (for example, [Prusa's PLA recommendation](https://help.prusa3d.com/article/drying-filament_332086)) may specify temperatures higher than this unit delivers at level 1; they are not interchangeable eBOX Lite presets. Avoid household ovens.
 
 ## Store between prints
 

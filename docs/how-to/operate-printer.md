@@ -54,7 +54,7 @@ For ordinary PLA prints, a clean PEI surface and correct nozzle height are a goo
 - After printing, allow the plate to cool to room temperature. Lift the plate from the magnetic base and gently flex it if it is designed to flex. Do not bend it sharply, pry against the bed or scrape the PEI coating. If a print stays stuck, stop and investigate rather than forcing it.
 - Recheck the nozzle gap and mesh after changing to a different build plate or if the plate or magnetic base has shifted or become damaged.
 
-The exact plate brand and PEI finish are not recorded. Other materials can adhere too strongly to some PEI finishes; check compatibility before branching beyond PLA. For general principles, see [Prusa's print surface preparation](https://help.prusa3d.com/article/print-surface-preparation_686951) and [first-layer guidance](https://help.prusa3d.com/article/first-layer-issues_1804). These describe Prusa sheets, not the exact installed plate.
+The plate is Creality-branded; its exact model and PEI finish are not recorded. See [Creality's bed-cleaning guidance](https://www.creality.com/blog/how-to-clean-a-3d-print-bed) for general care, not instructions to replace the already-installed plate. Other materials can adhere too strongly to some PEI finishes; check compatibility before branching beyond PLA. For general principles, see [Prusa's print surface preparation](https://help.prusa3d.com/article/print-surface-preparation_686951) and [first-layer guidance](https://help.prusa3d.com/article/first-layer-issues_1804). These describe Prusa sheets, not the exact installed plate.
 
 ## Load or unload filament
 
@@ -67,6 +67,17 @@ The top-mounted [eSUN eBOX Lite](care-for-filament.md#load-a-spool-and-print) se
 5. Remove loose extruded material with suitable tools, keeping clear of hot and moving components. If not printing, turn off the heaters and allow the hotend to cool with cooling fans operating.
 
 The exact feed path and available filament menus depend on the hardware. Do not disassemble the hotend or apply force to a blockage as part of ordinary loading.
+
+## Use cleaning filament when needed
+
+The supplied 100 g eSUN cleaning filament is for clearing residual material from the nozzle, not for making objects. Ordinary PLA-to-PLA color changes can usually be handled by purging with the next PLA. Save cleaning filament for persistent color residue, suspected partial contamination or material changes that warrant it.
+
+1. With the printer idle and supervised, home and raise the nozzle clear of the bed. Heat to the normal extrusion temperature of the last PLA/PLA+ used, within the stock hotend's limits.
+2. Unload the previous filament as described above. Feed the cleaning filament through the extruder and Bowden tube as you would ordinary filament. Follow the instructions on its package.
+3. Gently purge until the extruded cleaning material looks clean. Stop if it does not flow normally; do not force a blocked nozzle or keep increasing temperature.
+4. Unload the cleaning filament while hot as directed by its instructions, load your PLA and purge until the new PLA flows consistently. Turn off heating if not printing, and let the cooling fans run until the hotend cools.
+
+[eSUN's cleaning filament guidance](https://www.esun3d.com/news/esun-formally-launches-its-online-cleaning-filament/) explains its purpose and material transitions. Its broad temperature compatibility does not raise this printer's safe hotend temperature. Do not attempt high-temperature cleaning or disassembly to fix a fully blocked nozzle; seek experienced help. Store the remaining cleaning filament dry and labeled.
 
 ## Print from the printer microSD card
 
