@@ -21,17 +21,29 @@ Do not experiment with advanced motion limits, steps, probe offsets or heater se
 
 ## Prepare the bed and nozzle
 
-This printer has silicone bed spacers instead of springs, a removable magnetic PEI plate and an automatic leveling probe. The spacers help preserve alignment; check rather than adjust the knobs unnecessarily. Tramming, the leveling mesh and Z-offset are three different things: tramming makes the bed and nozzle travel approximately parallel; the mesh compensates for remaining surface variation; Z-offset establishes the nozzle height. None replaces the others.
+For normal first-print preparation, follow [Run automatic bed leveling](../tutorials/prepare-your-printer.md#run-automatic-bed-leveling) to build and save a valid UBL mesh in slot 0. Check the existing nozzle height before printing. The supplied profile loads and activates this mesh after homing; it does not create a mesh itself. You can reuse the mesh while the bed and nozzle configuration remain stable.
 
-1. With the machine idle and cool, clear the bed, check that the PEI plate sits flat on its magnetic base, remove debris underneath and clean it as described below. Ensure the probe can deploy without hitting anything. Keep hands and tools away from moving parts.
-2. Use **Prepare → Auto Home**. Observe movement and probing. Stop immediately if the probe fails to deploy, a motor binds, or the nozzle approaches the bed without stopping.
-3. For calibration at printing conditions, use the appropriate preheat and wait for temperatures to stabilize. Treat the nozzle and bed as hot even if you are not yet printing. Keep the nozzle tip free of filament residue using safe tools.
-4. Use **Prepare → Bed Tramming** and the assisted wizard if available. Follow the displayed corner measurements and adjust the corresponding knobs only while movement is stopped. Repeat until the bed is reasonably aligned; do not force knobs against their limits.
-5. Use the Z Probe Wizard / Z-offset adjustment to check the nozzle gap using the upstream calibration procedure. Make small adjustments, never drive the nozzle into the surface, and store the setting when appropriate. The recorded offset is historical, not a universal target. Check the first layer to confirm the actual gap.
-6. Use the probe auto-leveling or mesh-building option (the mesh menu may be under Advanced). Watch the probing process; do not interfere with the probe. Inspect the completed mesh for failed measurements or large unexpected variation. Save a valid mesh to slot 0 for the supplied slicer profile, preserving other slots when possible. Verify that slot 0 can be loaded.
-7. Ensure a valid mesh will be loaded and activated for printing using the [UBL and slicer notes](../reference/printer-firmware.md#slicer-compatibility). Saving a mesh does not by itself guarantee it is active after homing.
+There is no need to routinely adjust the bed knobs. The following procedures are for checking or maintaining the printer when necessary.
 
-For more detailed instructions and illustrations, use the upstream [calibration guide](https://github.com/mriscoc/Ender3V2S1/wiki/Calibration-Guides), [tramming guide](https://github.com/mriscoc/Ender3V2S1/wiki/Bed-tramming-menu), and [mesh guide](https://github.com/mriscoc/Ender3V2S1/wiki/Mesh-Leveling-Menu). Their menus may reflect newer firmware. If a step differs, stop and check the installed version rather than guessing.
+## Maintain bed alignment and nozzle height
+
+Tramming, the leveling mesh and Z-offset are three different things: tramming makes the bed and nozzle travel approximately parallel; the mesh compensates for remaining surface variation; Z-offset establishes the nozzle height. None replaces the others.
+
+### Tram the bed when needed
+
+The silicone spacers help preserve mechanical alignment. Investigate tramming if the bed is visibly tilted, mesh readings show large variation across the bed, or first-layer issues persist after checking cleanliness, mesh and nozzle height. Do not turn knobs simply because you are preparing a print. If the bed is loose or damaged, resolve that problem first.
+
+1. With the machine idle and cool, check that the PEI plate sits flat and the probe can deploy unobstructed. Keep hands and tools away from moving parts.
+2. Use **Prepare → Auto Home** and watch the probe. Stop immediately if the probe fails to deploy, a motor binds, or the nozzle approaches the bed without stopping.
+3. For calibration at printing conditions, use the appropriate preheat and wait for temperatures to stabilize. Treat the bed and nozzle as hot; keep the nozzle tip free of filament residue with suitable tools.
+4. Find **Prepare → Bed Tramming** and the assisted wizard if available. Follow the displayed corner measurements. Adjust the corresponding knobs only while movement is stopped, and only as needed. Repeat until the bed is reasonably aligned; do not force knobs against their limits.
+5. Recheck the nozzle height and rebuild and save the mesh in slot 0 using the [automatic leveling tutorial](../tutorials/prepare-your-printer.md#run-automatic-bed-leveling). Verify that slot 0 can be loaded.
+
+### Check nozzle height
+
+With the printer idle, follow the version-appropriate Z Probe Wizard / Z-offset check to confirm the existing nozzle gap. Only adjust it if needed, using small changes; never drive the nozzle into the surface. The recorded historical offset is not a value to copy. Store deliberate changes and confirm the result during a supervised first layer. If safe clearance is uncertain, do not start printing until it is checked.
+
+For illustrations, see the upstream [calibration guide](https://github.com/mriscoc/Ender3V2S1/wiki/Calibration-Guides), [tramming guide](https://github.com/mriscoc/Ender3V2S1/wiki/Bed-tramming-menu), and [mesh guide](https://github.com/mriscoc/Ender3V2S1/wiki/Mesh-Leveling-Menu). Their menus may reflect newer firmware. If a step differs, stop and check the installed version rather than guessing.
 
 ## Care for the magnetic PEI plate
 

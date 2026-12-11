@@ -16,7 +16,7 @@ This guide is for the Creality Ender 3 V2 with three useful upgrades: an automat
 | [6. Print from your browser](docs/tutorials/print-with-octoprint.md) | Use the optional Raspberry Pi and OctoPrint. |
 | [7. Solve problems and keep learning](docs/tutorials/keep-learning.md) | Troubleshoot, maintain the printer and explore design. |
 
-For a first print after moving the printer, complete the preparation and one-time configuration checks before starting a job. The supplied settings are a handover baseline, not a newly verified print.
+For a first print after moving the printer, complete the preparation, save a fresh automatic leveling mesh in slot 0 and complete the one-time configuration checks before starting a job. Mechanical bed tramming is a maintenance task, not a routine beginner step. The supplied settings are a handover baseline, not a newly verified print.
 
 Need help along the way? Each tutorial includes optional resources or a question you can take to an AI chatbot. See [learning resources](docs/learning-resources.md) and [getting help with AI](docs/getting-help.md). No AI tool is required.
 

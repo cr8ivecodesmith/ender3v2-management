@@ -34,26 +34,28 @@ PLA and PLA+ are good starting materials for this Bowden machine. PLA is general
 
 When pausing preparation, switch off the heaters and allow the hotend to cool with the fans operating. See [filament handling](../how-to/operate-printer.md#load-or-unload-filament) for unloading.
 
-## Prepare the bed after transport
+## Run automatic bed leveling
 
-Your silicone spacers help the bed stay aligned, and the probe handles small height differences. You shouldn't have to adjust the knobs or rebuild the mesh for every print. After moving the printer, however, check the alignment and nozzle height once.
+Your printer already has silicone spacers to help keep the bed aligned. Leave the bed adjustment knobs alone unless there is a problem. For your first print, make and save a fresh bed mesh (a map of small height differences).
 
-With the printer cool, make sure the magnetic PEI plate is seated flat and clean, with no debris underneath. Avoid touching the print surface. See [PEI plate care](../how-to/operate-printer.md#care-for-the-magnetic-pei-plate) if it needs cleaning. Then calibrate at the intended bed temperature.
+1. With the printer cool, check that the magnetic PEI plate is clean and seated flat, with no debris underneath. If the bed is loose, visibly tilted or damaged, stop and get help rather than probing or printing.
+2. Preheat the bed to the temperature you will use for printing (60 °C for the supplied PLA+ preset). Keep clear of hot and moving parts.
+3. Use **Prepare → Auto Home** and watch the probe. Stop if the probe fails to deploy, movement is abnormal or the nozzle approaches the bed without stopping.
+4. Find the mesh leveling menu and select memory slot **0**. Run the automatic mesh-building option (often **Auto build Mesh**) and watch it measure the bed.
+5. If the measurements complete normally, choose **Save Mesh** for slot 0 and verify that the mesh can be loaded again. If readings are missing or show unexpectedly large height differences, stop and use the [bed maintenance guide](../how-to/operate-printer.md#maintain-bed-alignment-and-nozzle-height).
 
-1. Home the printer with **Prepare → Auto Home**. Stop if the probe fails to deploy or the nozzle approaches the bed without stopping.
-2. Find **Bed Tramming** / the assisted tramming wizard. Follow its corner readings and turn the corresponding bed knobs only while the machine is stationary. This makes the bed roughly parallel to nozzle travel.
-3. Use the **Z Probe Wizard** / Z-offset procedure to establish the nozzle's correct starting gap. Do not copy a historical offset or drive the nozzle into the surface.
-4. Find the mesh leveling menu, select memory slot **0**, and run automatic mesh building (often **Auto build Mesh**). Observe the probe. Inspect the mesh for missing or unexpected readings and save the valid mesh in slot 0. Store deliberate settings as appropriate and verify the saved mesh can be loaded.
-5. Follow the [detailed calibration procedure](../how-to/operate-printer.md#prepare-the-bed-and-nozzle) and [MRiscoC calibration guide](https://github.com/mriscoc/Ender3V2S1/wiki/Calibration-Guides) for screen illustrations and guidance. Menus differ by version; if you cannot identify a control, stop and seek help.
+Check that the nozzle height (Z-offset) is still appropriate before printing, using the [nozzle-height check](../how-to/operate-printer.md#check-nozzle-height) if needed. Leave the existing setting unchanged if it is correct; do not copy a historical value. If you are unsure whether the nozzle has safe clearance, get experienced help before starting.
 
-A mesh is a map of small bed-height differences. The supplied slicer profile loads and activates slot 0 after homing, rather than probing on every print. Recheck calibration after moving the printer, changing the nozzle or build surface, or when the first layer indicates a problem.
+The supplied slicer profile loads and activates your saved slot-0 mesh automatically at the start of the print. This helps the first layer follow the bed surface. You do not need to rebuild the mesh for every print.
+
+For menu illustrations, see [MRiscoC's Mesh Leveling Menu](https://github.com/mriscoc/Ender3V2S1/wiki/Mesh-Leveling-Menu). Menus may differ on the installed May 2023 firmware. If you cannot find a control, ask for help before proceeding.
 
 ## Check your result
 
-The machine homes without abnormal motion, filament flows, and the bed has a valid saved mesh and checked nozzle height. Complete the [one-time profile checks](../how-to/set-up-prusaslicer.md#before-you-print) before starting a job. If unsure, ask an experienced operator to help verify the physical setup. Never test a suspected unsafe configuration by printing.
+The machine homes without abnormal motion, filament flows, and a valid mesh is saved in slot 0 and can be loaded. The nozzle height is checked, and the adjustment knobs have been left alone unless a problem required maintenance. Complete the [one-time profile checks](../how-to/set-up-prusaslicer.md#before-you-print) before starting a job. If unsure, ask an experienced operator to help verify the physical setup. Never test a suspected unsafe configuration by printing.
 
 For visual orientation, watch [CHEP's Ender 3 V2 setup](https://www.youtube.com/watch?v=X6cqQZTc-4Q). Its stock glass bed, springs and manual leveling may differ from your upgraded machine, as may its firmware menus. See [learning resources](../learning-resources.md) for more.
 
-With the [AI context prompt](../getting-help.md), add: "Guide me through loading PLA and calibrating this printer after transport, one step at a time. Ask what I see on the screen. Use the MRiscoC guidance, not a generic stock firmware menu."
+With the [AI context prompt](../getting-help.md), add: "Guide me through loading PLA and running automatic mesh leveling on this printer, one step at a time. Help me save and verify slot 0. Ask what I see on the screen. Don't tell me to adjust the bed knobs unless there is evidence that mechanical alignment needs attention. Use the MRiscoC guidance, not a generic stock firmware menu."
 
 Next: [Make your first print](make-your-first-print.md).

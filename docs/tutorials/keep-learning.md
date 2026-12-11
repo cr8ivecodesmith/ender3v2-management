@@ -18,7 +18,7 @@ Take a picture of the failed print or screen. Use [getting help](../getting-help
 
 ## Keep the printer useful
 
-Keep the [PEI plate clean](../how-to/operate-printer.md#care-for-the-magnetic-pei-plate) and filament dry. The silicone spacers help maintain alignment; adjust the bed knobs only when a check indicates a need. Periodically inspect cables, belts and the filament path while the machine is cool and powered off; don't adjust parts without a reason. Keep the original slicer bundle and record changes that work. Recheck the bed after transport or mechanical changes. For server backups and maintenance, see [OctoPrint operation](../how-to/operate-octoprint.md#before-maintenance-or-an-upgrade).
+Keep the [PEI plate clean](../how-to/operate-printer.md#care-for-the-magnetic-pei-plate) and filament dry. The silicone spacers help maintain alignment; use [bed maintenance and tramming](../how-to/operate-printer.md#maintain-bed-alignment-and-nozzle-height) only when a check indicates a need. Periodically inspect cables, belts and the filament path while the machine is cool and powered off; don't adjust parts without a reason. Keep the original slicer bundle and record changes that work. Recheck the bed after transport or mechanical changes. For server backups and maintenance, see [OctoPrint operation](../how-to/operate-octoprint.md#before-maintenance-or-an-upgrade).
 
 ## Make something of your own
 

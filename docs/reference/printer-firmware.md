@@ -27,11 +27,11 @@ The version, build, machine name, dimensions and Z-offset were read from the pri
 ## What the upgrades mean in practice
 
 - The probe measures the bed; the firmware uses the saved UBL mesh to compensate for small variations. It does not physically turn the leveling knobs or set the correct nozzle height by itself.
-- Silicone spacers help the bed retain its mechanical alignment, so routine adjustment should be less frequent when the setup is stable. They do not eliminate tramming or the need to check calibration after transport.
+- Silicone spacers help the bed retain its mechanical alignment, so routine adjustment should be less frequent when the setup is stable. Check the bed after transport and build a fresh mesh, but reserve mechanical tramming for evidence of misalignment.
 - The removable magnetic PEI surface is suitable for starting with PLA. Keep it clean, seated flat, and free of debris underneath. After a print, let it cool to room temperature, remove the sheet and gently flex it if designed to flex. Do not pry against the printer or scrape the coating.
 - The original Bowden tube, hotend and brass nozzle are a sensible PLA/PLA+ baseline. Do not assume an all-metal hotend, upgraded temperature capability or an abrasion-resistant nozzle. Check actual hotend and tube limits before investigating hotter materials, and avoid abrasive filled filaments on the brass nozzle.
 
-See [bed and nozzle preparation](../how-to/operate-printer.md#prepare-the-bed-and-nozzle) and [PEI care](../how-to/operate-printer.md#care-for-the-magnetic-pei-plate) for practical instructions.
+See [automatic bed leveling](../tutorials/prepare-your-printer.md#run-automatic-bed-leveling), [bed alignment maintenance](../how-to/operate-printer.md#maintain-bed-alignment-and-nozzle-height) and [PEI care](../how-to/operate-printer.md#care-for-the-magnetic-pei-plate) for practical instructions.
 
 ## What the firmware does
 
