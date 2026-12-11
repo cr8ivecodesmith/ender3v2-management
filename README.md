@@ -12,6 +12,7 @@ This repository is intended to make that knowledge accessible and maintainable, 
 
 | What you want to do | Guide |
 | --- | --- |
+| Set up a slicer on Windows or Mac | [Set up PrusaSlicer](docs/how-to/set-up-prusaslicer.md) |
 | Prepare and print using the printer screen, without Wi-Fi | [Operate the printer directly](docs/how-to/operate-printer.md) |
 | Print and monitor from a browser | [Operate OctoPrint](docs/how-to/operate-octoprint.md) |
 | Connect the Pi to another Wi-Fi network | [Change Wi-Fi](docs/how-to/change-wifi.md) |

@@ -37,6 +37,8 @@ The printer can operate through its display and rotary knob with no network or p
 
 The slicer must match the actual printer, including extrusion hardware, nozzle diameter, material, and verified usable build area. The firmware-reported bed size is not a reason to increase the slicer profile's bounds.
 
+See [Set up PrusaSlicer](../how-to/set-up-prusaslicer.md) for the handover preset, its slot-0 mesh requirement, and setup on Windows and Mac.
+
 This installation uses UBL, not ordinary bilinear ABL. A valid mesh must be available and leveling enabled when printing. The upstream mesh documentation explains that homing disables leveling and that UBL activation (`G29 A` or supported `M420 S1`) belongs after the last homing operation in the start G-code. A saved mesh must be loaded if it is not already in memory. Review the [mesh documentation](https://github.com/mriscoc/Ender3V2S1/wiki/Mesh-Leveling-Menu) and [slicer scripts](https://github.com/mriscoc/Ender3V2S1/wiki/Slicer-G-code-Scripts) against the installed build before changing start G-code. Do not paste entire scripts from newer firmware or different hardware without checking them. A bare `G29` intended for another leveling system is not a substitute for an appropriate UBL workflow.
 
 ## Verification status
