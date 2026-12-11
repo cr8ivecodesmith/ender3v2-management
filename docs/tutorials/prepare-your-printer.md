@@ -4,6 +4,8 @@ This is a hands-on preparation for the first print, especially after moving the 
 
 ## Meet the printer
 
+![Illustration of the Ender 3 V2 with its top-mounted eBOX Lite, filament guide, extruder, Bowden tube, hotend, probe, PEI plate, spacers, control screen and Raspberry Pi enclosure.](../images/ender3v2-overview.svg)
+
 | Part | What it does |
 | --- | --- |
 | eSUN eBOX Lite | The enclosed spool holder on top of the printer also warms and dries filament. |
@@ -13,7 +15,9 @@ This is a hands-on preparation for the first print, especially after moving the 
 | Creality magnetic PEI plate | A removable print surface that helps PLA stick and makes removing cooled prints easier. |
 | Silicone bed spacers | Replace the original springs and help keep bed alignment stable. |
 | Automatic leveling probe | Measures the bed so the printer can compensate for small height differences. |
+| X and Y belts | Move the printhead left/right and the bed forward/backward. The blue tensioner knobs are for [occasional belt maintenance](../how-to/operate-printer.md#check-the-x--and-y-axis-belts). |
 | Screen and knob | Let you prepare, move and control the printer. |
+| Raspberry Pi (optional) | Runs OctoPrint from inside the honeycomb enclosure next to the screen. |
 
 The printer's software (firmware) is MRiscoC Professional Firmware 2.1.3, May 2023, with probe-assisted Unified Bed Leveling (UBL). Generic Ender videos can show different menus. If a menu looks different, check the linked firmware guide or ask for help before choosing an unfamiliar option.
 
@@ -38,6 +42,8 @@ PLA and PLA+ are good starting materials for this Bowden machine. PLA is general
 When pausing preparation, switch off the heaters and allow the hotend to cool with the fans operating. See [filament handling](../how-to/operate-printer.md#load-or-unload-filament) for unloading.
 
 ## Run automatic bed leveling
+
+![Close-up illustration of the leveling probe, nozzle, magnetic PEI sheet, heated bed, silicone spacer and adjustment knob.](../images/bed-and-probe.svg)
 
 Your printer already has silicone spacers to help keep the bed aligned. Leave the bed adjustment knobs alone unless there is a problem. For your first print, make and save a fresh bed mesh (a map of small height differences).
 

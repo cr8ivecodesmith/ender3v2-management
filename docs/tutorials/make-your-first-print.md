@@ -8,7 +8,9 @@ Complete [slicing](slice-your-first-model.md), [printer preparation](prepare-you
 
 ## Print
 
-1. With the printer idle, remove its print-file microSD card. This is **not** the card inside the optional Raspberry Pi (which contains its operating system).
+![Illustration of the printer's front microSD slot and USB connection, with the Raspberry Pi enclosure and right-side screen shown for orientation.](../images/front-connections.svg)
+
+1. With the printer idle, remove its print-file microSD card. This is **not** the system card inside the Raspberry Pi, which is housed in the honeycomb enclosure beside the screen. You don't need to open that enclosure to print from microSD.
 2. Insert the print-file card in your computer or card reader. Copy your freshly sliced `.gcode` file to it, safely eject it and insert it back into the printer. If the card isn't recognized, see the [direct operation guide](../how-to/operate-printer.md#print-from-the-printer-microsd-card).
 3. Clear the bed and check that the magnetic PEI plate is clean and seated flat. Confirm the spool can turn freely, the right filament is loaded, a valid mesh has been saved in slot 0 and no other print is running. Preheat/load if necessary; you don't need to rebuild the mesh for every job.
 4. On the screen, select **Print**, choose your file and confirm. The supplied profile heats, homes, loads the saved bed mesh and primes the nozzle before printing the model.

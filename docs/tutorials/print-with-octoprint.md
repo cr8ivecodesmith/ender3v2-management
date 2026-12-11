@@ -1,8 +1,12 @@
 # 6. Print from your browser with OctoPrint
 
-Now that you can print directly, you can skip transferring the microSD card each time. The optional Raspberry Pi is a small computer that runs OctoPrint and sends G-code to the printer over USB. You still slice in PrusaSlicer and prepare the bed and filament as before.
+Now that you can print directly, you can skip transferring the microSD card each time. The optional Raspberry Pi Zero 2 W is the small computer inside the honeycomb enclosure next to the printer's screen. It runs OctoPrint and sends G-code to the printer over USB. You still slice in PrusaSlicer and prepare the bed and filament as before.
 
 ## Connect to the print server
+
+The USB cable connects the Pi to the printer's front USB port. You do not need to open the Pi's enclosure during normal use. The camera has a separate printed mount and ribbon cable; it was shown detached in the supplied setup photo. If you want to use the camera, secure it and route its ribbon clear of the moving bed and Y-axis rail before printing. Switch off and disconnect Pi power before handling a camera ribbon connector. Camera preview is optional and is not required to print.
+
+![The Raspberry Pi is housed inside the honeycomb enclosure on the front-right side; the printer's USB port and print-file microSD slot are on the front-left side.](../images/front-connections.svg)
 
 OctoPrint is already installed on the Pi. You don't need to install or update anything to use it. Its system card is separate from the printer's print-file card.
 

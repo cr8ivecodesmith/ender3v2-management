@@ -6,7 +6,8 @@ This reference describes the Raspberry Pi Zero 2 W print server running OctoPi 0
 
 | Component | Configuration |
 | --- | --- |
-| Hardware | Raspberry Pi Zero 2 W, with support for an attached camera. |
+| Hardware | Raspberry Pi Zero 2 W, with a ribbon-connected camera and separate printed camera mount supplied. Camera operation and final mounting position are not verified. |
+| Physical location | Inside the honeycomb enclosure at the front-right of the printer beside its control screen, confirmed by the previous owner. The Pi's system microSD card is separate from the printer's print-file card. |
 | Storage | microSD card with a 256 MiB FAT partition labeled `boot` and an approximately 29.5 GiB ext4 partition labeled `rootfs`. On the Pi, these mount at `/boot` and `/`, respectively. |
 | Operating system | Raspbian GNU/Linux 10 (Buster), 32-bit ARM (`armhf` packages); Raspberry Pi OS base image dated 2020-12-02. |
 | OctoPi | `0.18.0` (`/etc/octopi_version`). |

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 810" role="img" aria-labelledby="title desc"><title id="title">Meet your Ender 3 V2</title><desc id="desc">Simplified front view of the actual Ender 3 V2 with the eSUN eBOX Lite on its top crossbar, separate feed guide and Bowden tube, stock hotend, leveling probe, magnetic PEI surface, silicone spacers, screen and Raspberry Pi Zero 2 W housed inside the front-right honeycomb enclosure. The filament route is schematic.</desc><defs>
+<linearGradient id="rail" x1="0" x2="1"><stop stop-color="#26313b"/><stop offset=".46" stop-color="#4b5560"/><stop offset=".55" stop-color="#161d24"/><stop offset="1" stop-color="#303a43"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#78858b" stop-opacity=".7"/><stop offset="1" stop-color="#1f2932" stop-opacity=".92"/></linearGradient>
+<pattern id="pei" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#a8875c"/><circle cx="2" cy="2" r=".8" fill="#d4b68d"/><circle cx="6" cy="6" r=".7" fill="#735e43"/></pattern>
+<pattern id="hex" width="24" height="21" patternUnits="userSpaceOnUse"><path d="M6 1H18L24 10.5 18 20H6L0 10.5Z" fill="#172129" stroke="#55616a" stroke-width="1.5"/></pattern>
+<style>text{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#26313b}.heading{font-size:28px;font-weight:700}.label{font-size:23px;font-weight:650}.sub{font-size:19px;fill:#53616c}.line{fill:none;stroke:#bc622d;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}.dot{fill:#bc622d;stroke:#fff6e9;stroke-width:2}.bolt{fill:#c3ccd0;stroke:#1f2932;stroke-width:2}.outline{stroke:#1e2830;stroke-width:3;stroke-linejoin:round}</style>
+</defs><rect width="1050" height="810" rx="20" fill="#fff6e9"/><text class="heading" x="525" y="42" text-anchor="middle">Meet your printer</text>
+<ellipse cx="530" cy="687" rx="280" ry="22" fill="#dfcbb1" opacity=".65"/>
+<!-- open-frame machine -->
+<rect x="342" y="263" width="34" height="357" rx="3" fill="url(#rail)" class="outline"/><rect x="668" y="263" width="34" height="357" rx="3" fill="url(#rail)" class="outline"/>
+<rect x="327" y="244" width="390" height="31" rx="4" fill="url(#rail)" class="outline"/>
+<path d="M349 283V605M369 283V605M675 283V605M695 283V605" stroke="#74808a" stroke-width="2" opacity=".7"/>
+<!-- dryer, in existing printed supports -->
+<path d="M406 190V151A116 116 0 0 1 638 151V190Z" fill="url(#glass)" class="outline"/>
+<circle cx="522" cy="147" r="88" fill="#313c47" stroke="#101820" stroke-width="3"/><circle cx="522" cy="147" r="65" fill="#5e899e"/><circle cx="522" cy="147" r="53" fill="none" stroke="#9bc0d0" stroke-width="2"/><circle cx="522" cy="147" r="22" fill="#303b45"/>
+<path d="M406 174H488A34 34 0 0 1 556 174H638V241Q638 247 630 247H414Q406 247 406 240Z" fill="#f8f6ee" stroke="#4e5962" stroke-width="3"/>
+<rect x="395" y="232" width="23" height="33" rx="3" fill="#26313b"/><rect x="626" y="232" width="23" height="33" rx="3" fill="#26313b"/>
+<text x="522" y="216" font-size="25" font-weight="650" text-anchor="middle" fill="#777e80">eSUN</text>
+<!-- separate guide from dryer, not a continuous connection -->
+<path d="M407 176C337 210 271 291 322 353" fill="none" stroke="#94a0a9" stroke-width="10" stroke-linecap="round"/><path d="M407 176C337 210 271 291 322 353" fill="none" stroke="#f8fbfd" stroke-width="6" stroke-linecap="round"/>
+<path d="M322 353Q329 369 365 391" stroke="#5e899e" stroke-width="3" stroke-dasharray="6 6" fill="none"/>
+<!-- extruder fixed to gantry left and original Bowden -->
+<rect x="355" y="378" width="45" height="39" rx="6" fill="#424e56" class="outline"/><circle cx="370" cy="390" r="7" fill="#c2ccd2"/><path d="M391 389C426 332 500 326 532 416" fill="none" stroke="#88949d" stroke-width="12" stroke-linecap="round"/><path d="M391 389C426 332 500 326 532 416" fill="none" stroke="#f7fafb" stroke-width="8" stroke-linecap="round"/>
+<rect x="333" y="422" width="382" height="28" rx="3" fill="url(#rail)" class="outline"/><path d="M347 431H701M347 441H701" stroke="#66717a" stroke-width="2"/>
+<path d="M560 410C584 353 641 353 670 388" stroke="#303940" stroke-width="13" fill="none" stroke-linecap="round"/>
+<rect x="482" y="407" width="98" height="97" rx="16" fill="#343e47" class="outline"/><rect x="497" y="419" width="68" height="67" rx="10" fill="url(#hex)" stroke="#67747d" stroke-width="2"/>
+<path d="M522 505H540L537 513 531 519 525 513Z" fill="#d09a3e" stroke="#79531d" stroke-width="2"/>
+<rect x="456" y="422" width="21" height="65" rx="5" fill="#202a33" stroke="#59646e" stroke-width="2"/><path d="M466 487V497" stroke="#d2d8da" stroke-width="4"/>
+<circle class="bolt" cx="346" cy="431" r="5"/><path d="M344 431h4" stroke="#596773" stroke-width="1.5"/><circle class="bolt" cx="699" cy="431" r="5"/><path d="M697 431h4" stroke="#596773" stroke-width="1.5"/><circle class="bolt" cx="490" cy="414" r="5"/><path d="M488 414h4" stroke="#596773" stroke-width="1.5"/><circle class="bolt" cx="572" cy="414" r="5"/><path d="M570 414h4" stroke="#596773" stroke-width="1.5"/>
+<!-- bed and supports -->
+<path d="M404 533H650L712 597H339Z" fill="url(#pei)" class="outline"/><path d="M339 597H712V606H339Z" fill="#283139"/><path d="M339 606H712V613H339Z" fill="#b8c1c7" stroke="#55636c" stroke-width="2"/>
+<rect x="390" y="613" width="25" height="23" rx="5" fill="#c9603d" class="outline"/><rect x="643" y="613" width="25" height="23" rx="5" fill="#c9603d" class="outline"/>
+<ellipse cx="402" cy="641" rx="27" ry="10" fill="#25303a" stroke="#63717b" stroke-width="2"/><ellipse cx="656" cy="641" rx="27" ry="10" fill="#25303a" stroke="#63717b" stroke-width="2"/>
+<rect x="326" y="648" width="388" height="38" rx="5" fill="#303b43" class="outline"/><rect x="339" y="661" width="148" height="19" rx="3" fill="#222b34"/><rect x="534" y="660" width="165" height="22" rx="3" fill="url(#hex)"/>
+<path d="M714 592L786 578 824 676H723Z" fill="#303a43" class="outline"/><path d="M736 603L779 596 799 641H744Z" fill="#4e788b" stroke="#111a21" stroke-width="3"/><circle cx="782" cy="658" r="12" fill="#202932" stroke="#828d95" stroke-width="3"/>
+<polyline class="line" points="267,125 350,125 410,126"/><circle class="dot" cx="410" cy="126" r="5"/><text x="28" y="110" text-anchor="start"><tspan x="28" dy="0" class="label">eSUN eBOX Lite</tspan><tspan x="28" dy="25" class="sub">Dryer and spool holder</tspan></text>
+<polyline class="line" points="227,317 272,317 302,305"/><circle class="dot" cx="302" cy="305" r="5"/><text x="28" y="305" text-anchor="start"><tspan x="28" dy="0" class="label">Filament guide</tspan><tspan x="28" dy="25" class="sub">From the dryer</tspan></text>
+<polyline class="line" points="190,407 298,407 370,392"/><circle class="dot" cx="370" cy="392" r="5"/><text x="28" y="392" text-anchor="start"><tspan x="28" dy="0" class="label">Extruder</tspan><tspan x="28" dy="25" class="sub">Feeds filament</tspan></text>
+<polyline class="line" points="247,502 407,502 466,480"/><circle class="dot" cx="466" cy="480" r="5"/><text x="28" y="490" text-anchor="start"><tspan x="28" dy="0" class="label">Leveling probe</tspan><tspan x="28" dy="25" class="sub">Measures the bed</tspan></text>
+<polyline class="line" points="823,353 646,353 465,350"/><circle class="dot" cx="465" cy="350" r="5"/><text x="1022" y="340" text-anchor="end"><tspan x="1022" dy="0" class="label">Bowden tube</tspan><tspan x="1022" dy="25" class="sub">To the hotend</tspan></text>
+<polyline class="line" points="804,459 611,459 572,467"/><circle class="dot" cx="572" cy="467" r="5"/><text x="1022" y="445" text-anchor="end"><tspan x="1022" dy="0" class="label">Hotend and nozzle</tspan><tspan x="1022" dy="25" class="sub">Melts and deposits PLA</tspan></text>
+<polyline class="line" points="803,553 735,553 650,555"/><circle class="dot" cx="650" cy="555" r="5"/><text x="1022" y="540" text-anchor="end"><tspan x="1022" dy="0" class="label">Magnetic PEI plate</tspan><tspan x="1022" dy="25" class="sub">Removable print surface</tspan></text>
+<polyline class="line" points="250,637 350,637 402,623"/><circle class="dot" cx="402" cy="623" r="5"/><text x="28" y="625" text-anchor="start"><tspan x="28" dy="0" class="label">Silicone spacers</tspan><tspan x="28" dy="25" class="sub">Keep the bed stable</tspan></text>
+<polyline class="line" points="838,673 811,668 784,650"/><circle class="dot" cx="784" cy="650" r="5"/><text x="1022" y="665" text-anchor="end"><tspan x="1022" dy="0" class="label">Screen and knob</tspan></text>
+<polyline class="line" points="620,708 620,670"/><circle class="dot" cx="620" cy="670" r="5"/><text x="620" y="735" text-anchor="middle" class="label">Raspberry Pi (inside)</text><text x="620" y="760" text-anchor="middle" class="sub">OctoPrint · honeycomb enclosure</text>
+<text class="sub" x="525" y="791" text-anchor="middle">Illustration based on your setup · filament routing simplified</text></svg>
