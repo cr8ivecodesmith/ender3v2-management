@@ -17,7 +17,7 @@ The Pi already has OctoPi 0.18.0 and OctoPrint 1.10.3 installed. Its system card
 2. In **Files**, upload your own sliced G-code. Select it, check the filename and choose **Print**.
 3. Stay physically present through heating, homing and printing, especially the first layer. Use **Cancel** if the print is failing; a camera is optional and not a substitute for supervision.
 4. Keep the Pi powered and the USB cable connected during the job. Closing the browser does not stop an ongoing streamed print. Do not start another job from the printer's screen.
-5. When finished, verify heating is off, allow cooling and remove the part. Shut the Pi down properly while idle before disconnecting power.
+5. When finished, verify heating is off, allow the PEI plate to cool and [remove the part gently](../how-to/operate-printer.md#care-for-the-magnetic-pei-plate). Shut the Pi down properly while idle before disconnecting power.
 
 The **State**, **Files**, **Temperature** and **Control** areas are enough to begin. Explore plugins, camera, backups and other administration only as needed in the [OctoPrint operation guide](../how-to/operate-octoprint.md).
 

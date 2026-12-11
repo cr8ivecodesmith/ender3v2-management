@@ -19,7 +19,9 @@ Choose resources as you need them. None is required viewing before your first pr
 - [Troy McMillan RC: Ultimate Beginner's Guide to 3D Printing with Ender 3 V2 (2021)](https://www.youtube.com/watch?v=b2Od4YHcLAQ) — physical setup, filament, leveling and basic workflow.
 - [CHEP / Filament Friday: How to Setup an Ender 3 V2 (2020)](https://www.youtube.com/watch?v=X6cqQZTc-4Q) — physical assembly and orientation.
 
-These older videos are useful for seeing a machine of the same generation. They may demonstrate stock firmware, manual leveling, Cura or different accessories. They are not exact instructions for this modified printer; follow the [printer preparation tutorial](tutorials/prepare-your-printer.md) and installed firmware guidance instead.
+These older videos are useful for seeing a machine of the same generation. They may demonstrate stock firmware, manual leveling, Cura or different accessories. In particular, this printer has silicone spacers instead of springs, an automatic leveling probe and a magnetic PEI plate rather than the stock glass bed. They are not exact instructions for this modified printer; follow the [printer preparation tutorial](tutorials/prepare-your-printer.md) and installed firmware guidance instead.
+
+- [Prusa: Print surface preparation](https://help.prusa3d.com/article/print-surface-preparation_686951) and [first-layer issues](https://help.prusa3d.com/article/first-layer-issues_1804) — useful general PEI care and adhesion principles; check the actual plate finish before following material-specific advice.
 
 ## Slicing and experimentation
 
