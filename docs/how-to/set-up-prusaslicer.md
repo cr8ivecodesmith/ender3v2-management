@@ -6,8 +6,8 @@ PrusaSlicer turns a model into a `.gcode` file. You can print that file from the
 
 Use a [current stable PrusaSlicer release](https://github.com/prusa3d/PrusaSlicer/releases/latest) that supports your computer. **PrusaSlicer 2.9.2** is the version that produced the original presets. If a newer version reports substitutions on import or slices differently, use the [official 2.9.2 release](https://github.com/prusa3d/PrusaSlicer/releases/tag/version_2.9.2) as the matching-version fallback, provided it runs on your OS. Older versions are not verified with these presets.
 
-- **Windows:** for 2.9.2 on x64 Windows, download `PrusaSlicer-2.9.2-win64.zip`, extract the entire ZIP to a folder, and run `prusa-slicer.exe` from that folder.
-- **Mac:** for 2.9.2, download `PrusaSlicer-2.9.2-macos-universal.dmg` (Intel and Apple silicon), open it, and drag PrusaSlicer into Applications.
+- **Windows (x64):** [Download PrusaSlicer 2.9.2 for Windows (.zip)](https://github.com/prusa3d/PrusaSlicer/releases/download/version_2.9.2/PrusaSlicer-2.9.2-win64.zip). Extract the entire ZIP to a folder and run `prusa-slicer.exe` from that folder.
+- **Mac (Intel and Apple silicon):** [Download PrusaSlicer 2.9.2 for Mac (.dmg)](https://github.com/prusa3d/PrusaSlicer/releases/download/version_2.9.2/PrusaSlicer-2.9.2-macos-universal.dmg). Open the disk image and drag PrusaSlicer into Applications.
 
 ## Option 1: Import the three presets
 
