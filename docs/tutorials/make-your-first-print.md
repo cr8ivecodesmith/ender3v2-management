@@ -15,7 +15,7 @@ Complete [slicing](slice-your-first-model.md), [printer preparation](prepare-you
 5. Watch the first layer closely. Lines should adhere and join smoothly without being scraped off or dragged around. If the nozzle scrapes, material lifts, the probe fails or heating/motion is abnormal, stop the job. If the controls cannot stop unsafe heating or motion, switch the printer off physically.
 6. After the print finishes, check that heater targets are off. Let the PEI plate cool to room temperature. Lift it off the magnetic base and gently flex it if it is designed to flex, so the print releases. Don't scrape the coating or force a stuck part. Return the clean plate to the bed, seated flat. Let the hotend cool with fans operating before shutting down.
 
-For cleaning and stubborn prints, see [PEI plate care](../how-to/operate-printer.md#care-for-the-magnetic-pei-plate).
+For cleaning and stubborn prints, see [PEI plate care](../how-to/operate-printer.md#care-for-the-magnetic-pei-plate). If the print has a brim, support material or rough edges, see [clean up a finished print](../how-to/clean-up-prints.md).
 
 ## What you've learned
 

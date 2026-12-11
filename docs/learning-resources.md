@@ -33,6 +33,9 @@ These older videos are useful for seeing a machine of the same generation. They 
 
 - [First print with PrusaSlicer 2.9](https://help.prusa3d.com/article/first-print-with-prusaslicer-2-9_1753) — interface and slicing workflow; select the repository's Ender presets rather than Prusa printer defaults.
 - [Infill](https://help.prusa3d.com/article/infill_42) and [supports](https://help.prusa3d.com/article/support-material_1698) — when experimenting with a successful baseline.
+- [Organic supports](https://help.prusa3d.com/article/organic-supports_480131) — PrusaSlicer's tree-like support style, the suggested starting option for supported PLA models.
+- [Skirt and brim](https://help.prusa3d.com/article/skirt-and-brim_133969) — first-layer aids and when to use them.
+- [Print cleanup](how-to/clean-up-prints.md) — tools and safe removal of extra material.
 - [PrusaSlicer knowledge base](https://help.prusa3d.com/product/prusaslicer) — look up other controls.
 
 ## Calibrating this printer and using OctoPrint

@@ -20,6 +20,8 @@ Take a picture of the failed print or screen. Use [getting help](../getting-help
 
 ## Keep the printer useful
 
+Keep the original Ender toolkit accessible for occasional maintenance. A copper nozzle brush and cloth gloves may also be in the supplied kit; check before buying replacements. Keep dedicated clean cloths for the plate and printer. See [maintenance tools](../how-to/operate-printer.md#use-the-printer-maintenance-tools) and [print cleanup](../how-to/clean-up-prints.md) for appropriate uses.
+
 The included 100 g eSUN cleaning filament is an optional maintenance supply. Use it for residual material or suspected partial contamination, not as a required step before each print. See [nozzle cleaning](../how-to/operate-printer.md#use-cleaning-filament-when-needed).
 
 Keep the [PEI plate clean](../how-to/operate-printer.md#care-for-the-magnetic-pei-plate) and [filament dry](../how-to/care-for-filament.md). Keep inactive spools in the supplied [vacuum bags](../how-to/care-for-filament.md#store-between-prints); the eBOX Lite holds the spool you are using. The silicone spacers help maintain alignment; use [bed maintenance and tramming](../how-to/operate-printer.md#maintain-bed-alignment-and-nozzle-height) only when a check indicates a need. Periodically inspect cables, belts and the filament path while the machine is cool and powered off; don't adjust parts without a reason. Keep the original slicer bundle and record changes that work. Recheck the bed after transport or mechanical changes. For server backups and maintenance, see [OctoPrint operation](../how-to/operate-octoprint.md#before-maintenance-or-an-upgrade).

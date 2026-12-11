@@ -34,6 +34,8 @@ A voltage regulator (AVR) was supplied for printer mains power to help mitigate 
 
 A 100 g pack of eSUN cleaning filament was also supplied for occasional nozzle purging and maintenance. It is not a material for printing models. See [nozzle cleaning](../how-to/operate-printer.md#use-cleaning-filament-when-needed).
 
+The original printer toolkit was included at handover. A copper nozzle-cleaning brush and cloth gloves were also recalled by the previous owner but their presence should be confirmed. See [maintenance tools](../how-to/operate-printer.md#use-the-printer-maintenance-tools). A dedicated clean plate cloth and separate dust cloth, cutters, long-nose pliers, craft knife, sanding supplies and eye protection are useful additions, not confirmed supplied items.
+
 ## What the upgrades mean in practice
 
 - The probe measures the bed; the firmware uses the saved UBL mesh to compensate for small variations. It does not physically turn the leveling knobs or set the correct nozzle height by itself.

@@ -60,7 +60,7 @@ For illustrations, see the upstream [calibration guide](https://github.com/mrisc
 
 For ordinary PLA prints, a clean PEI surface and correct nozzle height are a good starting point; additional adhesives are usually unnecessary.
 
-- Handle the cool plate by the edges. Check that both the plate and magnetic base are free of debris, and reinstall it flat.
+- Handle the cool plate by the edges. Clean cloth gloves can help avoid transferring oils; do not use dirty gloves or assume ordinary cloth gloves protect against hot surfaces. Check that both the plate and magnetic base are free of debris, and reinstall it flat.
 - When cleaning is needed, use the plate manufacturer's recommended cleaner. A gentle wash of the removable plate with mild dish soap and warm water, followed by a thorough rinse and drying, is useful for oily residue if compatible with its coating. Keep water off the printer and magnetic base. Avoid abrasive tools, harsh solvents and touching the cleaned surface.
 - After printing, allow the plate to cool to room temperature. Lift the plate from the magnetic base and gently flex it if it is designed to flex. Do not bend it sharply, pry against the bed or scrape the PEI coating. If a print stays stuck, stop and investigate rather than forcing it.
 - Recheck the nozzle gap and mesh after changing to a different build plate or if the plate or magnetic base has shifted or become damaged.
@@ -99,6 +99,16 @@ The supplied 100 g eSUN cleaning filament is for clearing residual material from
 5. After completion, verify heating has stopped, allow the PEI plate and part to cool, and follow [PEI plate care](#care-for-the-magnetic-pei-plate) to remove the part without prying against the bed.
 
 A successful print does not require the Raspberry Pi, a browser, or any plugin. For browser-based printing, see [Operate OctoPrint](operate-octoprint.md).
+
+## Use the printer maintenance tools
+
+Look for the original Ender 3 V2 toolkit supplied at handover before purchasing tools. Keep its hex keys, spanners and other tools together (check the actual contents). Use a correctly fitting tool to tighten a known loose fastener only when needed; do not routinely tighten everything, adjust bed knobs or disassemble the hotend. Switch off, unplug and cool the printer before mechanical work. Get experienced help if an adjustment affects safety or geometry.
+
+- Keep a dedicated clean, lint-free cloth for the cooled PEI plate and a separate soft cloth for dust on the printer frame. Avoid transferring grease from moving parts to the bed. Use the [plate care instructions](#care-for-the-magnetic-pei-plate).
+- A copper nozzle brush may be included. Use it only for loose external residue on the brass nozzle, never on the PEI coating. The conductive bristles can short heater or thermistor wiring. Do not brush an energized hotend or touch wiring, connectors, the heater cartridge, thermistor or probe. For loose residue, work with the printer cool, switched off and unplugged, and brush gently. If residue will not release safely, stop and seek experienced help rather than scraping aggressively or brushing around live wiring.
+- Cloth gloves may also be included. Use clean gloves to handle the cooled plate by its edges if desired, or to grip cool parts of the frame when repositioning the printer. Ordinary cloth gloves are not heat-resistant protection. Never use them around moving parts, and do not lift the printer by the bed, gantry accessories or eBOX Lite. Remove or secure the dryer before moving the printer.
+
+For internal nozzle residue, see [cleaning filament](#use-cleaning-filament-when-needed). For cutters, pliers and sanding finished objects, see [print cleanup](clean-up-prints.md).
 
 ## Save settings and maintain the baseline
 

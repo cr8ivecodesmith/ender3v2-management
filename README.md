@@ -12,7 +12,7 @@ This guide is for the Creality Ender 3 V2 with three useful upgrades: an automat
 | [2. Prepare your model](docs/tutorials/slice-your-first-model.md) | Install PrusaSlicer, use the supplied presets and create a print file. |
 | [3. Get the printer ready](docs/tutorials/prepare-your-printer.md) | Meet the machine, load PLA and prepare the bed. |
 | [4. Make your first print](docs/tutorials/make-your-first-print.md) | Print from the microSD card, without Wi-Fi. |
-| [5. Experiment](docs/tutorials/experiment-with-print-settings.md) | Explore quality, strength and print time. |
+| [5. Experiment](docs/tutorials/experiment-with-print-settings.md) | Explore quality, strength, supports, brims and print cleanup. |
 | [6. Print from your browser](docs/tutorials/print-with-octoprint.md) | Use the optional Raspberry Pi and OctoPrint. |
 | [7. Solve problems and keep learning](docs/tutorials/keep-learning.md) | Troubleshoot, maintain the printer and explore design. |
 
@@ -25,6 +25,7 @@ Need help along the way? Each tutorial includes optional resources or a question
 | Task | Guide |
 | --- | --- |
 | Install or recreate slicer settings | [PrusaSlicer setup](docs/how-to/set-up-prusaslicer.md) |
+| Clean up supports and finished prints | [Print cleanup](docs/how-to/clean-up-prints.md) |
 | Dry and store filament | [Filament care](docs/how-to/care-for-filament.md) |
 | Put the printer away for a while | [Idle storage and dust protection](docs/tutorials/keep-learning.md#when-you-wont-be-printing-for-a-while) |
 | Use the printer screen, calibrate or change filament | [Direct printer operation](docs/how-to/operate-printer.md) |
