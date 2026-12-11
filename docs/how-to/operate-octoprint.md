@@ -10,7 +10,7 @@ For a guided first browser-based print, use [Print from your browser](../tutoria
 
 ## Open and explore the interface
 
-On the same local network, open `http://octopi.local/` and sign in. If necessary, use the Pi's address from the router's DHCP lease list. See [change Wi-Fi](change-wifi.md) or [network recovery](../runbooks/recover-print-server-network.md) if access fails.
+On the same local network, open `http://octopi.local/` and sign in. If necessary, use the Pi's address from the router's DHCP lease list. See [change Wi-Fi](change-wifi.md) or [network recovery](recover-print-server-network.md) if access fails.
 
 | Area | What to use it for |
 | --- | --- |

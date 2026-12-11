@@ -55,20 +55,21 @@ A 3D printer is a physical machine with heating elements, electrical components,
 
 ## Documentation stewardship
 
-Organize documentation according to its intended use:
+Organize documentation according to Diátaxis and the reader's needs:
 
 - Tutorials help owners learn through guided activities.
-- How-to guides help owners accomplish specific tasks.
+- How-to guides help owners accomplish specific tasks, including maintenance, troubleshooting and recovery. Put procedural recovery guides in `docs/how-to/`, not a separate runbooks category.
 - Reference documentation describes hardware, software, and configuration.
-- Explanations help owners understand how the system works and why decisions were made.
-- Operational runbooks provide repeatable maintenance, troubleshooting, and recovery procedures.
+- Explanations help owners understand how the system works and why decisions were made. Create standalone explanation pages when a reader needs that depth, not merely to fill a directory.
+
+Navigation pages and curated learning resources may link across these categories.
 
 ### Writing for future owners
 
 Write durable documentation for the person who will use it, not for the assistant or operator who just completed a task.
 
 - Reference pages describe the actual system, including relevant versions, configuration, responsibilities, and constraints. Keep them current as the implementation changes.
-- Guides and runbooks address the reader directly and explain what to do, why a step matters, how to verify it, and how to recover when necessary.
+- How-to guides address the reader directly and explain what to do, why a step matters, how to verify it, and how to recover when necessary.
 - Avoid activity-report prose, incidental operator actions, conversational references, temporary circumstances, and commentary about the act of investigating or writing documentation.
 - Preserve decision rationale, diagnostic evidence, and historical context when they have lasting value. Keep detailed investigation logs and deployment-specific operational records separate from reusable public guidance.
 - Retain concise, scoped verification status where it matters. Distinguish configuration inspection, owner-reported live checks, end-to-end validation, and procedures not yet tested. Do not turn an unverified procedure into a claim of success.
@@ -77,7 +78,7 @@ Write durable documentation for the person who will use it, not for the assistan
 
 Treat documentation maintenance as part of operational work, not a separate follow-up activity.
 
-- Before making a change, identify the relevant existing documentation and configuration. Afterward, reconcile affected references, guides, and runbooks with the resulting state.
+- Before making a change, identify the relevant existing documentation and configuration. Afterward, reconcile affected references and guides with the resulting state.
 - Document new findings and reproducible solutions in the appropriate existing page where possible. Create a new page only when it serves a distinct reader need.
 - Keep current configuration in its reference page and link to it from procedures rather than duplicating facts that may become stale.
 - When versions or configuration mechanisms change, review the applicability of existing procedures and mark or archive superseded guidance rather than silently treating it as current.
@@ -101,6 +102,8 @@ Keep documentation approachable without sacrificing technical accuracy.
 - End each sequential tutorial with its own `## Next step` section, placing a prominent bold link to the numbered next tutorial on a separate line. Keep optional routes secondary, include a link back to the learning guide, and end the final tutorial with a clear invitation to continue learning rather than a dead end.
 - Use the supplied machine-specific presets and teach the PLA/PLA+ baseline before alternatives. For this printer, teach automatic mesh creation and saving slot 0 before the first print; reserve mechanical bed tramming and knob adjustments for evidence of misalignment. Preserve commissioning and validation requirements; do not present inherited configurations as newly verified.
 - Use progressive disclosure: keep routine instructions and immediate prerequisites in tutorials; link detailed settings, explanations, maintenance and recovery to the appropriate existing guides. Do not require a tour of advanced settings before first use.
+- Treat the README as the front door to the learning guide: a friendly introduction, a clear sequence of lessons, and short links to useful tasks and help. Do not accumulate equipment inventories, update policies, commissioning reports, contributor guidance or detailed cautions there as new topics are added. Keep essential safety reminders short and place actionable details at the point of use.
+- Write for the learner rather than demonstrating documentation thoroughness. Avoid operational or performative language such as handover status, verification reports, and project stewardship commentary in introductory prose. Retain evidence, technical limitations and provenance in the appropriate references; express necessary checks in tutorials as clear actions and explain why they matter.
 - Curate external resources with a reason to use each and note where stock Ender, newer firmware or different slicer settings diverge from this printer. Use visual references when helpful; do not invent device photos or exact menu labels.
 - Provide optional, copyable, tool-independent AI questions and a reusable system-context prompt. The documentation must stand on its own, and AI should help the learner observe, verify and investigate rather than guess, act unsafely or change configuration blindly.
 - Preserve the distinction between a reusable model and printer-specific G-code; teach safe file selection and profile verification.

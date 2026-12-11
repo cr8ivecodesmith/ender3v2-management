@@ -1,8 +1,8 @@
 # Recover an unreachable print server
 
-Use this runbook when the [OctoPi 0.18.0 print server](../reference/print-server.md) is unreachable. The steps distinguish a failed Wi-Fi connection from a name-lookup or web-service problem and provide a recovery path without reinstalling the system.
+If OctoPrint won't open, start with the network checks below. They help you work out whether the Pi has lost its Wi-Fi connection or its web interface is unavailable, without reinstalling anything. You can still print directly from the printer's microSD card while you troubleshoot.
 
-See the [verification status](../reference/print-server.md#verification-status) for the scope of validation of this procedure.
+These steps are for the [installed OctoPi 0.18.0 system](../reference/print-server.md); offline recovery has not been tested end to end.
 
 ## 1. Check power and the local network
 
@@ -27,7 +27,7 @@ Run these commands **on the Pi** over SSH or at a local console (mini-HDMI displ
 ## 3. Inspect or roll back offline
 
 1. With the printer idle, shut down the Pi cleanly if possible (`sudo poweroff` on its local console or over SSH) before removing the card. Do not pull the card while the Pi is powered. If no clean shutdown path is available, avoid repeated power cuts; cutting power risks filesystem corruption.
-2. On a separate computer, identify the removable `boot` partition as described in [Change Wi-Fi](../how-to/change-wifi.md). Inspect `octopi-wpa-supplicant.txt` locally for an incorrect SSID, password, country, or formatting. Correct only the identified issue. Do not create a separate `wpa_supplicant.conf` on the boot volume or change the computer's own `/etc` files.
+2. On a separate computer, identify the removable `boot` partition as described in [Change Wi-Fi](change-wifi.md). Inspect `octopi-wpa-supplicant.txt` locally for an incorrect SSID, password, country, or formatting. Correct only the identified issue. Do not create a separate `wpa_supplicant.conf` on the boot volume or change the computer's own `/etc` files.
 3. To roll back a failed edit, copy the private backup over `octopi-wpa-supplicant.txt` on the verified `boot` volume. On Linux, substitute your actual paths:
 
    ```sh
@@ -38,4 +38,4 @@ Run these commands **on the Pi** over SSH or at a local console (mini-HDMI displ
    ```
 
    `cmp -s` exits successfully without printing credentials if the files match. The old profile is useful only where that network is still available.
-4. Safely unmount the card, boot the Pi, and repeat the lease and browser checks (and the camera check if a camera is connected) in the [Wi-Fi guide](../how-to/change-wifi.md). If the Pi cannot boot or the card reports read errors, stop before running repairs or reformatting; preserve the card and arrange a separate recovery of the installation.
+4. Safely unmount the card, boot the Pi, and repeat the lease and browser checks (and the camera check if a camera is connected) in the [Wi-Fi guide](change-wifi.md). If the Pi cannot boot or the card reports read errors, stop before running repairs or reformatting; preserve the card and arrange a separate recovery of the installation.

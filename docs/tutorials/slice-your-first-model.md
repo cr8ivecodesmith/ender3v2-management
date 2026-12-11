@@ -28,9 +28,9 @@ You now have a file the printer can read. Don't run it just yet.
 
 ## One-time checks before the first print
 
-The supplied profile is a portable copy of a previous configuration, not a newly tested print. Confirm the installed nozzle size, usable bed area, purge and end movement clearance, motion limits and mesh-loading instructions using the [technical profile checks](../how-to/set-up-prusaslicer.md#before-you-print). The startup script expects a valid mesh saved in slot 0; the next tutorial shows how to prepare it.
+The supplied presets save you from setting up the printer in PrusaSlicer from scratch. They haven't been tested through a complete print since the printer was prepared for transfer. Before your first print, have an experienced person help you [check the nozzle, bed area, movement and startup settings](../how-to/set-up-prusaslicer.md#before-you-print). Don't change the bed size or run a file until those checks are complete.
 
-If you're uncertain about any of these checks, get help from an experienced operator before starting. Do not assume the preset is safe on unverified hardware or enlarge the bed size. You do not need to recreate the profile manually for each print.
+The next lesson shows how to save the bed mesh the preset expects. Once the setup has been checked, you don't need to repeat these technical checks for every print unless the printer or its settings change.
 
 ## Need help?
 

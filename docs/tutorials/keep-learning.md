@@ -12,7 +12,7 @@ If movement, heating or electrical behavior seems unsafe, stop and seek experien
 | Popping sounds, bubbles, unusual stringing or rough extrusion | Moisture may be involved. Check the material and temperature, then consider [drying the filament](../how-to/care-for-filament.md#dry-a-spool). These symptoms can also have other causes. |
 | Filament does not flow | Check that the spool turns freely in the eBOX Lite and the outlet is unobstructed; verify nozzle temperature and the loading path; use [filament handling](../how-to/operate-printer.md#load-or-unload-filament). Do not force a blockage. |
 | File not visible | Confirm plain G-code, the correct printer-side card, and a short filename; see [direct printing](../how-to/operate-printer.md#print-from-the-printer-microsd-card). |
-| Browser can't reach OctoPrint | Check the Pi and network; use [Wi-Fi setup](../how-to/change-wifi.md) or [network recovery](../runbooks/recover-print-server-network.md). |
+| Browser can't reach OctoPrint | Check the Pi and network; use [Wi-Fi setup](../how-to/change-wifi.md) or [network recovery](../how-to/recover-print-server-network.md). |
 | Printer restarts or loses power during printing | Stop and check the power source, regulator rating and connections when safe. See [power setup](../how-to/operate-printer.md#connect-the-voltage-regulator). An AVR cannot keep a print running through a complete outage. |
 | OctoPrint opens but cannot connect | Check printer power and USB data cable, then [OctoPrint controls](../how-to/operate-octoprint.md#open-and-explore-the-interface). |
 

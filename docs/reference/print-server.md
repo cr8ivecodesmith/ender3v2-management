@@ -71,5 +71,5 @@ Baseline as of 2026-12-04:
 
 - [Operate OctoPrint on the Ender 3 V2](../how-to/operate-octoprint.md)
 - [Connect the print server to a new Wi-Fi network](../how-to/change-wifi.md)
-- [Recover an unreachable print server](../runbooks/recover-print-server-network.md)
+- [Recover an unreachable print server](../how-to/recover-print-server-network.md)
 - Upstream: [OctoPi 0.18.0 release notes](https://github.com/guysoft/OctoPi/releases/tag/0.18.0), [OctoPrint Wi-Fi setup FAQ](https://faq.octoprint.org/wifi-setup), [Raspberry Pi Zero 2 W specifications](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/)
