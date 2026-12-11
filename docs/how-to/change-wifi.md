@@ -8,7 +8,7 @@ See the [verification status](../reference/print-server.md#verification-status) 
 
 - Have a microSD reader, a plain-text editor, and the new network name (SSID) and password. Enter credentials locally; do not paste them into chat or a shell command.
 - Use a trusted 2.4 GHz network with WPA2-Personal and a router that provides DHCP (automatic network settings). The Zero 2 W cannot join a 5 GHz-only network. Avoid WPA3-only, captive-portal, or guest networks that isolate wireless clients.
-- With the printer idle, shut down the Pi from OctoPrint's system menu or run `sudo poweroff` **on the Pi** if you have shell access. Wait for shutdown before disconnecting Pi power or removing the card. If you cannot reach the Pi, try the local console in the [recovery runbook](../runbooks/recover-print-server-network.md).
+- With the printer idle, shut down the Pi from OctoPrint's system menu or run `sudo poweroff` **on the Pi** if you have shell access. Wait for shutdown before disconnecting Pi power or removing the card. If you cannot reach the Pi, try the local console in the [network recovery guide](recover-print-server-network.md).
 
 ## Back up and edit the profile
 
@@ -39,4 +39,4 @@ See the [verification status](../reference/print-server.md#verification-status) 
 1. Reinsert the card with Pi power disconnected, then power the Pi. Allow a few minutes for boot and Wi-Fi association.
 2. On a computer or phone on the same LAN, open `http://octopi.local/`. In the router's client or DHCP lease list, confirm the Pi has a current lease. If the name does not work, open `http://<Pi-address>/` using the address from that list.
 3. Sign into OctoPrint to verify application access. If a camera is connected, check its live preview separately. No heating, movement, or print is needed to verify network access.
-4. If you cannot connect or need to restore the old profile, follow the [recovery runbook](../runbooks/recover-print-server-network.md).
+4. If you cannot connect or need to restore the old profile, follow the [network recovery guide](recover-print-server-network.md).

@@ -15,7 +15,7 @@ This is a hands-on preparation for the first print, especially after moving the 
 | Automatic leveling probe | Measures the bed so the printer can compensate for small height differences. |
 | Screen and knob | Let you prepare, move and control the printer. |
 
-The printer's software (firmware) is MRiscoC Professional Firmware 2.1.3, May 2023, with probe-assisted Unified Bed Leveling (UBL). Generic Ender videos can show different menus. Treat menu names here as navigation cues, not an exact tested transcript.
+The printer's software (firmware) is MRiscoC Professional Firmware 2.1.3, May 2023, with probe-assisted Unified Bed Leveling (UBL). Generic Ender videos can show different menus. If a menu looks different, check the linked firmware guide or ask for help before choosing an unfamiliar option.
 
 ## Before powering on
 
@@ -55,7 +55,7 @@ For menu illustrations, see [MRiscoC's Mesh Leveling Menu](https://github.com/mr
 
 ## Check your result
 
-The machine homes without abnormal motion, filament flows, and a valid mesh is saved in slot 0 and can be loaded. The nozzle height is checked, and the adjustment knobs have been left alone unless a problem required maintenance. Complete the [one-time profile checks](../how-to/set-up-prusaslicer.md#before-you-print) before starting a job. If unsure, ask an experienced operator to help verify the physical setup. Never test a suspected unsafe configuration by printing.
+You're ready for the next lesson when filament flows smoothly, the printer homes normally, the nozzle height is correct and your saved mesh can be loaded from slot 0. Before printing for the first time, complete the [one-time slicer and movement checks](../how-to/set-up-prusaslicer.md#before-you-print) with experienced help if needed. If anything looks unsafe, stop rather than trying a print.
 
 For visual orientation, watch [CHEP's Ender 3 V2 setup](https://www.youtube.com/watch?v=X6cqQZTc-4Q). Its stock glass bed, springs and manual leveling may differ from your upgraded machine, as may its firmware menus. See [learning resources](../learning-resources.md) for more.
 

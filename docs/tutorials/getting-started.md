@@ -34,13 +34,13 @@ Start with the direct method. If Wi-Fi or the Pi stops working, the printer can 
 
 ## Prepare for a first print
 
-Before printing after transport, complete these tutorials in order. Do not skip the one-time hardware, calibration and profile checks:
+Once you've picked a model, follow these lessons to get ready for your first print. They'll also help you check the printer after moving it:
 
 1. [Prepare your model](slice-your-first-model.md).
 2. [Get the printer ready](prepare-your-printer.md).
 3. [Make your first print](make-your-first-print.md).
 
-Use PLA or PLA+ to start. Stay with the printer for heating, movement and printing; a camera is not a substitute for supervision. The [handover references](../reference/printer-firmware.md#verification-status) describe what was and was not tested.
+Use PLA or PLA+ to start. Stay with the printer while it heats, moves and prints; a camera is not a substitute for supervision.
 
 ## Curious to learn more?
 
