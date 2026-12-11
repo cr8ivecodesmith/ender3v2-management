@@ -4,6 +4,17 @@ Use the printer's screen, knob and printer-side microSD card. OctoPi is optional
 
 New to 3D printing? Start with [Get the printer ready](../tutorials/prepare-your-printer.md) and [Make your first print](../tutorials/make-your-first-print.md). This page is the detailed task reference.
 
+## Connect the voltage regulator
+
+Use the supplied automatic voltage regulator (AVR) to power the printer during normal use, including long prints. It can help reduce interruptions caused by voltage variations within its operating range, but it does not supply backup energy during a blackout. It cannot guarantee a print will finish.
+
+- With everything switched off, check the AVR label and instructions. Its input must match local mains, its output must match the printer's input-voltage selector, and its continuous wattage/VA ratings must be appropriate for the printer's maximum electrical load. If unsure, ask someone qualified before connecting it.
+- Plug the AVR into a suitable grounded wall outlet, and the printer into the AVR's correctly rated output. Keep the grounding connection intact. Provide ventilation and do not overload or daisy-chain power devices.
+- Do not assume there is enough capacity for the dryer, Raspberry Pi or other devices as well. Check their ratings and the combined load first. Keep cables clear of moving parts.
+- If the AVR repeatedly trips, becomes unusually hot, smells burnt or the printer restarts, stop using it and investigate safely. Do not bypass safety features or open mains-powered equipment.
+
+If power fails during printing, the AVR cannot keep the printer running. Treat any firmware power-loss recovery feature as unverified; inspect the cooled print and machine before attempting to resume. For actual battery backup, a suitably rated UPS is a separate consideration.
+
 ## Find your way around the screen
 
 Turn the knob to highlight a choice; press to select. Use Back to return. The main screen shows current/target nozzle and bed temperatures, speed, fan and Z-offset. A question mark for an axis position means its position is not established.

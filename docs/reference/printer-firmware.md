@@ -28,7 +28,9 @@ The version, build, machine name, dimensions and Z-offset were read from the pri
 
 An eSUN eBOX Lite was included at handover, configured by the previous owner to sit on top of the Ender 3 V2 and serve as its enclosed spool holder. Filament feeds from its outlet to the original Bowden extruder. The manufacturer documents three heating levels and a countdown timer; PLA/PLA+ uses level 1. Heating is optional when printing already-dry filament. The precise mount design, feed orientation and physical condition after transport have not been independently verified. See [filament care](../how-to/care-for-filament.md) and the [manufacturer's product page](https://www.esun3d.com/ebox-lite) for operating guidance and limitations.
 
-Reusable filament vacuum bags and a USB vacuum pump were supplied for storing inactive spools. The bag and pump models are not recorded. See [filament storage](../how-to/care-for-filament.md#store-between-prints) for the recommended workflow.
+Reusable filament vacuum bags and a USB vacuum pump were supplied for storing inactive spools, including the active spool when the printer will be idle for a while. The bag and pump models are not recorded. See [filament storage](../how-to/care-for-filament.md#store-between-prints) for the recommended workflow.
+
+A voltage regulator (AVR) was supplied for printer mains power to help mitigate voltage fluctuations. Its exact model, input/output voltage range, continuous rating and protective features are not recorded or independently verified. Check its label before use; it is not a UPS and does not guarantee uninterrupted printing. See [power setup](../how-to/operate-printer.md#connect-the-voltage-regulator).
 
 A 100 g pack of eSUN cleaning filament was also supplied for occasional nozzle purging and maintenance. It is not a material for printing models. See [nozzle cleaning](../how-to/operate-printer.md#use-cleaning-filament-when-needed).
 

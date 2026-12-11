@@ -35,7 +35,7 @@ Given the relatively low air temperatures in the eBOX Lite manual, treat it as a
 
 ## Store between prints
 
-The eBOX Lite is for the spool you are currently using. It reduces exposure to room air but is not airtight. The supplied reusable vacuum bags and USB vacuum pump are for storing your other spools.
+Keep filament as dry as practical, especially in humid conditions. The eBOX Lite is for the spool you are currently using. It reduces exposure to room air but is not airtight. The supplied reusable vacuum bags and USB vacuum pump are for storing your other spools. If you do not expect to print for a while, unload the active spool too and put it in a vacuum bag rather than leaving it in the box.
 
 1. Unload the filament using the [printer controls](operate-printer.md#load-or-unload-filament) and secure the loose end in a spool hole or clip so it cannot tangle.
 2. If necessary, dry the spool first and allow it to cool. Place it inside a vacuum bag, with suitable dry desiccant if available.
@@ -45,7 +45,7 @@ The eBOX Lite is for the spool you are currently using. It reduces exposure to r
 
 When you want another color or spool, open its bag, put the spool in the eBOX Lite and feed the printer as usual. Reuse the bag if its seal and valve are intact.
 
-Check stored bags occasionally for leaks or loss of vacuum, and reseal or replace damaged bags. Vacuum packaging slows moisture exposure; it does not dry already-wet filament, and a tight bag is not proof of dryness. Replace or regenerate desiccant according to its instructions. The exact bag and pump models are not recorded; use their own instructions for valve operation, power and duty cycle.
+Check stored bags occasionally for leaks or loss of vacuum, and reseal or replace damaged bags. Vacuum packaging slows moisture exposure; it does not dry already-wet filament, and a tight bag is not proof of dryness. Silica gel (the moisture-absorbing beads, also called desiccant) gradually becomes saturated. Check the sachets or beads in the dryer and storage bags when changing spools and before storing them for a longer period. Replace saturated sachets, or regenerate reusable silica gel according to its manufacturer's instructions. If it is indicating silica gel, use the product's own color-change chart; ordinary non-indicating beads do not visibly change color. Keep desiccant contained and away from the filament path, heater, children and pets. The exact bag and pump models are not recorded; use their own instructions for valve operation, power and duty cycle.
 
 ## Need help?
 
