@@ -35,7 +35,17 @@ Given the relatively low air temperatures in the eBOX Lite manual, treat it as a
 
 ## Store between prints
 
-The closed box protects the loaded spool from dust and reduces exposure to room air, especially with dry desiccant, but it is not an airtight long-term storage container. Leave the spool in the box for convenient routine use; for longer storage, unload it and place the cooled spool in a sealed bag or container with dry desiccant. Secure the loose end to prevent tangles. Replace or regenerate desiccant according to its instructions.
+The eBOX Lite is for the spool you are currently using. It reduces exposure to room air but is not airtight. The supplied reusable vacuum bags and USB vacuum pump are for storing your other spools.
+
+1. Unload the filament using the [printer controls](operate-printer.md#load-or-unload-filament) and secure the loose end in a spool hole or clip so it cannot tangle.
+2. If necessary, dry the spool first and allow it to cool. Place it inside a vacuum bag, with suitable dry desiccant if available.
+3. Close the bag's zipper seal completely. Keep the filament end and spool edges away from the seal and valve.
+4. Place the USB vacuum pump against the bag's valve and operate it according to its instructions until the bag is snug around the spool. Stop if the bag or spool begins to deform; extreme compression is unnecessary.
+5. Check that the valve is closed or capped as designed. Label the bag with the material and color if useful, and store it somewhere cool, dry and out of sunlight.
+
+When you want another color or spool, open its bag, put the spool in the eBOX Lite and feed the printer as usual. Reuse the bag if its seal and valve are intact.
+
+Check stored bags occasionally for leaks or loss of vacuum, and reseal or replace damaged bags. Vacuum packaging slows moisture exposure; it does not dry already-wet filament, and a tight bag is not proof of dryness. Replace or regenerate desiccant according to its instructions. The exact bag and pump models are not recorded; use their own instructions for valve operation, power and duty cycle.
 
 ## Need help?
 

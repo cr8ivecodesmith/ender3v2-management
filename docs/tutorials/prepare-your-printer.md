@@ -25,7 +25,7 @@ The printer's software (firmware) is MRiscoC Professional Firmware 2.1.3, May 20
 
 ## Load PLA
 
-PLA and PLA+ are good starting materials for this Bowden machine. PLA is generally easy to print but can soften in a hot environment and deform under sustained load. Save flexible or higher-temperature materials for later exploration. The eSUN eBOX Lite on top of the printer is your usual spool holder. It can also warm PLA/PLA+ using heating level 1 when needed. You can print directly from it with heating off if the filament is already dry. See [filament care](../how-to/care-for-filament.md) for its controls and storage guidance.
+PLA and PLA+ are good starting materials for this Bowden machine. PLA is generally easy to print but can soften in a hot environment and deform under sustained load. Save flexible or higher-temperature materials for later exploration. The eSUN eBOX Lite on top of the printer is your usual spool holder. It can also warm PLA/PLA+ using heating level 1 when needed. You can print directly from it with heating off if the filament is already dry. Keep the other spools in the supplied vacuum bags using the USB vacuum pump. See [filament care](../how-to/care-for-filament.md) for drying and [storage](../how-to/care-for-filament.md#store-between-prints).
 
 1. Check that the dryer is securely supported on top of the printer, its cord is clear of moving parts and its vents are unobstructed. Place the spool inside, thread the filament through the outlet toward the extruder and close the lid. Check that the spool turns freely. Power on the printer.
 2. Use **Prepare → Auto Home** if needed to establish the printer position; watch the probe and movement. Raise the nozzle clear of the bed using the movement controls.
