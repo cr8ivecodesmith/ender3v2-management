@@ -15,6 +15,7 @@ This is a hands-on preparation for the first print, especially after moving the 
 | Creality magnetic PEI plate | A removable print surface that helps PLA stick and makes removing cooled prints easier. |
 | Silicone bed spacers | Replace the original springs and help keep bed alignment stable. |
 | Automatic leveling probe | Measures the bed so the printer can compensate for small height differences. |
+| X and Y belts | Move the printhead left/right and the bed forward/backward. The blue tensioner knobs are for [occasional belt maintenance](../how-to/operate-printer.md#check-the-x--and-y-axis-belts). |
 | Screen and knob | Let you prepare, move and control the printer. |
 | Raspberry Pi (optional) | Runs OctoPrint from inside the honeycomb enclosure next to the screen. |
 

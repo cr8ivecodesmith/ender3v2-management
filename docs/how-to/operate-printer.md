@@ -110,6 +110,22 @@ Look for the original Ender 3 V2 toolkit supplied at handover before purchasing 
 
 For internal nozzle residue, see [cleaning filament](#use-cleaning-filament-when-needed). For cutters, pliers and sanding finished objects, see [print cleanup](clean-up-prints.md).
 
+## Check the X- and Y-axis belts
+
+The belts move the printhead and bed. If a print develops shifted layers, or a belt looks slack, check the belts before changing slicer or firmware settings. These symptoms can have other causes.
+
+![X-axis printhead belt with its blue tensioner at the right end of the gantry, and Y-axis bed belt with its blue tensioner at the front of the center rail.](../images/axis-belt-tensioners.svg)
+
+- **X axis:** the printhead travels left and right along the horizontal rail. Its blue tensioner is at the right end.
+- **Y axis:** the bed travels forward and backward. Its blue tensioner is at the front end of the center rail, below the bed.
+- The large black knobs beneath the bed adjust bed alignment, not belt tension.
+
+With the printer cool, switched off and unplugged, look for obvious slack, fraying, missing teeth or obstructions. A belt should be reasonably taut, not stretched tight. If movement is normal and the belts look sound, leave the knobs alone.
+
+If a belt is clearly loose, turn only that axis's tensioner a small amount clockwise to increase tension (counterclockwise to reduce it). Check again after each small adjustment. Stop if the belt becomes excessively tight, the knob resists or movement binds. Do not lubricate the belts or force the axes. Seek help for damaged belts or persistent problems.
+
+Afterward, clear the bed and cable paths, power on, watch normal homing and make a small supervised test print. See the [Ender 3 V2 assembly guide, section 2.6](https://docs.sainsmart.com/article/fkyuwu4jhq-ender-3-v2-3-d-printer) and [Creality's belt tension guidance](https://www.creality.com/blog/3d-printer-belt-tension) for more detail. No fixed numerical tension target has been established for this printer.
+
 ## Save settings and maintain the baseline
 
 Store only deliberate changes that you have verified. Keep a record of changed settings; do not reset to defaults to troubleshoot an unrelated problem. UBL meshes have their own save/load operations. Temperature autotuning and motion tuning are separate maintenance activities, not first-print prerequisites. Keep the installed printer firmware unchanged. Do not flash a newer build or reset the printer to defaults; a reliable rollback has not been established. See the [firmware reference](../reference/printer-firmware.md) for the limits of recovery.
