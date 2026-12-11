@@ -2,7 +2,7 @@
 
 A 3D printer lets you turn a model on your computer into a real object. Try making a cable clip, a drawer organizer, a plant label, a small gift, or something you have always wanted to have.
 
-This guide is for the Creality Ender 3 V2 with three useful upgrades: an automatic bed-leveling probe, silicone bed spacers and a removable magnetic PEI build plate. It retains the original Bowden tube and hotend with a 0.4 mm brass nozzle, and runs MRiscoC firmware. These upgrades make bed preparation and print removal easier without changing the basic printing workflow. Start with PLA or PLA+. You don't need to learn programming, Linux, GitHub or 3D design to get started. Read these pages in your browser.
+This guide is for the Creality Ender 3 V2 with three useful upgrades: an automatic bed-leveling probe, silicone bed spacers and a removable Creality magnetic PEI build plate. It retains the original Bowden tube and hotend with a 0.4 mm brass nozzle, and runs MRiscoC firmware. These upgrades make bed preparation and print removal easier without changing the basic printing workflow. Start with PLA or PLA+. The top-mounted eSUN eBOX Lite doubles as a filament dryer and enclosed spool holder, so you can feed filament directly from it. Use the supplied vacuum bags and USB pump to keep unused filament dry. Power the printer through the supplied voltage regulator after checking its rating and connections. You don't need to learn programming, Linux, GitHub or 3D design to get started. Read these pages in your browser.
 
 ## Start here
 
@@ -12,7 +12,7 @@ This guide is for the Creality Ender 3 V2 with three useful upgrades: an automat
 | [2. Prepare your model](docs/tutorials/slice-your-first-model.md) | Install PrusaSlicer, use the supplied presets and create a print file. |
 | [3. Get the printer ready](docs/tutorials/prepare-your-printer.md) | Meet the machine, load PLA and prepare the bed. |
 | [4. Make your first print](docs/tutorials/make-your-first-print.md) | Print from the microSD card, without Wi-Fi. |
-| [5. Experiment](docs/tutorials/experiment-with-print-settings.md) | Explore quality, strength and print time. |
+| [5. Experiment](docs/tutorials/experiment-with-print-settings.md) | Explore quality, strength, supports, brims and print cleanup. |
 | [6. Print from your browser](docs/tutorials/print-with-octoprint.md) | Use the optional Raspberry Pi and OctoPrint. |
 | [7. Solve problems and keep learning](docs/tutorials/keep-learning.md) | Troubleshoot, maintain the printer and explore design. |
 
@@ -25,6 +25,9 @@ Need help along the way? Each tutorial includes optional resources or a question
 | Task | Guide |
 | --- | --- |
 | Install or recreate slicer settings | [PrusaSlicer setup](docs/how-to/set-up-prusaslicer.md) |
+| Clean up supports and finished prints | [Print cleanup](docs/how-to/clean-up-prints.md) |
+| Dry and store filament | [Filament care](docs/how-to/care-for-filament.md) |
+| Put the printer away for a while | [Idle storage and dust protection](docs/tutorials/keep-learning.md#when-you-wont-be-printing-for-a-while) |
 | Use the printer screen, calibrate or change filament | [Direct printer operation](docs/how-to/operate-printer.md) |
 | Use OctoPrint controls or manage plugins | [OctoPrint operation](docs/how-to/operate-octoprint.md) |
 | Connect the Pi to another Wi-Fi network | [Change Wi-Fi](docs/how-to/change-wifi.md) |

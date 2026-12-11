@@ -6,10 +6,11 @@ This is a hands-on preparation for the first print, especially after moving the 
 
 | Part | What it does |
 | --- | --- |
-| Spool and extruder | Supply and push filament. |
+| eSUN eBOX Lite | The enclosed spool holder on top of the printer also warms and dries filament. |
+| Extruder | Pulls filament from the box and pushes it through the Bowden tube. |
 | Bowden tube | The original tube guides filament from the extruder to the hotend. |
 | Hotend and nozzle | The original hotend melts plastic; the 0.4 mm brass nozzle deposits it. |
-| Magnetic PEI plate | A removable print surface that helps PLA stick and makes removing cooled prints easier. |
+| Creality magnetic PEI plate | A removable print surface that helps PLA stick and makes removing cooled prints easier. |
 | Silicone bed spacers | Replace the original springs and help keep bed alignment stable. |
 | Automatic leveling probe | Measures the bed so the printer can compensate for small height differences. |
 | Screen and knob | Let you prepare, move and control the printer. |
@@ -22,11 +23,13 @@ The printer's software (firmware) is MRiscoC Professional Firmware 2.1.3, May 20
 - With power disconnected, check for shipping damage, loose cables, obstructions and obvious loose mechanical parts. Check the power supply voltage selector against local mains. If unsure, get experienced help before powering on.
 - Keep children, pets, loose clothing and fingers away from moving or hot parts. Do not leave heating or printing unattended.
 
+Use the supplied automatic voltage regulator (AVR) for printer power. Confirm that its output voltage matches the printer's voltage selector and that its continuous power rating is sufficient for the printer; use a suitable grounded outlet. See [power setup](../how-to/operate-printer.md#connect-the-voltage-regulator). The AVR does not provide battery backup.
+
 ## Load PLA
 
-PLA and PLA+ are good starting materials for this Bowden machine. PLA is generally easy to print but can soften in a hot environment and deform under sustained load. Save flexible or higher-temperature materials for later exploration. Store unused filament dry in a sealed bag with desiccant, and secure the loose end to the spool.
+PLA and PLA+ are good starting materials for this Bowden machine. PLA is generally easy to print but can soften in a hot environment and deform under sustained load. Save flexible or higher-temperature materials for later exploration. The eSUN eBOX Lite on top of the printer is your usual spool holder. It can also warm PLA/PLA+ using heating level 1 when needed. You can print directly from it with heating off if the filament is already dry. Keep the other spools in the supplied vacuum bags using the USB vacuum pump. If you will not print for a while, bag the active spool too. See [filament care](../how-to/care-for-filament.md) for drying and [storage](../how-to/care-for-filament.md#store-between-prints).
 
-1. Power on and place the spool so filament can unwind freely.
+1. Check that the dryer is securely supported on top of the printer, its cord is clear of moving parts and its vents are unobstructed. Place the spool inside, thread the filament through the outlet toward the extruder and close the lid. Check that the spool turns freely. Power on the printer.
 2. Use **Prepare → Auto Home** if needed to establish the printer position; watch the probe and movement. Raise the nozzle clear of the bed using the movement controls.
 3. Choose the preheat option in **Prepare** (or set the appropriate temperature for your spool). Wait until the nozzle is hot enough for loading. Preheating means bringing the machine to temperature.
 4. Trim the filament end. Press the extruder release lever and gently feed the filament through the extruder and Bowden tube toward the nozzle. Alternatively use the firmware's load/extrude option if present.

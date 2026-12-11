@@ -4,6 +4,17 @@ Use the printer's screen, knob and printer-side microSD card. OctoPi is optional
 
 New to 3D printing? Start with [Get the printer ready](../tutorials/prepare-your-printer.md) and [Make your first print](../tutorials/make-your-first-print.md). This page is the detailed task reference.
 
+## Connect the voltage regulator
+
+Use the supplied automatic voltage regulator (AVR) to power the printer during normal use, including long prints. It can help reduce interruptions caused by voltage variations within its operating range, but it does not supply backup energy during a blackout. It cannot guarantee a print will finish.
+
+- With everything switched off, check the AVR label and instructions. Its input must match local mains, its output must match the printer's input-voltage selector, and its continuous wattage/VA ratings must be appropriate for the printer's maximum electrical load. If unsure, ask someone qualified before connecting it.
+- Plug the AVR into a suitable grounded wall outlet, and the printer into the AVR's correctly rated output. Keep the grounding connection intact. Provide ventilation and do not overload or daisy-chain power devices.
+- Do not assume there is enough capacity for the dryer, Raspberry Pi or other devices as well. Check their ratings and the combined load first. Keep cables clear of moving parts.
+- If the AVR repeatedly trips, becomes unusually hot, smells burnt or the printer restarts, stop using it and investigate safely. Do not bypass safety features or open mains-powered equipment.
+
+If power fails during printing, the AVR cannot keep the printer running. Treat any firmware power-loss recovery feature as unverified; inspect the cooled print and machine before attempting to resume. For actual battery backup, a suitably rated UPS is a separate consideration.
+
 ## Find your way around the screen
 
 Turn the knob to highlight a choice; press to select. Use Back to return. The main screen shows current/target nozzle and bed temperatures, speed, fan and Z-offset. A question mark for an axis position means its position is not established.
@@ -49,14 +60,16 @@ For illustrations, see the upstream [calibration guide](https://github.com/mrisc
 
 For ordinary PLA prints, a clean PEI surface and correct nozzle height are a good starting point; additional adhesives are usually unnecessary.
 
-- Handle the cool plate by the edges. Check that both the plate and magnetic base are free of debris, and reinstall it flat.
+- Handle the cool plate by the edges. Clean cloth gloves can help avoid transferring oils; do not use dirty gloves or assume ordinary cloth gloves protect against hot surfaces. Check that both the plate and magnetic base are free of debris, and reinstall it flat.
 - When cleaning is needed, use the plate manufacturer's recommended cleaner. A gentle wash of the removable plate with mild dish soap and warm water, followed by a thorough rinse and drying, is useful for oily residue if compatible with its coating. Keep water off the printer and magnetic base. Avoid abrasive tools, harsh solvents and touching the cleaned surface.
 - After printing, allow the plate to cool to room temperature. Lift the plate from the magnetic base and gently flex it if it is designed to flex. Do not bend it sharply, pry against the bed or scrape the PEI coating. If a print stays stuck, stop and investigate rather than forcing it.
 - Recheck the nozzle gap and mesh after changing to a different build plate or if the plate or magnetic base has shifted or become damaged.
 
-The exact plate brand and PEI finish are not recorded. Other materials can adhere too strongly to some PEI finishes; check compatibility before branching beyond PLA. For general principles, see [Prusa's print surface preparation](https://help.prusa3d.com/article/print-surface-preparation_686951) and [first-layer guidance](https://help.prusa3d.com/article/first-layer-issues_1804). These describe Prusa sheets, not the exact installed plate.
+The plate is Creality-branded; its exact model and PEI finish are not recorded. See [Creality's bed-cleaning guidance](https://www.creality.com/blog/how-to-clean-a-3d-print-bed) for general care, not instructions to replace the already-installed plate. Other materials can adhere too strongly to some PEI finishes; check compatibility before branching beyond PLA. For general principles, see [Prusa's print surface preparation](https://help.prusa3d.com/article/print-surface-preparation_686951) and [first-layer guidance](https://help.prusa3d.com/article/first-layer-issues_1804). These describe Prusa sheets, not the exact installed plate.
 
 ## Load or unload filament
+
+The top-mounted [eSUN eBOX Lite](care-for-filament.md#load-a-spool-and-print) serves as the usual enclosed spool holder. Check its stability and make sure the spool rotates freely and the outlet-to-extruder path is clear before feeding filament.
 
 1. With the printer idle, raise the nozzle clear of the bed using the movement controls after homing, if needed.
 2. Preheat to the temperature appropriate to the actual filament and hotend. Do not force cold filament through the nozzle.
@@ -65,6 +78,17 @@ The exact plate brand and PEI finish are not recorded. Other materials can adher
 5. Remove loose extruded material with suitable tools, keeping clear of hot and moving components. If not printing, turn off the heaters and allow the hotend to cool with cooling fans operating.
 
 The exact feed path and available filament menus depend on the hardware. Do not disassemble the hotend or apply force to a blockage as part of ordinary loading.
+
+## Use cleaning filament when needed
+
+The supplied 100 g eSUN cleaning filament is for clearing residual material from the nozzle, not for making objects. Ordinary PLA-to-PLA color changes can usually be handled by purging with the next PLA. Save cleaning filament for persistent color residue, suspected partial contamination or material changes that warrant it.
+
+1. With the printer idle and supervised, home and raise the nozzle clear of the bed. Heat to the normal extrusion temperature of the last PLA/PLA+ used, within the stock hotend's limits.
+2. Unload the previous filament as described above. Feed the cleaning filament through the extruder and Bowden tube as you would ordinary filament. Follow the instructions on its package.
+3. Gently purge until the extruded cleaning material looks clean. Stop if it does not flow normally; do not force a blocked nozzle or keep increasing temperature.
+4. Unload the cleaning filament while hot as directed by its instructions, load your PLA and purge until the new PLA flows consistently. Turn off heating if not printing, and let the cooling fans run until the hotend cools.
+
+[eSUN's cleaning filament guidance](https://www.esun3d.com/news/esun-formally-launches-its-online-cleaning-filament/) explains its purpose and material transitions. Its broad temperature compatibility does not raise this printer's safe hotend temperature. Do not attempt high-temperature cleaning or disassembly to fix a fully blocked nozzle; seek experienced help. Store the remaining cleaning filament dry and labeled.
 
 ## Print from the printer microSD card
 
@@ -75,6 +99,16 @@ The exact feed path and available filament menus depend on the hardware. Do not 
 5. After completion, verify heating has stopped, allow the PEI plate and part to cool, and follow [PEI plate care](#care-for-the-magnetic-pei-plate) to remove the part without prying against the bed.
 
 A successful print does not require the Raspberry Pi, a browser, or any plugin. For browser-based printing, see [Operate OctoPrint](operate-octoprint.md).
+
+## Use the printer maintenance tools
+
+Look for the original Ender 3 V2 toolkit supplied at handover before purchasing tools. Keep its hex keys, spanners and other tools together (check the actual contents). Use a correctly fitting tool to tighten a known loose fastener only when needed; do not routinely tighten everything, adjust bed knobs or disassemble the hotend. Switch off, unplug and cool the printer before mechanical work. Get experienced help if an adjustment affects safety or geometry.
+
+- Keep a dedicated clean, lint-free cloth for the cooled PEI plate and a separate soft cloth for dust on the printer frame. Avoid transferring grease from moving parts to the bed. Use the [plate care instructions](#care-for-the-magnetic-pei-plate).
+- A copper nozzle brush may be included. Use it only for loose external residue on the brass nozzle, never on the PEI coating. The conductive bristles can short heater or thermistor wiring. Do not brush an energized hotend or touch wiring, connectors, the heater cartridge, thermistor or probe. For loose residue, work with the printer cool, switched off and unplugged, and brush gently. If residue will not release safely, stop and seek experienced help rather than scraping aggressively or brushing around live wiring.
+- Cloth gloves may also be included. Use clean gloves to handle the cooled plate by its edges if desired, or to grip cool parts of the frame when repositioning the printer. Ordinary cloth gloves are not heat-resistant protection. Never use them around moving parts, and do not lift the printer by the bed, gantry accessories or eBOX Lite. Remove or secure the dryer before moving the printer.
+
+For internal nozzle residue, see [cleaning filament](#use-cleaning-filament-when-needed). For cutters, pliers and sanding finished objects, see [print cleanup](clean-up-prints.md).
 
 ## Save settings and maintain the baseline
 

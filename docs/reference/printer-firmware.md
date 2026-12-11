@@ -9,7 +9,7 @@ This is the printer-side configuration at handover, as distinct from the [Raspbe
 | Printer | Creality Ender 3 V2 |
 | Bed-leveling hardware | Added automatic bed-leveling probe; exact model unconfirmed |
 | Bed mounting | Silicone spacers in place of the original springs; adjustment knobs retained |
-| Build surface | Removable magnetic PEI build plate; brand and surface finish unconfirmed |
+| Build surface | Creality removable magnetic PEI build plate; exact model and surface finish unconfirmed |
 | Extrusion system | Original Bowden extrusion system and original tube |
 | Hotend and nozzle | Original hotend; 0.4 mm brass nozzle |
 | Other hardware | Otherwise stock, as reported by the previous owner |
@@ -23,6 +23,18 @@ This is the printer-side configuration at handover, as distinct from the [Raspbe
 | Z-offset displayed | −2.91 mm, recorded before transfer; not a recommended value to copy |
 
 The version, build, machine name, dimensions and Z-offset were read from the printer's Info Screen. The controller name identifies the firmware target, not proof of the exact installed MCU, display model, probe model, or thermistor. The mechanical configuration above is separately reported by the previous owner (December 11, 2026), not established by the firmware screen. Check the physical hardware if a change depends on its exact details.
+
+## Supporting equipment
+
+An eSUN eBOX Lite was included at handover, configured by the previous owner to sit on top of the Ender 3 V2 and serve as its enclosed spool holder. Filament feeds from its outlet to the original Bowden extruder. The manufacturer documents three heating levels and a countdown timer; PLA/PLA+ uses level 1. Heating is optional when printing already-dry filament. The precise mount design, feed orientation and physical condition after transport have not been independently verified. See [filament care](../how-to/care-for-filament.md) and the [manufacturer's product page](https://www.esun3d.com/ebox-lite) for operating guidance and limitations.
+
+Reusable filament vacuum bags and a USB vacuum pump were supplied for storing inactive spools, including the active spool when the printer will be idle for a while. The bag and pump models are not recorded. See [filament storage](../how-to/care-for-filament.md#store-between-prints) for the recommended workflow.
+
+A voltage regulator (AVR) was supplied for printer mains power to help mitigate voltage fluctuations. Its exact model, input/output voltage range, continuous rating and protective features are not recorded or independently verified. Check its label before use; it is not a UPS and does not guarantee uninterrupted printing. See [power setup](../how-to/operate-printer.md#connect-the-voltage-regulator).
+
+A 100 g pack of eSUN cleaning filament was also supplied for occasional nozzle purging and maintenance. It is not a material for printing models. See [nozzle cleaning](../how-to/operate-printer.md#use-cleaning-filament-when-needed).
+
+The original printer toolkit was included at handover. A copper nozzle-cleaning brush and cloth gloves were also recalled by the previous owner but their presence should be confirmed. See [maintenance tools](../how-to/operate-printer.md#use-the-printer-maintenance-tools). A dedicated clean plate cloth and separate dust cloth, cutters, long-nose pliers, craft knife, sanding supplies and eye protection are useful additions, not confirmed supplied items.
 
 ## What the upgrades mean in practice
 
