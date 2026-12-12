@@ -36,6 +36,20 @@ A 100 g pack of eSUN cleaning filament was also supplied for occasional nozzle p
 
 The original printer toolkit was included at handover. A copper nozzle-cleaning brush and cloth gloves were also recalled by the previous owner but their presence should be confirmed. See [maintenance tools](../how-to/operate-printer.md#use-the-printer-maintenance-tools). A dedicated clean plate cloth and separate dust cloth, cutters, long-nose pliers, craft knife, sanding supplies and eye protection are useful additions, not confirmed supplied items.
 
+### Tools and spare parts for future repairs
+
+Keep these supplied items together so you can find them when needed. They are not installed upgrades or parts that need to be replaced before printing.
+
+| Item | Intended use |
+| --- | --- |
+| Nozzle cleaning pin | Clear small obstructions in the nozzle opening. Check that the pin fits the 0.4 mm nozzle. |
+| Harder POM (polyoxymethylene) V-roller(s) | Spare wheels for the Y-axis bed carriage if the existing rollers wear out. Check the quantity, dimensions and fit before replacement. |
+| PTFE tube cutter | Make clean, square cuts in filament tubing. |
+| Black PTFE (Teflon) tubing, 2 m | Intended spare for the main Bowden tube between the extruder and hotend. Verify its dimensions and temperature rating before installation. |
+| Regular PTFE tubing, 2 m | Spare filament guide tubing, such as the guide from the eBOX Lite, where its dimensions fit. Do not assume it is suitable for the hotend. |
+
+See [using the spare parts](../how-to/operate-printer.md#use-the-spare-parts-when-needed). These items were reported supplied by the previous owner; the roller count, exact tubing dimensions, grades and temperature ratings are not recorded.
+
 ## What the upgrades mean in practice
 
 - The probe measures the bed; the firmware uses the saved UBL mesh to compensate for small variations. It does not physically turn the leveling knobs or set the correct nozzle height by itself.

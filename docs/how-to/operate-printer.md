@@ -110,6 +110,28 @@ Look for the original Ender 3 V2 toolkit supplied at handover before purchasing 
 
 For internal nozzle residue, see [cleaning filament](#use-cleaning-filament-when-needed). For cutters, pliers and sanding finished objects, see [print cleanup](clean-up-prints.md).
 
+## Use the spare parts when needed
+
+You already have a nozzle cleaning pin, spare harder POM rollers, a PTFE tube cutter and two kinds of spare tubing. Keep them labeled and stored together. See the [supplied parts list](../reference/printer-firmware.md#tools-and-spare-parts-for-future-repairs). Leave working components in place.
+
+### Nozzle cleaning pin
+
+Try normal purging and [cleaning filament](#use-cleaning-filament-when-needed) first if extrusion is inconsistent. If a small obstruction remains at the nozzle opening, a correctly sized cleaning pin can help dislodge it. The nozzle must be hot enough to soften the existing filament. Keep the printer idle and supervised, with the nozzle safely above the bed; avoid hot surfaces, wear eye protection and handle the sharp pin carefully. Insert it gently from below, never forcing or bending it. If the blockage persists, stop and seek help rather than repeatedly increasing the temperature or dismantling a hotend.
+
+### Y-axis rollers
+
+The POM wheels support the bed carriage as it travels along the center rail. With the printer cool, off and unplugged, check for rocking, rough travel, flat spots or damaged wheels. Clean the wheels and rail first. A little dust alone does not establish that a roller needs replacement.
+
+The supplied harder POM wheels are spares for future wear, not a required upgrade. If replacement is necessary, check their dimensions against the existing wheels. Ask for help with the carriage and eccentric adjustment if unfamiliar: the bed should move smoothly without wobble or excessive wheel pressure. Recheck nozzle height and bed alignment, then rebuild and save the mesh after any work that changes bed geometry.
+
+### PTFE filament tubing
+
+The original main Bowden tube is still installed. Keep the 2 m black PTFE tubing for a possible replacement and the 2 m regular tubing for compatible filament-guide applications, such as the eBOX Lite outlet. Do not replace an intact, freely feeding tube just because spares are available.
+
+A kink, damaged end, loose fitting or recurring feeding problem may warrant inspecting the tube. The stock hotend uses a PTFE-lined filament path; an incorrectly seated tube can leave a gap where molten plastic collects. Before replacing the main tube, confirm compatible dimensions, fittings and temperature rating. Use the supplied cutter to make a square, clean end, match a suitable length to the original routing, and ensure the hotend end seats correctly against the nozzle according to the model-specific procedure. Check that the tube cannot pull out or restrict full axis travel. Black coloring alone does not establish heat resistance or permit higher printing temperatures.
+
+For these repairs, see the [Ender 3 V2 manual's maintenance section](https://www.manualslib.com/manual/1869756/Creality-Ender-3-V2.html?page=32), including nozzle cleaning, roller assemblies and Bowden tube replacement. Get experienced help for hotend disassembly or uncertain fit. After mechanical work, inspect the printer, check normal movement and extrusion, and perform a small supervised test print.
+
 ## Check the X- and Y-axis belts
 
 The belts move the printhead and bed. If a print develops shifted layers, or a belt looks slack, check the belts before changing slicer or firmware settings. These symptoms can have other causes.
